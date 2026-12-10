@@ -1,0 +1,421 @@
+season,round,event,date,driver_id,driver,constructor,grid,position,points,status,time_ms,source
+2018,1,Australian Grand Prix,2018-03-25,vettel,Sebastian Vettel,Ferrari,3,1,25.0,Finished,5373283,https://www.formuradar.com
+2018,1,Australian Grand Prix,2018-03-25,hamilton,Lewis Hamilton,Mercedes,1,2,18.0,Finished,5378319,https://www.formuradar.com
+2018,1,Australian Grand Prix,2018-03-25,raikkonen,Kimi Räikkönen,Ferrari,2,3,15.0,Finished,5379592,https://www.formuradar.com
+2018,1,Australian Grand Prix,2018-03-25,ricciardo,Daniel Ricciardo,Red Bull,8,4,12.0,Finished,5380352,https://www.formuradar.com
+2018,1,Australian Grand Prix,2018-03-25,alonso,Fernando Alonso,McLaren,10,5,10.0,Finished,5401169,https://www.formuradar.com
+2018,1,Australian Grand Prix,2018-03-25,max_verstappen,Max Verstappen,Red Bull,4,6,8.0,Finished,5402228,https://www.formuradar.com
+2018,1,Australian Grand Prix,2018-03-25,hulkenberg,Nico Hülkenberg,Renault,7,7,6.0,Finished,5405954,https://www.formuradar.com
+2018,1,Australian Grand Prix,2018-03-25,bottas,Valtteri Bottas,Mercedes,15,8,4.0,Finished,5407622,https://www.formuradar.com
+2018,1,Australian Grand Prix,2018-03-25,vandoorne,Stoffel Vandoorne,McLaren,11,9,2.0,Finished,5408204,https://www.formuradar.com
+2018,1,Australian Grand Prix,2018-03-25,sainz,Carlos Sainz,Renault,9,10,1.0,Finished,5419005,https://www.formuradar.com
+2018,1,Australian Grand Prix,2018-03-25,perez,Sergio Pérez,Force India,12,11,0.0,Finished,5420100,https://www.formuradar.com
+2018,1,Australian Grand Prix,2018-03-25,ocon,Esteban Ocon,Force India,14,12,0.0,Finished,5433561,https://www.formuradar.com
+2018,1,Australian Grand Prix,2018-03-25,leclerc,Charles Leclerc,Sauber,18,13,0.0,Finished,5449042,https://www.formuradar.com
+2018,1,Australian Grand Prix,2018-03-25,stroll,Lance Stroll,Williams,13,14,0.0,Finished,5451571,https://www.formuradar.com
+2018,1,Australian Grand Prix,2018-03-25,brendon_hartley,Brendon Hartley,Toro Rosso,16,15,0.0,+1 Lap,,https://www.formuradar.com
+2018,1,Australian Grand Prix,2018-03-25,grosjean,Romain Grosjean,Haas F1 Team,6,16,0.0,Wheel,,https://www.formuradar.com
+2018,1,Australian Grand Prix,2018-03-25,kevin_magnussen,Kevin Magnussen,Haas F1 Team,5,17,0.0,Wheel,,https://www.formuradar.com
+2018,1,Australian Grand Prix,2018-03-25,gasly,Pierre Gasly,Toro Rosso,20,18,0.0,Engine,,https://www.formuradar.com
+2018,1,Australian Grand Prix,2018-03-25,ericsson,Marcus Ericsson,Sauber,17,19,0.0,Steering,,https://www.formuradar.com
+2018,1,Australian Grand Prix,2018-03-25,sirotkin,Sergey Sirotkin,Williams,19,20,0.0,Brakes,,https://www.formuradar.com
+2018,2,Bahrain Grand Prix,2018-04-08,vettel,Sebastian Vettel,Ferrari,1,1,25.0,Finished,5521940,https://www.formuradar.com
+2018,2,Bahrain Grand Prix,2018-04-08,bottas,Valtteri Bottas,Mercedes,3,2,18.0,Finished,5522639,https://www.formuradar.com
+2018,2,Bahrain Grand Prix,2018-04-08,hamilton,Lewis Hamilton,Mercedes,9,3,15.0,Finished,5528452,https://www.formuradar.com
+2018,2,Bahrain Grand Prix,2018-04-08,gasly,Pierre Gasly,Toro Rosso,5,4,12.0,Finished,5584174,https://www.formuradar.com
+2018,2,Bahrain Grand Prix,2018-04-08,kevin_magnussen,Kevin Magnussen,Haas F1 Team,6,5,10.0,Finished,5596986,https://www.formuradar.com
+2018,2,Bahrain Grand Prix,2018-04-08,hulkenberg,Nico Hülkenberg,Renault,7,6,8.0,Finished,5620964,https://www.formuradar.com
+2018,2,Bahrain Grand Prix,2018-04-08,alonso,Fernando Alonso,McLaren,13,7,6.0,+1 Lap,,https://www.formuradar.com
+2018,2,Bahrain Grand Prix,2018-04-08,vandoorne,Stoffel Vandoorne,McLaren,14,8,4.0,+1 Lap,,https://www.formuradar.com
+2018,2,Bahrain Grand Prix,2018-04-08,ericsson,Marcus Ericsson,Sauber,17,9,2.0,+1 Lap,,https://www.formuradar.com
+2018,2,Bahrain Grand Prix,2018-04-08,ocon,Esteban Ocon,Force India,8,10,1.0,+1 Lap,,https://www.formuradar.com
+2018,2,Bahrain Grand Prix,2018-04-08,sainz,Carlos Sainz,Renault,10,11,0.0,+1 Lap,,https://www.formuradar.com
+2018,2,Bahrain Grand Prix,2018-04-08,leclerc,Charles Leclerc,Sauber,19,12,0.0,+1 Lap,,https://www.formuradar.com
+2018,2,Bahrain Grand Prix,2018-04-08,grosjean,Romain Grosjean,Haas F1 Team,16,13,0.0,+1 Lap,,https://www.formuradar.com
+2018,2,Bahrain Grand Prix,2018-04-08,stroll,Lance Stroll,Williams,20,14,0.0,+1 Lap,,https://www.formuradar.com
+2018,2,Bahrain Grand Prix,2018-04-08,sirotkin,Sergey Sirotkin,Williams,18,15,0.0,+1 Lap,,https://www.formuradar.com
+2018,2,Bahrain Grand Prix,2018-04-08,perez,Sergio Pérez,Force India,12,16,0.0,+1 Lap,,https://www.formuradar.com
+2018,2,Bahrain Grand Prix,2018-04-08,brendon_hartley,Brendon Hartley,Toro Rosso,11,17,0.0,+1 Lap,,https://www.formuradar.com
+2018,2,Bahrain Grand Prix,2018-04-08,raikkonen,Kimi Räikkönen,Ferrari,2,18,0.0,Wheel,,https://www.formuradar.com
+2018,2,Bahrain Grand Prix,2018-04-08,max_verstappen,Max Verstappen,Red Bull,15,19,0.0,Puncture,,https://www.formuradar.com
+2018,2,Bahrain Grand Prix,2018-04-08,ricciardo,Daniel Ricciardo,Red Bull,4,20,0.0,Electrical,,https://www.formuradar.com
+2018,3,Chinese Grand Prix,2018-04-15,ricciardo,Daniel Ricciardo,Red Bull,6,1,25.0,Finished,5736380,https://www.formuradar.com
+2018,3,Chinese Grand Prix,2018-04-15,bottas,Valtteri Bottas,Mercedes,3,2,18.0,Finished,5745274,https://www.formuradar.com
+2018,3,Chinese Grand Prix,2018-04-15,raikkonen,Kimi Räikkönen,Ferrari,2,3,15.0,Finished,5746017,https://www.formuradar.com
+2018,3,Chinese Grand Prix,2018-04-15,hamilton,Lewis Hamilton,Mercedes,4,4,12.0,Finished,5753365,https://www.formuradar.com
+2018,3,Chinese Grand Prix,2018-04-15,max_verstappen,Max Verstappen,Red Bull,5,5,10.0,Finished,5756816,https://www.formuradar.com
+2018,3,Chinese Grand Prix,2018-04-15,hulkenberg,Nico Hülkenberg,Renault,7,6,8.0,Finished,5757432,https://www.formuradar.com
+2018,3,Chinese Grand Prix,2018-04-15,alonso,Fernando Alonso,McLaren,13,7,6.0,Finished,5767019,https://www.formuradar.com
+2018,3,Chinese Grand Prix,2018-04-15,vettel,Sebastian Vettel,Ferrari,1,8,4.0,Finished,5771666,https://www.formuradar.com
+2018,3,Chinese Grand Prix,2018-04-15,sainz,Carlos Sainz,Renault,9,9,2.0,Finished,5772143,https://www.formuradar.com
+2018,3,Chinese Grand Prix,2018-04-15,kevin_magnussen,Kevin Magnussen,Haas F1 Team,11,10,1.0,Finished,5775974,https://www.formuradar.com
+2018,3,Chinese Grand Prix,2018-04-15,ocon,Esteban Ocon,Force India,12,11,0.0,Finished,5780430,https://www.formuradar.com
+2018,3,Chinese Grand Prix,2018-04-15,perez,Sergio Pérez,Force India,8,12,0.0,Finished,5781105,https://www.formuradar.com
+2018,3,Chinese Grand Prix,2018-04-15,vandoorne,Stoffel Vandoorne,McLaren,14,13,0.0,Finished,5785753,https://www.formuradar.com
+2018,3,Chinese Grand Prix,2018-04-15,stroll,Lance Stroll,Williams,18,14,0.0,Finished,5791870,https://www.formuradar.com
+2018,3,Chinese Grand Prix,2018-04-15,sirotkin,Sergey Sirotkin,Williams,16,15,0.0,Finished,5794621,https://www.formuradar.com
+2018,3,Chinese Grand Prix,2018-04-15,ericsson,Marcus Ericsson,Sauber,20,16,0.0,Finished,5798984,https://www.formuradar.com
+2018,3,Chinese Grand Prix,2018-04-15,grosjean,Romain Grosjean,Haas F1 Team,10,17,0.0,Finished,5801676,https://www.formuradar.com
+2018,3,Chinese Grand Prix,2018-04-15,gasly,Pierre Gasly,Toro Rosso,17,18,0.0,Finished,5802710,https://www.formuradar.com
+2018,3,Chinese Grand Prix,2018-04-15,leclerc,Charles Leclerc,Sauber,19,19,0.0,Finished,5818955,https://www.formuradar.com
+2018,3,Chinese Grand Prix,2018-04-15,brendon_hartley,Brendon Hartley,Toro Rosso,15,20,0.0,Collision damage,,https://www.formuradar.com
+2018,4,Azerbaijan Grand Prix,2018-04-29,hamilton,Lewis Hamilton,Mercedes,2,1,25.0,Finished,6224291,https://www.formuradar.com
+2018,4,Azerbaijan Grand Prix,2018-04-29,raikkonen,Kimi Räikkönen,Ferrari,6,2,18.0,Finished,6226751,https://www.formuradar.com
+2018,4,Azerbaijan Grand Prix,2018-04-29,perez,Sergio Pérez,Force India,8,3,15.0,Finished,6228315,https://www.formuradar.com
+2018,4,Azerbaijan Grand Prix,2018-04-29,vettel,Sebastian Vettel,Ferrari,1,4,12.0,Finished,6229620,https://www.formuradar.com
+2018,4,Azerbaijan Grand Prix,2018-04-29,sainz,Carlos Sainz,Renault,9,5,10.0,Finished,6231806,https://www.formuradar.com
+2018,4,Azerbaijan Grand Prix,2018-04-29,leclerc,Charles Leclerc,Sauber,13,6,8.0,Finished,6233449,https://www.formuradar.com
+2018,4,Azerbaijan Grand Prix,2018-04-29,alonso,Fernando Alonso,McLaren,12,7,6.0,Finished,6235222,https://www.formuradar.com
+2018,4,Azerbaijan Grand Prix,2018-04-29,stroll,Lance Stroll,Williams,10,8,4.0,Finished,6236837,https://www.formuradar.com
+2018,4,Azerbaijan Grand Prix,2018-04-29,vandoorne,Stoffel Vandoorne,McLaren,16,9,2.0,Finished,6238443,https://www.formuradar.com
+2018,4,Azerbaijan Grand Prix,2018-04-29,brendon_hartley,Brendon Hartley,Toro Rosso,19,10,1.0,Finished,6242321,https://www.formuradar.com
+2018,4,Azerbaijan Grand Prix,2018-04-29,ericsson,Marcus Ericsson,Sauber,18,11,0.0,Finished,6242803,https://www.formuradar.com
+2018,4,Azerbaijan Grand Prix,2018-04-29,gasly,Pierre Gasly,Toro Rosso,17,12,0.0,Finished,6249011,https://www.formuradar.com
+2018,4,Azerbaijan Grand Prix,2018-04-29,kevin_magnussen,Kevin Magnussen,Haas F1 Team,15,13,0.0,Finished,6264954,https://www.formuradar.com
+2018,4,Azerbaijan Grand Prix,2018-04-29,bottas,Valtteri Bottas,Mercedes,3,14,0.0,Puncture,,https://www.formuradar.com
+2018,4,Azerbaijan Grand Prix,2018-04-29,grosjean,Romain Grosjean,Haas F1 Team,20,15,0.0,Accident,,https://www.formuradar.com
+2018,4,Azerbaijan Grand Prix,2018-04-29,max_verstappen,Max Verstappen,Red Bull,5,16,0.0,Collision,,https://www.formuradar.com
+2018,4,Azerbaijan Grand Prix,2018-04-29,ricciardo,Daniel Ricciardo,Red Bull,4,17,0.0,Collision,,https://www.formuradar.com
+2018,4,Azerbaijan Grand Prix,2018-04-29,hulkenberg,Nico Hülkenberg,Renault,14,18,0.0,Accident,,https://www.formuradar.com
+2018,4,Azerbaijan Grand Prix,2018-04-29,ocon,Esteban Ocon,Force India,7,19,0.0,Collision,,https://www.formuradar.com
+2018,4,Azerbaijan Grand Prix,2018-04-29,sirotkin,Sergey Sirotkin,Williams,11,20,0.0,Collision,,https://www.formuradar.com
+2018,5,Spanish Grand Prix,2018-05-13,hamilton,Lewis Hamilton,Mercedes,1,1,25.0,Finished,5729972,https://www.formuradar.com
+2018,5,Spanish Grand Prix,2018-05-13,bottas,Valtteri Bottas,Mercedes,2,2,18.0,Finished,5750565,https://www.formuradar.com
+2018,5,Spanish Grand Prix,2018-05-13,max_verstappen,Max Verstappen,Red Bull,5,3,15.0,Finished,5756845,https://www.formuradar.com
+2018,5,Spanish Grand Prix,2018-05-13,vettel,Sebastian Vettel,Ferrari,3,4,12.0,Finished,5757556,https://www.formuradar.com
+2018,5,Spanish Grand Prix,2018-05-13,ricciardo,Daniel Ricciardo,Red Bull,6,5,10.0,Finished,5780030,https://www.formuradar.com
+2018,5,Spanish Grand Prix,2018-05-13,kevin_magnussen,Kevin Magnussen,Haas F1 Team,7,6,8.0,+1 Lap,,https://www.formuradar.com
+2018,5,Spanish Grand Prix,2018-05-13,sainz,Carlos Sainz,Renault,9,7,6.0,+1 Lap,,https://www.formuradar.com
+2018,5,Spanish Grand Prix,2018-05-13,alonso,Fernando Alonso,McLaren,8,8,4.0,+1 Lap,,https://www.formuradar.com
+2018,5,Spanish Grand Prix,2018-05-13,perez,Sergio Pérez,Force India,15,9,2.0,+2 Laps,,https://www.formuradar.com
+2018,5,Spanish Grand Prix,2018-05-13,leclerc,Charles Leclerc,Sauber,14,10,1.0,+2 Laps,,https://www.formuradar.com
+2018,5,Spanish Grand Prix,2018-05-13,stroll,Lance Stroll,Williams,18,11,0.0,+2 Laps,,https://www.formuradar.com
+2018,5,Spanish Grand Prix,2018-05-13,brendon_hartley,Brendon Hartley,Toro Rosso,20,12,0.0,+2 Laps,,https://www.formuradar.com
+2018,5,Spanish Grand Prix,2018-05-13,ericsson,Marcus Ericsson,Sauber,17,13,0.0,+2 Laps,,https://www.formuradar.com
+2018,5,Spanish Grand Prix,2018-05-13,sirotkin,Sergey Sirotkin,Williams,19,14,0.0,+3 Laps,,https://www.formuradar.com
+2018,5,Spanish Grand Prix,2018-05-13,vandoorne,Stoffel Vandoorne,McLaren,11,15,0.0,Gearbox,,https://www.formuradar.com
+2018,5,Spanish Grand Prix,2018-05-13,ocon,Esteban Ocon,Force India,13,16,0.0,Oil leak,,https://www.formuradar.com
+2018,5,Spanish Grand Prix,2018-05-13,raikkonen,Kimi Räikkönen,Ferrari,4,17,0.0,Turbo,,https://www.formuradar.com
+2018,5,Spanish Grand Prix,2018-05-13,grosjean,Romain Grosjean,Haas F1 Team,10,18,0.0,Collision,,https://www.formuradar.com
+2018,5,Spanish Grand Prix,2018-05-13,gasly,Pierre Gasly,Toro Rosso,12,19,0.0,Collision,,https://www.formuradar.com
+2018,5,Spanish Grand Prix,2018-05-13,hulkenberg,Nico Hülkenberg,Renault,16,20,0.0,Collision,,https://www.formuradar.com
+2018,6,Monaco Grand Prix,2018-05-27,ricciardo,Daniel Ricciardo,Red Bull,1,1,25.0,Finished,6174807,https://www.formuradar.com
+2018,6,Monaco Grand Prix,2018-05-27,vettel,Sebastian Vettel,Ferrari,2,2,18.0,Finished,6182143,https://www.formuradar.com
+2018,6,Monaco Grand Prix,2018-05-27,hamilton,Lewis Hamilton,Mercedes,3,3,15.0,Finished,6191820,https://www.formuradar.com
+2018,6,Monaco Grand Prix,2018-05-27,raikkonen,Kimi Räikkönen,Ferrari,4,4,12.0,Finished,6192934,https://www.formuradar.com
+2018,6,Monaco Grand Prix,2018-05-27,bottas,Valtteri Bottas,Mercedes,5,5,10.0,Finished,6193629,https://www.formuradar.com
+2018,6,Monaco Grand Prix,2018-05-27,ocon,Esteban Ocon,Force India,6,6,8.0,Finished,6198474,https://www.formuradar.com
+2018,6,Monaco Grand Prix,2018-05-27,gasly,Pierre Gasly,Toro Rosso,10,7,6.0,Finished,6199138,https://www.formuradar.com
+2018,6,Monaco Grand Prix,2018-05-27,hulkenberg,Nico Hülkenberg,Renault,11,8,4.0,Finished,6199646,https://www.formuradar.com
+2018,6,Monaco Grand Prix,2018-05-27,max_verstappen,Max Verstappen,Red Bull,20,9,2.0,Finished,6200124,https://www.formuradar.com
+2018,6,Monaco Grand Prix,2018-05-27,sainz,Carlos Sainz,Renault,8,10,1.0,Finished,6243820,https://www.formuradar.com
+2018,6,Monaco Grand Prix,2018-05-27,ericsson,Marcus Ericsson,Sauber,16,11,0.0,Finished,6244671,https://www.formuradar.com
+2018,6,Monaco Grand Prix,2018-05-27,perez,Sergio Pérez,Force India,9,12,0.0,Finished,6245268,https://www.formuradar.com
+2018,6,Monaco Grand Prix,2018-05-27,kevin_magnussen,Kevin Magnussen,Haas F1 Team,19,13,0.0,Finished,6249630,https://www.formuradar.com
+2018,6,Monaco Grand Prix,2018-05-27,vandoorne,Stoffel Vandoorne,McLaren,12,14,0.0,+1 Lap,,https://www.formuradar.com
+2018,6,Monaco Grand Prix,2018-05-27,grosjean,Romain Grosjean,Haas F1 Team,18,15,0.0,+1 Lap,,https://www.formuradar.com
+2018,6,Monaco Grand Prix,2018-05-27,sirotkin,Sergey Sirotkin,Williams,13,16,0.0,+1 Lap,,https://www.formuradar.com
+2018,6,Monaco Grand Prix,2018-05-27,stroll,Lance Stroll,Williams,17,17,0.0,+2 Laps,,https://www.formuradar.com
+2018,6,Monaco Grand Prix,2018-05-27,leclerc,Charles Leclerc,Sauber,14,18,0.0,Collision,,https://www.formuradar.com
+2018,6,Monaco Grand Prix,2018-05-27,brendon_hartley,Brendon Hartley,Toro Rosso,15,19,0.0,Collision,,https://www.formuradar.com
+2018,6,Monaco Grand Prix,2018-05-27,alonso,Fernando Alonso,McLaren,7,20,0.0,Gearbox,,https://www.formuradar.com
+2018,7,Canadian Grand Prix,2018-06-10,vettel,Sebastian Vettel,Ferrari,1,1,25.0,Finished,5311377,https://www.formuradar.com
+2018,7,Canadian Grand Prix,2018-06-10,bottas,Valtteri Bottas,Mercedes,2,2,18.0,Finished,5318753,https://www.formuradar.com
+2018,7,Canadian Grand Prix,2018-06-10,max_verstappen,Max Verstappen,Red Bull,3,3,15.0,Finished,5319737,https://www.formuradar.com
+2018,7,Canadian Grand Prix,2018-06-10,ricciardo,Daniel Ricciardo,Red Bull,6,4,12.0,Finished,5332269,https://www.formuradar.com
+2018,7,Canadian Grand Prix,2018-06-10,hamilton,Lewis Hamilton,Mercedes,4,5,10.0,Finished,5332936,https://www.formuradar.com
+2018,7,Canadian Grand Prix,2018-06-10,raikkonen,Kimi Räikkönen,Ferrari,5,6,8.0,Finished,5338561,https://www.formuradar.com
+2018,7,Canadian Grand Prix,2018-06-10,hulkenberg,Nico Hülkenberg,Renault,7,7,6.0,+1 Lap,,https://www.formuradar.com
+2018,7,Canadian Grand Prix,2018-06-10,sainz,Carlos Sainz,Renault,9,8,4.0,+1 Lap,,https://www.formuradar.com
+2018,7,Canadian Grand Prix,2018-06-10,ocon,Esteban Ocon,Force India,8,9,2.0,+1 Lap,,https://www.formuradar.com
+2018,7,Canadian Grand Prix,2018-06-10,leclerc,Charles Leclerc,Sauber,13,10,1.0,+1 Lap,,https://www.formuradar.com
+2018,7,Canadian Grand Prix,2018-06-10,gasly,Pierre Gasly,Toro Rosso,16,11,0.0,+1 Lap,,https://www.formuradar.com
+2018,7,Canadian Grand Prix,2018-06-10,grosjean,Romain Grosjean,Haas F1 Team,20,12,0.0,+1 Lap,,https://www.formuradar.com
+2018,7,Canadian Grand Prix,2018-06-10,kevin_magnussen,Kevin Magnussen,Haas F1 Team,11,13,0.0,+1 Lap,,https://www.formuradar.com
+2018,7,Canadian Grand Prix,2018-06-10,perez,Sergio Pérez,Force India,10,14,0.0,+1 Lap,,https://www.formuradar.com
+2018,7,Canadian Grand Prix,2018-06-10,ericsson,Marcus Ericsson,Sauber,19,15,0.0,+2 Laps,,https://www.formuradar.com
+2018,7,Canadian Grand Prix,2018-06-10,vandoorne,Stoffel Vandoorne,McLaren,15,16,0.0,+2 Laps,,https://www.formuradar.com
+2018,7,Canadian Grand Prix,2018-06-10,sirotkin,Sergey Sirotkin,Williams,18,17,0.0,+2 Laps,,https://www.formuradar.com
+2018,7,Canadian Grand Prix,2018-06-10,alonso,Fernando Alonso,McLaren,14,18,0.0,Exhaust,,https://www.formuradar.com
+2018,7,Canadian Grand Prix,2018-06-10,brendon_hartley,Brendon Hartley,Toro Rosso,12,19,0.0,Collision,,https://www.formuradar.com
+2018,7,Canadian Grand Prix,2018-06-10,stroll,Lance Stroll,Williams,17,20,0.0,Collision,,https://www.formuradar.com
+2018,8,French Grand Prix,2018-06-24,hamilton,Lewis Hamilton,Mercedes,1,1,25.0,Finished,5411385,https://www.formuradar.com
+2018,8,French Grand Prix,2018-06-24,max_verstappen,Max Verstappen,Red Bull,4,2,18.0,Finished,5418475,https://www.formuradar.com
+2018,8,French Grand Prix,2018-06-24,raikkonen,Kimi Räikkönen,Ferrari,6,3,15.0,Finished,5437273,https://www.formuradar.com
+2018,8,French Grand Prix,2018-06-24,ricciardo,Daniel Ricciardo,Red Bull,5,4,12.0,Finished,5446121,https://www.formuradar.com
+2018,8,French Grand Prix,2018-06-24,vettel,Sebastian Vettel,Ferrari,3,5,10.0,Finished,5473320,https://www.formuradar.com
+2018,8,French Grand Prix,2018-06-24,kevin_magnussen,Kevin Magnussen,Haas F1 Team,9,6,8.0,Finished,5490749,https://www.formuradar.com
+2018,8,French Grand Prix,2018-06-24,bottas,Valtteri Bottas,Mercedes,2,7,6.0,Finished,5492017,https://www.formuradar.com
+2018,8,French Grand Prix,2018-06-24,sainz,Carlos Sainz,Renault,7,8,4.0,Finished,5498569,https://www.formuradar.com
+2018,8,French Grand Prix,2018-06-24,hulkenberg,Nico Hülkenberg,Renault,12,9,2.0,Finished,5503374,https://www.formuradar.com
+2018,8,French Grand Prix,2018-06-24,leclerc,Charles Leclerc,Sauber,8,10,1.0,Finished,5505258,https://www.formuradar.com
+2018,8,French Grand Prix,2018-06-24,grosjean,Romain Grosjean,Haas F1 Team,10,11,0.0,+1 Lap,,https://www.formuradar.com
+2018,8,French Grand Prix,2018-06-24,vandoorne,Stoffel Vandoorne,McLaren,17,12,0.0,+1 Lap,,https://www.formuradar.com
+2018,8,French Grand Prix,2018-06-24,ericsson,Marcus Ericsson,Sauber,15,13,0.0,+1 Lap,,https://www.formuradar.com
+2018,8,French Grand Prix,2018-06-24,brendon_hartley,Brendon Hartley,Toro Rosso,20,14,0.0,+1 Lap,,https://www.formuradar.com
+2018,8,French Grand Prix,2018-06-24,sirotkin,Sergey Sirotkin,Williams,18,15,0.0,+1 Lap,,https://www.formuradar.com
+2018,8,French Grand Prix,2018-06-24,alonso,Fernando Alonso,McLaren,16,16,0.0,Wheel,,https://www.formuradar.com
+2018,8,French Grand Prix,2018-06-24,stroll,Lance Stroll,Williams,19,17,0.0,Puncture,,https://www.formuradar.com
+2018,8,French Grand Prix,2018-06-24,perez,Sergio Pérez,Force India,13,18,0.0,Engine,,https://www.formuradar.com
+2018,8,French Grand Prix,2018-06-24,ocon,Esteban Ocon,Force India,11,19,0.0,Collision,,https://www.formuradar.com
+2018,8,French Grand Prix,2018-06-24,gasly,Pierre Gasly,Toro Rosso,14,20,0.0,Collision,,https://www.formuradar.com
+2018,9,Austrian Grand Prix,2018-07-01,max_verstappen,Max Verstappen,Red Bull,4,1,25.0,Finished,4916024,https://www.formuradar.com
+2018,9,Austrian Grand Prix,2018-07-01,raikkonen,Kimi Räikkönen,Ferrari,3,2,18.0,Finished,4917528,https://www.formuradar.com
+2018,9,Austrian Grand Prix,2018-07-01,vettel,Sebastian Vettel,Ferrari,6,3,15.0,Finished,4919205,https://www.formuradar.com
+2018,9,Austrian Grand Prix,2018-07-01,grosjean,Romain Grosjean,Haas F1 Team,5,4,12.0,+1 Lap,,https://www.formuradar.com
+2018,9,Austrian Grand Prix,2018-07-01,kevin_magnussen,Kevin Magnussen,Haas F1 Team,8,5,10.0,+1 Lap,,https://www.formuradar.com
+2018,9,Austrian Grand Prix,2018-07-01,ocon,Esteban Ocon,Force India,11,6,8.0,+1 Lap,,https://www.formuradar.com
+2018,9,Austrian Grand Prix,2018-07-01,perez,Sergio Pérez,Force India,16,7,6.0,+1 Lap,,https://www.formuradar.com
+2018,9,Austrian Grand Prix,2018-07-01,alonso,Fernando Alonso,McLaren,13,8,4.0,+1 Lap,,https://www.formuradar.com
+2018,9,Austrian Grand Prix,2018-07-01,leclerc,Charles Leclerc,Sauber,18,9,2.0,+1 Lap,,https://www.formuradar.com
+2018,9,Austrian Grand Prix,2018-07-01,ericsson,Marcus Ericsson,Sauber,20,10,1.0,+1 Lap,,https://www.formuradar.com
+2018,9,Austrian Grand Prix,2018-07-01,gasly,Pierre Gasly,Toro Rosso,12,11,0.0,+1 Lap,,https://www.formuradar.com
+2018,9,Austrian Grand Prix,2018-07-01,sainz,Carlos Sainz,Renault,9,12,0.0,+1 Lap,,https://www.formuradar.com
+2018,9,Austrian Grand Prix,2018-07-01,sirotkin,Sergey Sirotkin,Williams,17,13,0.0,+2 Laps,,https://www.formuradar.com
+2018,9,Austrian Grand Prix,2018-07-01,stroll,Lance Stroll,Williams,14,14,0.0,+2 Laps,,https://www.formuradar.com
+2018,9,Austrian Grand Prix,2018-07-01,vandoorne,Stoffel Vandoorne,McLaren,15,15,0.0,Collision damage,,https://www.formuradar.com
+2018,9,Austrian Grand Prix,2018-07-01,hamilton,Lewis Hamilton,Mercedes,2,16,0.0,Fuel pressure,,https://www.formuradar.com
+2018,9,Austrian Grand Prix,2018-07-01,brendon_hartley,Brendon Hartley,Toro Rosso,19,17,0.0,Hydraulics,,https://www.formuradar.com
+2018,9,Austrian Grand Prix,2018-07-01,ricciardo,Daniel Ricciardo,Red Bull,7,18,0.0,Exhaust,,https://www.formuradar.com
+2018,9,Austrian Grand Prix,2018-07-01,bottas,Valtteri Bottas,Mercedes,1,19,0.0,Hydraulics,,https://www.formuradar.com
+2018,9,Austrian Grand Prix,2018-07-01,hulkenberg,Nico Hülkenberg,Renault,10,20,0.0,Engine,,https://www.formuradar.com
+2018,10,British Grand Prix,2018-07-08,vettel,Sebastian Vettel,Ferrari,2,1,25.0,Finished,5249784,https://www.formuradar.com
+2018,10,British Grand Prix,2018-07-08,hamilton,Lewis Hamilton,Mercedes,1,2,18.0,Finished,5252048,https://www.formuradar.com
+2018,10,British Grand Prix,2018-07-08,raikkonen,Kimi Räikkönen,Ferrari,3,3,15.0,Finished,5253436,https://www.formuradar.com
+2018,10,British Grand Prix,2018-07-08,bottas,Valtteri Bottas,Mercedes,4,4,12.0,Finished,5258667,https://www.formuradar.com
+2018,10,British Grand Prix,2018-07-08,ricciardo,Daniel Ricciardo,Red Bull,6,5,10.0,Finished,5259284,https://www.formuradar.com
+2018,10,British Grand Prix,2018-07-08,hulkenberg,Nico Hülkenberg,Renault,11,6,8.0,Finished,5278004,https://www.formuradar.com
+2018,10,British Grand Prix,2018-07-08,ocon,Esteban Ocon,Force India,10,7,6.0,Finished,5279714,https://www.formuradar.com
+2018,10,British Grand Prix,2018-07-08,alonso,Fernando Alonso,McLaren,13,8,4.0,Finished,5280899,https://www.formuradar.com
+2018,10,British Grand Prix,2018-07-08,kevin_magnussen,Kevin Magnussen,Haas F1 Team,7,9,2.0,Finished,5282972,https://www.formuradar.com
+2018,10,British Grand Prix,2018-07-08,perez,Sergio Pérez,Force India,12,10,1.0,Finished,5284492,https://www.formuradar.com
+2018,10,British Grand Prix,2018-07-08,vandoorne,Stoffel Vandoorne,McLaren,17,11,0.0,Finished,5285558,https://www.formuradar.com
+2018,10,British Grand Prix,2018-07-08,stroll,Lance Stroll,Williams,19,12,0.0,Finished,5287890,https://www.formuradar.com
+2018,10,British Grand Prix,2018-07-08,gasly,Pierre Gasly,Toro Rosso,14,13,0.0,Finished,5288913,https://www.formuradar.com
+2018,10,British Grand Prix,2018-07-08,sirotkin,Sergey Sirotkin,Williams,18,14,0.0,Finished,5297897,https://www.formuradar.com
+2018,10,British Grand Prix,2018-07-08,max_verstappen,Max Verstappen,Red Bull,5,15,0.0,Brakes,,https://www.formuradar.com
+2018,10,British Grand Prix,2018-07-08,grosjean,Romain Grosjean,Haas F1 Team,8,16,0.0,Collision,,https://www.formuradar.com
+2018,10,British Grand Prix,2018-07-08,sainz,Carlos Sainz,Renault,16,17,0.0,Collision,,https://www.formuradar.com
+2018,10,British Grand Prix,2018-07-08,ericsson,Marcus Ericsson,Sauber,15,18,0.0,Accident,,https://www.formuradar.com
+2018,10,British Grand Prix,2018-07-08,leclerc,Charles Leclerc,Sauber,9,19,0.0,Tyre,,https://www.formuradar.com
+2018,10,British Grand Prix,2018-07-08,brendon_hartley,Brendon Hartley,Toro Rosso,0,20,0.0,Power Unit,,https://www.formuradar.com
+2018,11,German Grand Prix,2018-07-22,hamilton,Lewis Hamilton,Mercedes,14,1,25.0,Finished,5549845,https://www.formuradar.com
+2018,11,German Grand Prix,2018-07-22,bottas,Valtteri Bottas,Mercedes,2,2,18.0,Finished,5554380,https://www.formuradar.com
+2018,11,German Grand Prix,2018-07-22,raikkonen,Kimi Räikkönen,Ferrari,3,3,15.0,Finished,5556577,https://www.formuradar.com
+2018,11,German Grand Prix,2018-07-22,max_verstappen,Max Verstappen,Red Bull,4,4,12.0,Finished,5557499,https://www.formuradar.com
+2018,11,German Grand Prix,2018-07-22,hulkenberg,Nico Hülkenberg,Renault,7,5,10.0,Finished,5576454,https://www.formuradar.com
+2018,11,German Grand Prix,2018-07-22,grosjean,Romain Grosjean,Haas F1 Team,6,6,8.0,Finished,5578716,https://www.formuradar.com
+2018,11,German Grand Prix,2018-07-22,perez,Sergio Pérez,Force India,10,7,6.0,Finished,5580401,https://www.formuradar.com
+2018,11,German Grand Prix,2018-07-22,ocon,Esteban Ocon,Force India,15,8,4.0,Finished,5581595,https://www.formuradar.com
+2018,11,German Grand Prix,2018-07-22,ericsson,Marcus Ericsson,Sauber,13,9,2.0,Finished,5582207,https://www.formuradar.com
+2018,11,German Grand Prix,2018-07-22,brendon_hartley,Brendon Hartley,Toro Rosso,17,10,1.0,Finished,5584042,https://www.formuradar.com
+2018,11,German Grand Prix,2018-07-22,kevin_magnussen,Kevin Magnussen,Haas F1 Team,5,11,0.0,Finished,5584764,https://www.formuradar.com
+2018,11,German Grand Prix,2018-07-22,sainz,Carlos Sainz,Renault,8,12,0.0,Finished,5592914,https://www.formuradar.com
+2018,11,German Grand Prix,2018-07-22,vandoorne,Stoffel Vandoorne,McLaren,19,13,0.0,Finished,5596462,https://www.formuradar.com
+2018,11,German Grand Prix,2018-07-22,gasly,Pierre Gasly,Toro Rosso,16,14,0.0,+1 Lap,,https://www.formuradar.com
+2018,11,German Grand Prix,2018-07-22,leclerc,Charles Leclerc,Sauber,9,15,0.0,+1 Lap,,https://www.formuradar.com
+2018,11,German Grand Prix,2018-07-22,alonso,Fernando Alonso,McLaren,11,16,0.0,Retired,,https://www.formuradar.com
+2018,11,German Grand Prix,2018-07-22,stroll,Lance Stroll,Williams,18,17,0.0,Engine,,https://www.formuradar.com
+2018,11,German Grand Prix,2018-07-22,vettel,Sebastian Vettel,Ferrari,1,18,0.0,Accident,,https://www.formuradar.com
+2018,11,German Grand Prix,2018-07-22,sirotkin,Sergey Sirotkin,Williams,12,19,0.0,Engine,,https://www.formuradar.com
+2018,11,German Grand Prix,2018-07-22,ricciardo,Daniel Ricciardo,Red Bull,20,20,0.0,Engine,,https://www.formuradar.com
+2018,12,Hungarian Grand Prix,2018-07-29,hamilton,Lewis Hamilton,Mercedes,1,1,25.0,Finished,5836427,https://www.formuradar.com
+2018,12,Hungarian Grand Prix,2018-07-29,vettel,Sebastian Vettel,Ferrari,4,2,18.0,Finished,5853550,https://www.formuradar.com
+2018,12,Hungarian Grand Prix,2018-07-29,raikkonen,Kimi Räikkönen,Ferrari,3,3,15.0,Finished,5856528,https://www.formuradar.com
+2018,12,Hungarian Grand Prix,2018-07-29,ricciardo,Daniel Ricciardo,Red Bull,12,4,12.0,Finished,5882846,https://www.formuradar.com
+2018,12,Hungarian Grand Prix,2018-07-29,bottas,Valtteri Bottas,Mercedes,2,5,10.0,Finished,5886427,https://www.formuradar.com
+2018,12,Hungarian Grand Prix,2018-07-29,gasly,Pierre Gasly,Toro Rosso,6,6,8.0,Finished,5909700,https://www.formuradar.com
+2018,12,Hungarian Grand Prix,2018-07-29,kevin_magnussen,Kevin Magnussen,Haas F1 Team,9,7,6.0,+1 Lap,,https://www.formuradar.com
+2018,12,Hungarian Grand Prix,2018-07-29,alonso,Fernando Alonso,McLaren,11,8,4.0,+1 Lap,,https://www.formuradar.com
+2018,12,Hungarian Grand Prix,2018-07-29,sainz,Carlos Sainz,Renault,5,9,2.0,+1 Lap,,https://www.formuradar.com
+2018,12,Hungarian Grand Prix,2018-07-29,grosjean,Romain Grosjean,Haas F1 Team,10,10,1.0,+1 Lap,,https://www.formuradar.com
+2018,12,Hungarian Grand Prix,2018-07-29,brendon_hartley,Brendon Hartley,Toro Rosso,8,11,0.0,+1 Lap,,https://www.formuradar.com
+2018,12,Hungarian Grand Prix,2018-07-29,hulkenberg,Nico Hülkenberg,Renault,13,12,0.0,+1 Lap,,https://www.formuradar.com
+2018,12,Hungarian Grand Prix,2018-07-29,ocon,Esteban Ocon,Force India,18,13,0.0,+1 Lap,,https://www.formuradar.com
+2018,12,Hungarian Grand Prix,2018-07-29,perez,Sergio Pérez,Force India,19,14,0.0,+1 Lap,,https://www.formuradar.com
+2018,12,Hungarian Grand Prix,2018-07-29,ericsson,Marcus Ericsson,Sauber,14,15,0.0,+2 Laps,,https://www.formuradar.com
+2018,12,Hungarian Grand Prix,2018-07-29,sirotkin,Sergey Sirotkin,Williams,20,16,0.0,+2 Laps,,https://www.formuradar.com
+2018,12,Hungarian Grand Prix,2018-07-29,stroll,Lance Stroll,Williams,15,17,0.0,+2 Laps,,https://www.formuradar.com
+2018,12,Hungarian Grand Prix,2018-07-29,vandoorne,Stoffel Vandoorne,McLaren,16,18,0.0,Gearbox,,https://www.formuradar.com
+2018,12,Hungarian Grand Prix,2018-07-29,max_verstappen,Max Verstappen,Red Bull,7,19,0.0,Power loss,,https://www.formuradar.com
+2018,12,Hungarian Grand Prix,2018-07-29,leclerc,Charles Leclerc,Sauber,17,20,0.0,Suspension,,https://www.formuradar.com
+2018,13,Belgian Grand Prix,2018-08-26,vettel,Sebastian Vettel,Ferrari,2,1,25.0,Finished,5014476,https://www.formuradar.com
+2018,13,Belgian Grand Prix,2018-08-26,hamilton,Lewis Hamilton,Mercedes,1,2,18.0,Finished,5025537,https://www.formuradar.com
+2018,13,Belgian Grand Prix,2018-08-26,max_verstappen,Max Verstappen,Red Bull,7,3,15.0,Finished,5045848,https://www.formuradar.com
+2018,13,Belgian Grand Prix,2018-08-26,bottas,Valtteri Bottas,Mercedes,19,4,12.0,Finished,5078081,https://www.formuradar.com
+2018,13,Belgian Grand Prix,2018-08-26,perez,Sergio Pérez,Force India,4,5,10.0,Finished,5085499,https://www.formuradar.com
+2018,13,Belgian Grand Prix,2018-08-26,ocon,Esteban Ocon,Force India,3,6,8.0,Finished,5093996,https://www.formuradar.com
+2018,13,Belgian Grand Prix,2018-08-26,grosjean,Romain Grosjean,Haas F1 Team,5,7,6.0,Finished,5100429,https://www.formuradar.com
+2018,13,Belgian Grand Prix,2018-08-26,kevin_magnussen,Kevin Magnussen,Haas F1 Team,9,8,4.0,Finished,5102115,https://www.formuradar.com
+2018,13,Belgian Grand Prix,2018-08-26,gasly,Pierre Gasly,Toro Rosso,10,9,2.0,Finished,5120368,https://www.formuradar.com
+2018,13,Belgian Grand Prix,2018-08-26,ericsson,Marcus Ericsson,Sauber,13,10,1.0,+1 Lap,,https://www.formuradar.com
+2018,13,Belgian Grand Prix,2018-08-26,sainz,Carlos Sainz,Renault,14,11,0.0,+1 Lap,,https://www.formuradar.com
+2018,13,Belgian Grand Prix,2018-08-26,sirotkin,Sergey Sirotkin,Williams,16,12,0.0,+1 Lap,,https://www.formuradar.com
+2018,13,Belgian Grand Prix,2018-08-26,stroll,Lance Stroll,Williams,17,13,0.0,+1 Lap,,https://www.formuradar.com
+2018,13,Belgian Grand Prix,2018-08-26,brendon_hartley,Brendon Hartley,Toro Rosso,11,14,0.0,+1 Lap,,https://www.formuradar.com
+2018,13,Belgian Grand Prix,2018-08-26,vandoorne,Stoffel Vandoorne,McLaren,18,15,0.0,+1 Lap,,https://www.formuradar.com
+2018,13,Belgian Grand Prix,2018-08-26,ricciardo,Daniel Ricciardo,Red Bull,8,16,0.0,Retired,,https://www.formuradar.com
+2018,13,Belgian Grand Prix,2018-08-26,raikkonen,Kimi Räikkönen,Ferrari,6,17,0.0,Brakes,,https://www.formuradar.com
+2018,13,Belgian Grand Prix,2018-08-26,leclerc,Charles Leclerc,Sauber,12,18,0.0,Accident,,https://www.formuradar.com
+2018,13,Belgian Grand Prix,2018-08-26,alonso,Fernando Alonso,McLaren,15,19,0.0,Accident,,https://www.formuradar.com
+2018,13,Belgian Grand Prix,2018-08-26,hulkenberg,Nico Hülkenberg,Renault,20,20,0.0,Accident,,https://www.formuradar.com
+2018,14,Italian Grand Prix,2018-09-02,hamilton,Lewis Hamilton,Mercedes,3,1,25.0,Finished,4614484,https://www.formuradar.com
+2018,14,Italian Grand Prix,2018-09-02,raikkonen,Kimi Räikkönen,Ferrari,1,2,18.0,Finished,4623189,https://www.formuradar.com
+2018,14,Italian Grand Prix,2018-09-02,bottas,Valtteri Bottas,Mercedes,4,3,15.0,Finished,4628550,https://www.formuradar.com
+2018,14,Italian Grand Prix,2018-09-02,vettel,Sebastian Vettel,Ferrari,2,4,12.0,Finished,4630635,https://www.formuradar.com
+2018,14,Italian Grand Prix,2018-09-02,max_verstappen,Max Verstappen,Red Bull,5,5,10.0,Finished,4632692,https://www.formuradar.com
+2018,14,Italian Grand Prix,2018-09-02,ocon,Esteban Ocon,Force India,8,6,8.0,Finished,4672245,https://www.formuradar.com
+2018,14,Italian Grand Prix,2018-09-02,perez,Sergio Pérez,Force India,14,7,6.0,Finished,4673162,https://www.formuradar.com
+2018,14,Italian Grand Prix,2018-09-02,sainz,Carlos Sainz,Renault,7,8,4.0,Finished,4692624,https://www.formuradar.com
+2018,14,Italian Grand Prix,2018-09-02,stroll,Lance Stroll,Williams,10,9,2.0,+1 Lap,,https://www.formuradar.com
+2018,14,Italian Grand Prix,2018-09-02,sirotkin,Sergey Sirotkin,Williams,12,10,1.0,+1 Lap,,https://www.formuradar.com
+2018,14,Italian Grand Prix,2018-09-02,leclerc,Charles Leclerc,Sauber,15,11,0.0,+1 Lap,,https://www.formuradar.com
+2018,14,Italian Grand Prix,2018-09-02,vandoorne,Stoffel Vandoorne,McLaren,17,12,0.0,+1 Lap,,https://www.formuradar.com
+2018,14,Italian Grand Prix,2018-09-02,hulkenberg,Nico Hülkenberg,Renault,20,13,0.0,+1 Lap,,https://www.formuradar.com
+2018,14,Italian Grand Prix,2018-09-02,gasly,Pierre Gasly,Toro Rosso,9,14,0.0,+1 Lap,,https://www.formuradar.com
+2018,14,Italian Grand Prix,2018-09-02,ericsson,Marcus Ericsson,Sauber,18,15,0.0,+1 Lap,,https://www.formuradar.com
+2018,14,Italian Grand Prix,2018-09-02,kevin_magnussen,Kevin Magnussen,Haas F1 Team,11,16,0.0,+1 Lap,,https://www.formuradar.com
+2018,14,Italian Grand Prix,2018-09-02,ricciardo,Daniel Ricciardo,Red Bull,19,17,0.0,Engine,,https://www.formuradar.com
+2018,14,Italian Grand Prix,2018-09-02,alonso,Fernando Alonso,McLaren,13,18,0.0,Engine,,https://www.formuradar.com
+2018,14,Italian Grand Prix,2018-09-02,brendon_hartley,Brendon Hartley,Toro Rosso,16,19,0.0,Brakes,,https://www.formuradar.com
+2018,14,Italian Grand Prix,2018-09-02,grosjean,Romain Grosjean,Haas F1 Team,6,20,0.0,Disqualified,,https://www.formuradar.com
+2018,15,Singapore Grand Prix,2018-09-16,hamilton,Lewis Hamilton,Mercedes,1,1,25.0,Finished,6671611,https://www.formuradar.com
+2018,15,Singapore Grand Prix,2018-09-16,max_verstappen,Max Verstappen,Red Bull,2,2,18.0,Finished,6680572,https://www.formuradar.com
+2018,15,Singapore Grand Prix,2018-09-16,vettel,Sebastian Vettel,Ferrari,3,3,15.0,Finished,6711595,https://www.formuradar.com
+2018,15,Singapore Grand Prix,2018-09-16,bottas,Valtteri Bottas,Mercedes,4,4,12.0,Finished,6723541,https://www.formuradar.com
+2018,15,Singapore Grand Prix,2018-09-16,raikkonen,Kimi Räikkönen,Ferrari,5,5,10.0,Finished,6724612,https://www.formuradar.com
+2018,15,Singapore Grand Prix,2018-09-16,ricciardo,Daniel Ricciardo,Red Bull,6,6,8.0,Finished,6725593,https://www.formuradar.com
+2018,15,Singapore Grand Prix,2018-09-16,alonso,Fernando Alonso,McLaren,11,7,6.0,Finished,6774612,https://www.formuradar.com
+2018,15,Singapore Grand Prix,2018-09-16,sainz,Carlos Sainz,Renault,12,8,4.0,+1 Lap,,https://www.formuradar.com
+2018,15,Singapore Grand Prix,2018-09-16,leclerc,Charles Leclerc,Sauber,13,9,2.0,+1 Lap,,https://www.formuradar.com
+2018,15,Singapore Grand Prix,2018-09-16,hulkenberg,Nico Hülkenberg,Renault,10,10,1.0,+1 Lap,,https://www.formuradar.com
+2018,15,Singapore Grand Prix,2018-09-16,ericsson,Marcus Ericsson,Sauber,14,11,0.0,+1 Lap,,https://www.formuradar.com
+2018,15,Singapore Grand Prix,2018-09-16,vandoorne,Stoffel Vandoorne,McLaren,18,12,0.0,+1 Lap,,https://www.formuradar.com
+2018,15,Singapore Grand Prix,2018-09-16,gasly,Pierre Gasly,Toro Rosso,15,13,0.0,+1 Lap,,https://www.formuradar.com
+2018,15,Singapore Grand Prix,2018-09-16,stroll,Lance Stroll,Williams,20,14,0.0,+1 Lap,,https://www.formuradar.com
+2018,15,Singapore Grand Prix,2018-09-16,grosjean,Romain Grosjean,Haas F1 Team,8,15,0.0,+1 Lap,,https://www.formuradar.com
+2018,15,Singapore Grand Prix,2018-09-16,perez,Sergio Pérez,Force India,7,16,0.0,+1 Lap,,https://www.formuradar.com
+2018,15,Singapore Grand Prix,2018-09-16,brendon_hartley,Brendon Hartley,Toro Rosso,17,17,0.0,+1 Lap,,https://www.formuradar.com
+2018,15,Singapore Grand Prix,2018-09-16,kevin_magnussen,Kevin Magnussen,Haas F1 Team,16,18,0.0,+2 Laps,,https://www.formuradar.com
+2018,15,Singapore Grand Prix,2018-09-16,sirotkin,Sergey Sirotkin,Williams,19,19,0.0,+2 Laps,,https://www.formuradar.com
+2018,15,Singapore Grand Prix,2018-09-16,ocon,Esteban Ocon,Force India,9,20,0.0,Collision,,https://www.formuradar.com
+2018,16,Russian Grand Prix,2018-09-30,hamilton,Lewis Hamilton,Mercedes,2,1,25.0,Finished,5245181,https://www.formuradar.com
+2018,16,Russian Grand Prix,2018-09-30,bottas,Valtteri Bottas,Mercedes,1,2,18.0,Finished,5247726,https://www.formuradar.com
+2018,16,Russian Grand Prix,2018-09-30,vettel,Sebastian Vettel,Ferrari,3,3,15.0,Finished,5252668,https://www.formuradar.com
+2018,16,Russian Grand Prix,2018-09-30,raikkonen,Kimi Räikkönen,Ferrari,4,4,12.0,Finished,5261724,https://www.formuradar.com
+2018,16,Russian Grand Prix,2018-09-30,max_verstappen,Max Verstappen,Red Bull,19,5,10.0,Finished,5276197,https://www.formuradar.com
+2018,16,Russian Grand Prix,2018-09-30,ricciardo,Daniel Ricciardo,Red Bull,18,6,8.0,Finished,5325632,https://www.formuradar.com
+2018,16,Russian Grand Prix,2018-09-30,leclerc,Charles Leclerc,Sauber,7,7,6.0,Finished,5343571,https://www.formuradar.com
+2018,16,Russian Grand Prix,2018-09-30,kevin_magnussen,Kevin Magnussen,Haas F1 Team,5,8,4.0,+1 Lap,,https://www.formuradar.com
+2018,16,Russian Grand Prix,2018-09-30,ocon,Esteban Ocon,Force India,6,9,2.0,+1 Lap,,https://www.formuradar.com
+2018,16,Russian Grand Prix,2018-09-30,perez,Sergio Pérez,Force India,8,10,1.0,+1 Lap,,https://www.formuradar.com
+2018,16,Russian Grand Prix,2018-09-30,grosjean,Romain Grosjean,Haas F1 Team,9,11,0.0,+1 Lap,,https://www.formuradar.com
+2018,16,Russian Grand Prix,2018-09-30,hulkenberg,Nico Hülkenberg,Renault,12,12,0.0,+1 Lap,,https://www.formuradar.com
+2018,16,Russian Grand Prix,2018-09-30,ericsson,Marcus Ericsson,Sauber,10,13,0.0,+1 Lap,,https://www.formuradar.com
+2018,16,Russian Grand Prix,2018-09-30,alonso,Fernando Alonso,McLaren,16,14,0.0,+1 Lap,,https://www.formuradar.com
+2018,16,Russian Grand Prix,2018-09-30,stroll,Lance Stroll,Williams,14,15,0.0,+1 Lap,,https://www.formuradar.com
+2018,16,Russian Grand Prix,2018-09-30,vandoorne,Stoffel Vandoorne,McLaren,15,16,0.0,+2 Laps,,https://www.formuradar.com
+2018,16,Russian Grand Prix,2018-09-30,sainz,Carlos Sainz,Renault,11,17,0.0,+2 Laps,,https://www.formuradar.com
+2018,16,Russian Grand Prix,2018-09-30,sirotkin,Sergey Sirotkin,Williams,13,18,0.0,+2 Laps,,https://www.formuradar.com
+2018,16,Russian Grand Prix,2018-09-30,gasly,Pierre Gasly,Toro Rosso,17,19,0.0,Brakes,,https://www.formuradar.com
+2018,16,Russian Grand Prix,2018-09-30,brendon_hartley,Brendon Hartley,Toro Rosso,20,20,0.0,Brakes,,https://www.formuradar.com
+2018,17,Japanese Grand Prix,2018-10-07,hamilton,Lewis Hamilton,Mercedes,1,1,25.0,Finished,5237062,https://www.formuradar.com
+2018,17,Japanese Grand Prix,2018-10-07,bottas,Valtteri Bottas,Mercedes,2,2,18.0,Finished,5249981,https://www.formuradar.com
+2018,17,Japanese Grand Prix,2018-10-07,max_verstappen,Max Verstappen,Red Bull,3,3,15.0,Finished,5251357,https://www.formuradar.com
+2018,17,Japanese Grand Prix,2018-10-07,ricciardo,Daniel Ricciardo,Red Bull,15,4,12.0,Finished,5256557,https://www.formuradar.com
+2018,17,Japanese Grand Prix,2018-10-07,raikkonen,Kimi Räikkönen,Ferrari,4,5,10.0,Finished,5288060,https://www.formuradar.com
+2018,17,Japanese Grand Prix,2018-10-07,vettel,Sebastian Vettel,Ferrari,8,6,8.0,Finished,5306935,https://www.formuradar.com
+2018,17,Japanese Grand Prix,2018-10-07,perez,Sergio Pérez,Force India,9,7,6.0,Finished,5316441,https://www.formuradar.com
+2018,17,Japanese Grand Prix,2018-10-07,grosjean,Romain Grosjean,Haas F1 Team,5,8,4.0,Finished,5324260,https://www.formuradar.com
+2018,17,Japanese Grand Prix,2018-10-07,ocon,Esteban Ocon,Force India,11,9,2.0,Finished,5325117,https://www.formuradar.com
+2018,17,Japanese Grand Prix,2018-10-07,sainz,Carlos Sainz,Renault,13,10,1.0,+1 Lap,,https://www.formuradar.com
+2018,17,Japanese Grand Prix,2018-10-07,gasly,Pierre Gasly,Toro Rosso,7,11,0.0,+1 Lap,,https://www.formuradar.com
+2018,17,Japanese Grand Prix,2018-10-07,ericsson,Marcus Ericsson,Sauber,20,12,0.0,+1 Lap,,https://www.formuradar.com
+2018,17,Japanese Grand Prix,2018-10-07,brendon_hartley,Brendon Hartley,Toro Rosso,6,13,0.0,+1 Lap,,https://www.formuradar.com
+2018,17,Japanese Grand Prix,2018-10-07,alonso,Fernando Alonso,McLaren,18,14,0.0,+1 Lap,,https://www.formuradar.com
+2018,17,Japanese Grand Prix,2018-10-07,vandoorne,Stoffel Vandoorne,McLaren,19,15,0.0,+1 Lap,,https://www.formuradar.com
+2018,17,Japanese Grand Prix,2018-10-07,sirotkin,Sergey Sirotkin,Williams,17,16,0.0,+1 Lap,,https://www.formuradar.com
+2018,17,Japanese Grand Prix,2018-10-07,stroll,Lance Stroll,Williams,14,17,0.0,+1 Lap,,https://www.formuradar.com
+2018,17,Japanese Grand Prix,2018-10-07,leclerc,Charles Leclerc,Sauber,10,18,0.0,Mechanical,,https://www.formuradar.com
+2018,17,Japanese Grand Prix,2018-10-07,hulkenberg,Nico Hülkenberg,Renault,16,19,0.0,Engine,,https://www.formuradar.com
+2018,17,Japanese Grand Prix,2018-10-07,kevin_magnussen,Kevin Magnussen,Haas F1 Team,12,20,0.0,Collision damage,,https://www.formuradar.com
+2018,18,United States Grand Prix,2018-10-21,raikkonen,Kimi Räikkönen,Ferrari,2,1,25.0,Finished,5658643,https://www.formuradar.com
+2018,18,United States Grand Prix,2018-10-21,max_verstappen,Max Verstappen,Red Bull,18,2,18.0,Finished,5659924,https://www.formuradar.com
+2018,18,United States Grand Prix,2018-10-21,hamilton,Lewis Hamilton,Mercedes,1,3,15.0,Finished,5660985,https://www.formuradar.com
+2018,18,United States Grand Prix,2018-10-21,vettel,Sebastian Vettel,Ferrari,5,4,12.0,Finished,5676865,https://www.formuradar.com
+2018,18,United States Grand Prix,2018-10-21,bottas,Valtteri Bottas,Mercedes,3,5,10.0,Finished,5683387,https://www.formuradar.com
+2018,18,United States Grand Prix,2018-10-21,hulkenberg,Nico Hülkenberg,Renault,7,6,8.0,Finished,5745853,https://www.formuradar.com
+2018,18,United States Grand Prix,2018-10-21,sainz,Carlos Sainz,Renault,11,7,6.0,Finished,5753637,https://www.formuradar.com
+2018,18,United States Grand Prix,2018-10-21,perez,Sergio Pérez,Force India,10,8,4.0,Finished,5759723,https://www.formuradar.com
+2018,18,United States Grand Prix,2018-10-21,brendon_hartley,Brendon Hartley,Toro Rosso,20,9,2.0,+1 Lap,,https://www.formuradar.com
+2018,18,United States Grand Prix,2018-10-21,ericsson,Marcus Ericsson,Sauber,16,10,1.0,+1 Lap,,https://www.formuradar.com
+2018,18,United States Grand Prix,2018-10-21,vandoorne,Stoffel Vandoorne,McLaren,17,11,0.0,+1 Lap,,https://www.formuradar.com
+2018,18,United States Grand Prix,2018-10-21,gasly,Pierre Gasly,Toro Rosso,19,12,0.0,+1 Lap,,https://www.formuradar.com
+2018,18,United States Grand Prix,2018-10-21,sirotkin,Sergey Sirotkin,Williams,14,13,0.0,+1 Lap,,https://www.formuradar.com
+2018,18,United States Grand Prix,2018-10-21,stroll,Lance Stroll,Williams,15,14,0.0,+2 Laps,,https://www.formuradar.com
+2018,18,United States Grand Prix,2018-10-21,leclerc,Charles Leclerc,Sauber,9,15,0.0,Collision damage,,https://www.formuradar.com
+2018,18,United States Grand Prix,2018-10-21,ricciardo,Daniel Ricciardo,Red Bull,4,16,0.0,Battery,,https://www.formuradar.com
+2018,18,United States Grand Prix,2018-10-21,grosjean,Romain Grosjean,Haas F1 Team,8,17,0.0,Collision damage,,https://www.formuradar.com
+2018,18,United States Grand Prix,2018-10-21,alonso,Fernando Alonso,McLaren,13,18,0.0,Collision,,https://www.formuradar.com
+2018,18,United States Grand Prix,2018-10-21,ocon,Esteban Ocon,Force India,6,19,0.0,Disqualified,,https://www.formuradar.com
+2018,18,United States Grand Prix,2018-10-21,kevin_magnussen,Kevin Magnussen,Haas F1 Team,12,20,0.0,Disqualified,,https://www.formuradar.com
+2018,19,Mexican Grand Prix,2018-10-28,max_verstappen,Max Verstappen,Red Bull,2,1,25.0,Finished,5908851,https://www.formuradar.com
+2018,19,Mexican Grand Prix,2018-10-28,vettel,Sebastian Vettel,Ferrari,4,2,18.0,Finished,5926167,https://www.formuradar.com
+2018,19,Mexican Grand Prix,2018-10-28,raikkonen,Kimi Räikkönen,Ferrari,6,3,15.0,Finished,5958765,https://www.formuradar.com
+2018,19,Mexican Grand Prix,2018-10-28,hamilton,Lewis Hamilton,Mercedes,3,4,12.0,Finished,5987589,https://www.formuradar.com
+2018,19,Mexican Grand Prix,2018-10-28,bottas,Valtteri Bottas,Mercedes,5,5,10.0,+1 Lap,,https://www.formuradar.com
+2018,19,Mexican Grand Prix,2018-10-28,hulkenberg,Nico Hülkenberg,Renault,7,6,8.0,+2 Laps,,https://www.formuradar.com
+2018,19,Mexican Grand Prix,2018-10-28,leclerc,Charles Leclerc,Sauber,9,7,6.0,+2 Laps,,https://www.formuradar.com
+2018,19,Mexican Grand Prix,2018-10-28,vandoorne,Stoffel Vandoorne,McLaren,15,8,4.0,+2 Laps,,https://www.formuradar.com
+2018,19,Mexican Grand Prix,2018-10-28,ericsson,Marcus Ericsson,Sauber,10,9,2.0,+2 Laps,,https://www.formuradar.com
+2018,19,Mexican Grand Prix,2018-10-28,gasly,Pierre Gasly,Toro Rosso,20,10,1.0,+2 Laps,,https://www.formuradar.com
+2018,19,Mexican Grand Prix,2018-10-28,ocon,Esteban Ocon,Force India,11,11,0.0,+2 Laps,,https://www.formuradar.com
+2018,19,Mexican Grand Prix,2018-10-28,stroll,Lance Stroll,Williams,17,12,0.0,+2 Laps,,https://www.formuradar.com
+2018,19,Mexican Grand Prix,2018-10-28,sirotkin,Sergey Sirotkin,Williams,19,13,0.0,+2 Laps,,https://www.formuradar.com
+2018,19,Mexican Grand Prix,2018-10-28,brendon_hartley,Brendon Hartley,Toro Rosso,14,14,0.0,+2 Laps,,https://www.formuradar.com
+2018,19,Mexican Grand Prix,2018-10-28,kevin_magnussen,Kevin Magnussen,Haas F1 Team,16,15,0.0,+2 Laps,,https://www.formuradar.com
+2018,19,Mexican Grand Prix,2018-10-28,grosjean,Romain Grosjean,Haas F1 Team,18,16,0.0,+3 Laps,,https://www.formuradar.com
+2018,19,Mexican Grand Prix,2018-10-28,ricciardo,Daniel Ricciardo,Red Bull,1,17,0.0,Engine,,https://www.formuradar.com
+2018,19,Mexican Grand Prix,2018-10-28,perez,Sergio Pérez,Force India,13,18,0.0,Brakes,,https://www.formuradar.com
+2018,19,Mexican Grand Prix,2018-10-28,sainz,Carlos Sainz,Renault,8,19,0.0,Suspension,,https://www.formuradar.com
+2018,19,Mexican Grand Prix,2018-10-28,alonso,Fernando Alonso,McLaren,12,20,0.0,Engine,,https://www.formuradar.com
+2018,20,Brazilian Grand Prix,2018-11-11,hamilton,Lewis Hamilton,Mercedes,1,1,25.0,Finished,5229066,https://www.formuradar.com
+2018,20,Brazilian Grand Prix,2018-11-11,max_verstappen,Max Verstappen,Red Bull,5,2,18.0,Finished,5230535,https://www.formuradar.com
+2018,20,Brazilian Grand Prix,2018-11-11,raikkonen,Kimi Räikkönen,Ferrari,4,3,15.0,Finished,5233830,https://www.formuradar.com
+2018,20,Brazilian Grand Prix,2018-11-11,ricciardo,Daniel Ricciardo,Red Bull,11,4,12.0,Finished,5234259,https://www.formuradar.com
+2018,20,Brazilian Grand Prix,2018-11-11,bottas,Valtteri Bottas,Mercedes,3,5,10.0,Finished,5252009,https://www.formuradar.com
+2018,20,Brazilian Grand Prix,2018-11-11,vettel,Sebastian Vettel,Ferrari,2,6,8.0,Finished,5256063,https://www.formuradar.com
+2018,20,Brazilian Grand Prix,2018-11-11,leclerc,Charles Leclerc,Sauber,7,7,6.0,Finished,5273265,https://www.formuradar.com
+2018,20,Brazilian Grand Prix,2018-11-11,grosjean,Romain Grosjean,Haas F1 Team,8,8,4.0,Finished,5280296,https://www.formuradar.com
+2018,20,Brazilian Grand Prix,2018-11-11,kevin_magnussen,Kevin Magnussen,Haas F1 Team,10,9,2.0,Finished,5281923,https://www.formuradar.com
+2018,20,Brazilian Grand Prix,2018-11-11,perez,Sergio Pérez,Force India,12,10,1.0,+1 Lap,,https://www.formuradar.com
+2018,20,Brazilian Grand Prix,2018-11-11,brendon_hartley,Brendon Hartley,Toro Rosso,16,11,0.0,+1 Lap,,https://www.formuradar.com
+2018,20,Brazilian Grand Prix,2018-11-11,sainz,Carlos Sainz,Renault,15,12,0.0,+1 Lap,,https://www.formuradar.com
+2018,20,Brazilian Grand Prix,2018-11-11,gasly,Pierre Gasly,Toro Rosso,9,13,0.0,+1 Lap,,https://www.formuradar.com
+2018,20,Brazilian Grand Prix,2018-11-11,vandoorne,Stoffel Vandoorne,McLaren,20,14,0.0,+1 Lap,,https://www.formuradar.com
+2018,20,Brazilian Grand Prix,2018-11-11,ocon,Esteban Ocon,Force India,18,15,0.0,+1 Lap,,https://www.formuradar.com
+2018,20,Brazilian Grand Prix,2018-11-11,sirotkin,Sergey Sirotkin,Williams,14,16,0.0,+2 Laps,,https://www.formuradar.com
+2018,20,Brazilian Grand Prix,2018-11-11,alonso,Fernando Alonso,McLaren,17,17,0.0,+2 Laps,,https://www.formuradar.com
+2018,20,Brazilian Grand Prix,2018-11-11,stroll,Lance Stroll,Williams,19,18,0.0,+2 Laps,,https://www.formuradar.com
+2018,20,Brazilian Grand Prix,2018-11-11,hulkenberg,Nico Hülkenberg,Renault,13,19,0.0,Overheating,,https://www.formuradar.com
+2018,20,Brazilian Grand Prix,2018-11-11,ericsson,Marcus Ericsson,Sauber,6,20,0.0,Collision,,https://www.formuradar.com
+2018,21,Abu Dhabi Grand Prix,2018-11-25,hamilton,Lewis Hamilton,Mercedes,1,1,25.0,Finished,5980382,https://www.formuradar.com
+2018,21,Abu Dhabi Grand Prix,2018-11-25,vettel,Sebastian Vettel,Ferrari,3,2,18.0,Finished,5982963,https://www.formuradar.com
+2018,21,Abu Dhabi Grand Prix,2018-11-25,max_verstappen,Max Verstappen,Red Bull,6,3,15.0,Finished,5993088,https://www.formuradar.com
+2018,21,Abu Dhabi Grand Prix,2018-11-25,ricciardo,Daniel Ricciardo,Red Bull,5,4,12.0,Finished,5995761,https://www.formuradar.com
+2018,21,Abu Dhabi Grand Prix,2018-11-25,bottas,Valtteri Bottas,Mercedes,2,5,10.0,Finished,6028339,https://www.formuradar.com
+2018,21,Abu Dhabi Grand Prix,2018-11-25,sainz,Carlos Sainz,Renault,11,6,8.0,Finished,6052930,https://www.formuradar.com
+2018,21,Abu Dhabi Grand Prix,2018-11-25,leclerc,Charles Leclerc,Sauber,8,7,6.0,Finished,6071171,https://www.formuradar.com
+2018,21,Abu Dhabi Grand Prix,2018-11-25,perez,Sergio Pérez,Force India,14,8,4.0,Finished,6071657,https://www.formuradar.com
+2018,21,Abu Dhabi Grand Prix,2018-11-25,grosjean,Romain Grosjean,Haas F1 Team,7,9,2.0,+1 Lap,,https://www.formuradar.com
+2018,21,Abu Dhabi Grand Prix,2018-11-25,kevin_magnussen,Kevin Magnussen,Haas F1 Team,13,10,1.0,+1 Lap,,https://www.formuradar.com
+2018,21,Abu Dhabi Grand Prix,2018-11-25,alonso,Fernando Alonso,McLaren,15,11,0.0,+1 Lap,,https://www.formuradar.com
+2018,21,Abu Dhabi Grand Prix,2018-11-25,brendon_hartley,Brendon Hartley,Toro Rosso,16,12,0.0,+1 Lap,,https://www.formuradar.com
+2018,21,Abu Dhabi Grand Prix,2018-11-25,stroll,Lance Stroll,Williams,20,13,0.0,+1 Lap,,https://www.formuradar.com
+2018,21,Abu Dhabi Grand Prix,2018-11-25,vandoorne,Stoffel Vandoorne,McLaren,18,14,0.0,+1 Lap,,https://www.formuradar.com
+2018,21,Abu Dhabi Grand Prix,2018-11-25,sirotkin,Sergey Sirotkin,Williams,19,15,0.0,+1 Lap,,https://www.formuradar.com
+2018,21,Abu Dhabi Grand Prix,2018-11-25,gasly,Pierre Gasly,Toro Rosso,17,16,0.0,Engine,,https://www.formuradar.com
+2018,21,Abu Dhabi Grand Prix,2018-11-25,ocon,Esteban Ocon,Force India,9,17,0.0,Engine,,https://www.formuradar.com
+2018,21,Abu Dhabi Grand Prix,2018-11-25,ericsson,Marcus Ericsson,Sauber,12,18,0.0,Power loss,,https://www.formuradar.com
+2018,21,Abu Dhabi Grand Prix,2018-11-25,raikkonen,Kimi Räikkönen,Ferrari,4,19,0.0,Power loss,,https://www.formuradar.com
+2018,21,Abu Dhabi Grand Prix,2018-11-25,hulkenberg,Nico Hülkenberg,Renault,10,20,0.0,Collision,,https://www.formuradar.com

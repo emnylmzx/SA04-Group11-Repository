@@ -1,0 +1,595 @@
+season,round,event,driver_id,driver,lap,duration_ms,source
+2020,1,Austrian Grand Prix,grosjean,Romain Grosjean,15,22962,https://www.formuradar.com
+2020,1,Austrian Grand Prix,raikkonen,Kimi Räikkönen,19,23135,https://www.formuradar.com
+2020,1,Austrian Grand Prix,giovinazzi,Antonio Giovinazzi,20,23644,https://www.formuradar.com
+2020,1,Austrian Grand Prix,russell,George Russell,20,21211,https://www.formuradar.com
+2020,1,Austrian Grand Prix,albon,Alexander Albon,21,21448,https://www.formuradar.com
+2020,1,Austrian Grand Prix,gasly,Pierre Gasly,21,22490,https://www.formuradar.com
+2020,1,Austrian Grand Prix,hamilton,Lewis Hamilton,21,21730,https://www.formuradar.com
+2020,1,Austrian Grand Prix,kvyat,Daniil Kvyat,21,22794,https://www.formuradar.com
+2020,1,Austrian Grand Prix,latifi,Nicholas Latifi,21,21961,https://www.formuradar.com
+2020,1,Austrian Grand Prix,leclerc,Charles Leclerc,21,22754,https://www.formuradar.com
+2020,1,Austrian Grand Prix,norris,Lando Norris,21,23627,https://www.formuradar.com
+2020,1,Austrian Grand Prix,ocon,Esteban Ocon,21,21698,https://www.formuradar.com
+2020,1,Austrian Grand Prix,perez,Sergio Pérez,21,22379,https://www.formuradar.com
+2020,1,Austrian Grand Prix,sainz,Carlos Sainz,21,23828,https://www.formuradar.com
+2020,1,Austrian Grand Prix,vettel,Sebastian Vettel,21,22221,https://www.formuradar.com
+2020,1,Austrian Grand Prix,bottas,Valtteri Bottas,22,21953,https://www.formuradar.com
+2020,1,Austrian Grand Prix,albon,Alexander Albon,46,21993,https://www.formuradar.com
+2020,1,Austrian Grand Prix,kvyat,Daniil Kvyat,46,21629,https://www.formuradar.com
+2020,1,Austrian Grand Prix,latifi,Nicholas Latifi,46,21928,https://www.formuradar.com
+2020,1,Austrian Grand Prix,leclerc,Charles Leclerc,46,21948,https://www.formuradar.com
+2020,1,Austrian Grand Prix,norris,Lando Norris,46,21915,https://www.formuradar.com
+2020,1,Austrian Grand Prix,raikkonen,Kimi Räikkönen,46,21476,https://www.formuradar.com
+2020,1,Austrian Grand Prix,vettel,Sebastian Vettel,46,22727,https://www.formuradar.com
+2020,1,Austrian Grand Prix,sainz,Carlos Sainz,47,21825,https://www.formuradar.com
+2020,1,Austrian Grand Prix,giovinazzi,Antonio Giovinazzi,50,22643,https://www.formuradar.com
+2020,1,Austrian Grand Prix,albon,Alexander Albon,51,17129,https://www.formuradar.com
+2020,1,Austrian Grand Prix,gasly,Pierre Gasly,51,19798,https://www.formuradar.com
+2020,1,Austrian Grand Prix,giovinazzi,Antonio Giovinazzi,51,19559,https://www.formuradar.com
+2020,1,Austrian Grand Prix,hamilton,Lewis Hamilton,51,16296,https://www.formuradar.com
+2020,1,Austrian Grand Prix,kvyat,Daniil Kvyat,51,19621,https://www.formuradar.com
+2020,1,Austrian Grand Prix,latifi,Nicholas Latifi,51,19311,https://www.formuradar.com
+2020,1,Austrian Grand Prix,leclerc,Charles Leclerc,51,18658,https://www.formuradar.com
+2020,1,Austrian Grand Prix,norris,Lando Norris,51,18169,https://www.formuradar.com
+2020,1,Austrian Grand Prix,ocon,Esteban Ocon,51,19482,https://www.formuradar.com
+2020,1,Austrian Grand Prix,perez,Sergio Pérez,51,16921,https://www.formuradar.com
+2020,1,Austrian Grand Prix,sainz,Carlos Sainz,51,19947,https://www.formuradar.com
+2020,1,Austrian Grand Prix,vettel,Sebastian Vettel,51,19231,https://www.formuradar.com
+2020,1,Austrian Grand Prix,bottas,Valtteri Bottas,52,16409,https://www.formuradar.com
+2020,2,Styrian Grand Prix,leclerc,Charles Leclerc,1,39713,https://www.formuradar.com
+2020,2,Styrian Grand Prix,gasly,Pierre Gasly,24,21947,https://www.formuradar.com
+2020,2,Styrian Grand Prix,max_verstappen,Max Verstappen,24,20948,https://www.formuradar.com
+2020,2,Styrian Grand Prix,hamilton,Lewis Hamilton,27,21626,https://www.formuradar.com
+2020,2,Styrian Grand Prix,kevin_magnussen,Kevin Magnussen,31,21997,https://www.formuradar.com
+2020,2,Styrian Grand Prix,latifi,Nicholas Latifi,32,22768,https://www.formuradar.com
+2020,2,Styrian Grand Prix,sainz,Carlos Sainz,32,25956,https://www.formuradar.com
+2020,2,Styrian Grand Prix,stroll,Lance Stroll,33,21852,https://www.formuradar.com
+2020,2,Styrian Grand Prix,bottas,Valtteri Bottas,34,21377,https://www.formuradar.com
+2020,2,Styrian Grand Prix,russell,George Russell,34,22287,https://www.formuradar.com
+2020,2,Styrian Grand Prix,albon,Alexander Albon,35,20201,https://www.formuradar.com
+2020,2,Styrian Grand Prix,kvyat,Daniil Kvyat,36,22218,https://www.formuradar.com
+2020,2,Styrian Grand Prix,grosjean,Romain Grosjean,37,22443,https://www.formuradar.com
+2020,2,Styrian Grand Prix,ricciardo,Daniel Ricciardo,37,21628,https://www.formuradar.com
+2020,2,Styrian Grand Prix,perez,Sergio Pérez,38,22755,https://www.formuradar.com
+2020,2,Styrian Grand Prix,giovinazzi,Antonio Giovinazzi,39,21688,https://www.formuradar.com
+2020,2,Styrian Grand Prix,norris,Lando Norris,39,22472,https://www.formuradar.com
+2020,2,Styrian Grand Prix,raikkonen,Kimi Räikkönen,44,21467,https://www.formuradar.com
+2020,2,Styrian Grand Prix,gasly,Pierre Gasly,49,22300,https://www.formuradar.com
+2020,2,Styrian Grand Prix,sainz,Carlos Sainz,66,21851,https://www.formuradar.com
+2020,2,Styrian Grand Prix,max_verstappen,Max Verstappen,68,21073,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,kvyat,Daniil Kvyat,1,23175,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,bottas,Valtteri Bottas,2,21675,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,leclerc,Charles Leclerc,2,21311,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,albon,Alexander Albon,3,23038,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,gasly,Pierre Gasly,3,22718,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,hamilton,Lewis Hamilton,3,25196,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,latifi,Nicholas Latifi,3,21587,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,perez,Sergio Pérez,3,23299,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,raikkonen,Kimi Räikkönen,3,22268,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,sainz,Carlos Sainz,3,27190,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,stroll,Lance Stroll,3,23138,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,vettel,Sebastian Vettel,3,28306,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,giovinazzi,Antonio Giovinazzi,4,22260,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,latifi,Nicholas Latifi,4,36338,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,max_verstappen,Max Verstappen,4,20741,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,norris,Lando Norris,4,23020,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,ocon,Esteban Ocon,4,24297,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,ricciardo,Daniel Ricciardo,4,21967,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,russell,George Russell,4,21162,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,kvyat,Daniil Kvyat,18,22644,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,russell,George Russell,19,21369,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,giovinazzi,Antonio Giovinazzi,20,23200,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,leclerc,Charles Leclerc,20,22591,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,vettel,Sebastian Vettel,29,21881,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,latifi,Nicholas Latifi,31,28411,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,ocon,Esteban Ocon,31,21833,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,bottas,Valtteri Bottas,33,21087,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,raikkonen,Kimi Räikkönen,33,27234,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,albon,Alexander Albon,34,22138,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,grosjean,Romain Grosjean,34,22594,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,kevin_magnussen,Kevin Magnussen,35,23650,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,norris,Lando Norris,35,22795,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,perez,Sergio Pérez,35,22067,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,stroll,Lance Stroll,35,22519,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,max_verstappen,Max Verstappen,36,21301,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,hamilton,Lewis Hamilton,37,22221,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,latifi,Nicholas Latifi,39,21862,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,giovinazzi,Antonio Giovinazzi,40,21864,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,sainz,Carlos Sainz,40,22442,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,ricciardo,Daniel Ricciardo,43,22096,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,bottas,Valtteri Bottas,49,21644,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,russell,George Russell,50,22055,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,latifi,Nicholas Latifi,52,25828,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,stroll,Lance Stroll,52,22047,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,hamilton,Lewis Hamilton,66,22406,https://www.formuradar.com
+2020,4,British Grand Prix,albon,Alexander Albon,6,28835,https://www.formuradar.com
+2020,4,British Grand Prix,gasly,Pierre Gasly,12,29416,https://www.formuradar.com
+2020,4,British Grand Prix,giovinazzi,Antonio Giovinazzi,12,31534,https://www.formuradar.com
+2020,4,British Grand Prix,latifi,Nicholas Latifi,12,27207,https://www.formuradar.com
+2020,4,British Grand Prix,norris,Lando Norris,12,30361,https://www.formuradar.com
+2020,4,British Grand Prix,ocon,Esteban Ocon,12,30758,https://www.formuradar.com
+2020,4,British Grand Prix,raikkonen,Kimi Räikkönen,12,36623,https://www.formuradar.com
+2020,4,British Grand Prix,ricciardo,Daniel Ricciardo,12,29615,https://www.formuradar.com
+2020,4,British Grand Prix,russell,George Russell,12,29305,https://www.formuradar.com
+2020,4,British Grand Prix,vettel,Sebastian Vettel,12,29432,https://www.formuradar.com
+2020,4,British Grand Prix,bottas,Valtteri Bottas,13,30575,https://www.formuradar.com
+2020,4,British Grand Prix,hamilton,Lewis Hamilton,13,28824,https://www.formuradar.com
+2020,4,British Grand Prix,leclerc,Charles Leclerc,13,29524,https://www.formuradar.com
+2020,4,British Grand Prix,max_verstappen,Max Verstappen,13,28452,https://www.formuradar.com
+2020,4,British Grand Prix,sainz,Carlos Sainz,13,28515,https://www.formuradar.com
+2020,4,British Grand Prix,stroll,Lance Stroll,13,28740,https://www.formuradar.com
+2020,4,British Grand Prix,albon,Alexander Albon,30,33292,https://www.formuradar.com
+2020,4,British Grand Prix,grosjean,Romain Grosjean,36,33801,https://www.formuradar.com
+2020,4,British Grand Prix,raikkonen,Kimi Räikkönen,47,43970,https://www.formuradar.com
+2020,4,British Grand Prix,bottas,Valtteri Bottas,50,33578,https://www.formuradar.com
+2020,4,British Grand Prix,max_verstappen,Max Verstappen,50,28256,https://www.formuradar.com
+2020,4,British Grand Prix,sainz,Carlos Sainz,51,36272,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,albon,Alexander Albon,6,28370,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,gasly,Pierre Gasly,7,28360,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,giovinazzi,Antonio Giovinazzi,7,26987,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,russell,George Russell,8,28379,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,kevin_magnussen,Kevin Magnussen,9,28705,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,latifi,Nicholas Latifi,9,28670,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,norris,Lando Norris,12,27934,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,bottas,Valtteri Bottas,13,28438,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,hamilton,Lewis Hamilton,14,28378,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,ricciardo,Daniel Ricciardo,14,28579,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,hulkenberg,Nico Hülkenberg,15,28998,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,grosjean,Romain Grosjean,17,29045,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,leclerc,Charles Leclerc,18,29455,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,stroll,Lance Stroll,18,28139,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,kvyat,Daniil Kvyat,19,25148,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,kevin_magnussen,Kevin Magnussen,20,29402,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,ocon,Esteban Ocon,22,28127,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,sainz,Carlos Sainz,22,35832,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,vettel,Sebastian Vettel,22,28140,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,gasly,Pierre Gasly,23,30472,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,russell,George Russell,24,28322,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,latifi,Nicholas Latifi,26,28053,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,max_verstappen,Max Verstappen,26,29138,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,raikkonen,Kimi Räikkönen,26,29297,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,ricciardo,Daniel Ricciardo,26,28243,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,norris,Lando Norris,29,28820,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,albon,Alexander Albon,30,28094,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,hulkenberg,Nico Hülkenberg,30,28372,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,stroll,Lance Stroll,31,27977,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,bottas,Valtteri Bottas,32,28130,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,max_verstappen,Max Verstappen,32,29008,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,giovinazzi,Antonio Giovinazzi,33,27644,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,vettel,Sebastian Vettel,33,28408,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,sainz,Carlos Sainz,34,28750,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,kvyat,Daniil Kvyat,35,28409,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,ricciardo,Daniel Ricciardo,35,28042,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,grosjean,Romain Grosjean,38,29795,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,russell,George Russell,39,27258,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,hamilton,Lewis Hamilton,41,29587,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,hulkenberg,Nico Hülkenberg,44,28727,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,latifi,Nicholas Latifi,46,29058,https://www.formuradar.com
+2020,6,Spanish Grand Prix,albon,Alexander Albon,17,21688,https://www.formuradar.com
+2020,6,Spanish Grand Prix,russell,George Russell,19,22707,https://www.formuradar.com
+2020,6,Spanish Grand Prix,raikkonen,Kimi Räikkönen,20,22378,https://www.formuradar.com
+2020,6,Spanish Grand Prix,gasly,Pierre Gasly,21,22245,https://www.formuradar.com
+2020,6,Spanish Grand Prix,giovinazzi,Antonio Giovinazzi,21,22093,https://www.formuradar.com
+2020,6,Spanish Grand Prix,kvyat,Daniil Kvyat,21,23044,https://www.formuradar.com
+2020,6,Spanish Grand Prix,max_verstappen,Max Verstappen,21,21646,https://www.formuradar.com
+2020,6,Spanish Grand Prix,norris,Lando Norris,21,21368,https://www.formuradar.com
+2020,6,Spanish Grand Prix,sainz,Carlos Sainz,22,22069,https://www.formuradar.com
+2020,6,Spanish Grand Prix,bottas,Valtteri Bottas,23,22308,https://www.formuradar.com
+2020,6,Spanish Grand Prix,hamilton,Lewis Hamilton,23,23395,https://www.formuradar.com
+2020,6,Spanish Grand Prix,stroll,Lance Stroll,27,22672,https://www.formuradar.com
+2020,6,Spanish Grand Prix,kevin_magnussen,Kevin Magnussen,28,24124,https://www.formuradar.com
+2020,6,Spanish Grand Prix,latifi,Nicholas Latifi,28,22403,https://www.formuradar.com
+2020,6,Spanish Grand Prix,leclerc,Charles Leclerc,29,22274,https://www.formuradar.com
+2020,6,Spanish Grand Prix,perez,Sergio Pérez,29,22941,https://www.formuradar.com
+2020,6,Spanish Grand Prix,vettel,Sebastian Vettel,29,21842,https://www.formuradar.com
+2020,6,Spanish Grand Prix,grosjean,Romain Grosjean,32,23242,https://www.formuradar.com
+2020,6,Spanish Grand Prix,ocon,Esteban Ocon,34,22356,https://www.formuradar.com
+2020,6,Spanish Grand Prix,ricciardo,Daniel Ricciardo,35,21900,https://www.formuradar.com
+2020,6,Spanish Grand Prix,russell,George Russell,35,21904,https://www.formuradar.com
+2020,6,Spanish Grand Prix,albon,Alexander Albon,39,21808,https://www.formuradar.com
+2020,6,Spanish Grand Prix,max_verstappen,Max Verstappen,41,21596,https://www.formuradar.com
+2020,6,Spanish Grand Prix,sainz,Carlos Sainz,41,22193,https://www.formuradar.com
+2020,6,Spanish Grand Prix,gasly,Pierre Gasly,42,22390,https://www.formuradar.com
+2020,6,Spanish Grand Prix,stroll,Lance Stroll,42,22707,https://www.formuradar.com
+2020,6,Spanish Grand Prix,norris,Lando Norris,44,21744,https://www.formuradar.com
+2020,6,Spanish Grand Prix,raikkonen,Kimi Räikkönen,44,22205,https://www.formuradar.com
+2020,6,Spanish Grand Prix,giovinazzi,Antonio Giovinazzi,45,21791,https://www.formuradar.com
+2020,6,Spanish Grand Prix,kvyat,Daniil Kvyat,45,22058,https://www.formuradar.com
+2020,6,Spanish Grand Prix,bottas,Valtteri Bottas,48,22121,https://www.formuradar.com
+2020,6,Spanish Grand Prix,latifi,Nicholas Latifi,49,22545,https://www.formuradar.com
+2020,6,Spanish Grand Prix,hamilton,Lewis Hamilton,50,21822,https://www.formuradar.com
+2020,6,Spanish Grand Prix,grosjean,Romain Grosjean,62,23983,https://www.formuradar.com
+2020,6,Spanish Grand Prix,bottas,Valtteri Bottas,64,22603,https://www.formuradar.com
+2020,7,Belgian Grand Prix,grosjean,Romain Grosjean,10,23665,https://www.formuradar.com
+2020,7,Belgian Grand Prix,kevin_magnussen,Kevin Magnussen,10,23197,https://www.formuradar.com
+2020,7,Belgian Grand Prix,latifi,Nicholas Latifi,10,23741,https://www.formuradar.com
+2020,7,Belgian Grand Prix,leclerc,Charles Leclerc,10,30679,https://www.formuradar.com
+2020,7,Belgian Grand Prix,raikkonen,Kimi Räikkönen,10,22869,https://www.formuradar.com
+2020,7,Belgian Grand Prix,albon,Alexander Albon,11,22686,https://www.formuradar.com
+2020,7,Belgian Grand Prix,bottas,Valtteri Bottas,11,25467,https://www.formuradar.com
+2020,7,Belgian Grand Prix,hamilton,Lewis Hamilton,11,23243,https://www.formuradar.com
+2020,7,Belgian Grand Prix,kvyat,Daniil Kvyat,11,23719,https://www.formuradar.com
+2020,7,Belgian Grand Prix,max_verstappen,Max Verstappen,11,23173,https://www.formuradar.com
+2020,7,Belgian Grand Prix,norris,Lando Norris,11,23021,https://www.formuradar.com
+2020,7,Belgian Grand Prix,ocon,Esteban Ocon,11,24296,https://www.formuradar.com
+2020,7,Belgian Grand Prix,ricciardo,Daniel Ricciardo,11,23909,https://www.formuradar.com
+2020,7,Belgian Grand Prix,stroll,Lance Stroll,11,23702,https://www.formuradar.com
+2020,7,Belgian Grand Prix,vettel,Sebastian Vettel,11,22994,https://www.formuradar.com
+2020,7,Belgian Grand Prix,perez,Sergio Pérez,18,23406,https://www.formuradar.com
+2020,7,Belgian Grand Prix,leclerc,Charles Leclerc,24,25141,https://www.formuradar.com
+2020,7,Belgian Grand Prix,gasly,Pierre Gasly,26,22682,https://www.formuradar.com
+2020,7,Belgian Grand Prix,latifi,Nicholas Latifi,30,23503,https://www.formuradar.com
+2020,7,Belgian Grand Prix,kevin_magnussen,Kevin Magnussen,35,24365,https://www.formuradar.com
+2020,8,Italian Grand Prix,kevin_magnussen,Kevin Magnussen,1,40061,https://www.formuradar.com
+2020,8,Italian Grand Prix,latifi,Nicholas Latifi,16,26350,https://www.formuradar.com
+2020,8,Italian Grand Prix,leclerc,Charles Leclerc,17,24348,https://www.formuradar.com
+2020,8,Italian Grand Prix,raikkonen,Kimi Räikkönen,18,24459,https://www.formuradar.com
+2020,8,Italian Grand Prix,gasly,Pierre Gasly,19,24094,https://www.formuradar.com
+2020,8,Italian Grand Prix,giovinazzi,Antonio Giovinazzi,20,23996,https://www.formuradar.com
+2020,8,Italian Grand Prix,hamilton,Lewis Hamilton,20,24654,https://www.formuradar.com
+2020,8,Italian Grand Prix,albon,Alexander Albon,22,29672,https://www.formuradar.com
+2020,8,Italian Grand Prix,bottas,Valtteri Bottas,22,24389,https://www.formuradar.com
+2020,8,Italian Grand Prix,grosjean,Romain Grosjean,22,25942,https://www.formuradar.com
+2020,8,Italian Grand Prix,kvyat,Daniil Kvyat,22,25931,https://www.formuradar.com
+2020,8,Italian Grand Prix,max_verstappen,Max Verstappen,22,26163,https://www.formuradar.com
+2020,8,Italian Grand Prix,norris,Lando Norris,22,24623,https://www.formuradar.com
+2020,8,Italian Grand Prix,ocon,Esteban Ocon,22,25268,https://www.formuradar.com
+2020,8,Italian Grand Prix,perez,Sergio Pérez,22,26677,https://www.formuradar.com
+2020,8,Italian Grand Prix,ricciardo,Daniel Ricciardo,22,25479,https://www.formuradar.com
+2020,8,Italian Grand Prix,russell,George Russell,22,25311,https://www.formuradar.com
+2020,8,Italian Grand Prix,sainz,Carlos Sainz,22,24424,https://www.formuradar.com
+2020,8,Italian Grand Prix,albon,Alexander Albon,26,1528251,https://www.formuradar.com
+2020,8,Italian Grand Prix,bottas,Valtteri Bottas,26,1521966,https://www.formuradar.com
+2020,8,Italian Grand Prix,gasly,Pierre Gasly,26,1519818,https://www.formuradar.com
+2020,8,Italian Grand Prix,giovinazzi,Antonio Giovinazzi,26,1521754,https://www.formuradar.com
+2020,8,Italian Grand Prix,grosjean,Romain Grosjean,26,1530147,https://www.formuradar.com
+2020,8,Italian Grand Prix,hamilton,Lewis Hamilton,26,1516867,https://www.formuradar.com
+2020,8,Italian Grand Prix,kvyat,Daniil Kvyat,26,1524100,https://www.formuradar.com
+2020,8,Italian Grand Prix,latifi,Nicholas Latifi,26,1522921,https://www.formuradar.com
+2020,8,Italian Grand Prix,max_verstappen,Max Verstappen,26,1522775,https://www.formuradar.com
+2020,8,Italian Grand Prix,norris,Lando Norris,26,1521958,https://www.formuradar.com
+2020,8,Italian Grand Prix,ocon,Esteban Ocon,26,1523176,https://www.formuradar.com
+2020,8,Italian Grand Prix,perez,Sergio Pérez,26,1524693,https://www.formuradar.com
+2020,8,Italian Grand Prix,raikkonen,Kimi Räikkönen,26,1520932,https://www.formuradar.com
+2020,8,Italian Grand Prix,ricciardo,Daniel Ricciardo,26,1523578,https://www.formuradar.com
+2020,8,Italian Grand Prix,russell,George Russell,26,1527702,https://www.formuradar.com
+2020,8,Italian Grand Prix,sainz,Carlos Sainz,26,1522129,https://www.formuradar.com
+2020,8,Italian Grand Prix,stroll,Lance Stroll,26,1517306,https://www.formuradar.com
+2020,8,Italian Grand Prix,hamilton,Lewis Hamilton,28,31641,https://www.formuradar.com
+2020,8,Italian Grand Prix,giovinazzi,Antonio Giovinazzi,30,31424,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,raikkonen,Kimi Räikkönen,1,30627,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,vettel,Sebastian Vettel,1,33511,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,albon,Alexander Albon,7,17606,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,bottas,Valtteri Bottas,7,17474,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,grosjean,Romain Grosjean,7,24768,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,hamilton,Lewis Hamilton,7,17539,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,kvyat,Daniil Kvyat,7,17520,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,leclerc,Charles Leclerc,7,17534,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,norris,Lando Norris,7,17867,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,ocon,Esteban Ocon,7,17449,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,perez,Sergio Pérez,7,17615,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,raikkonen,Kimi Räikkönen,7,17696,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,ricciardo,Daniel Ricciardo,7,17139,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,russell,George Russell,7,18384,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,stroll,Lance Stroll,7,17614,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,vettel,Sebastian Vettel,7,17525,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,albon,Alexander Albon,8,1438755,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,bottas,Valtteri Bottas,8,1436382,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,grosjean,Romain Grosjean,8,1450573,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,hamilton,Lewis Hamilton,8,1436683,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,kvyat,Daniil Kvyat,8,1446043,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,leclerc,Charles Leclerc,8,1436790,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,norris,Lando Norris,8,1445610,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,perez,Sergio Pérez,8,1441549,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,raikkonen,Kimi Räikkönen,8,1450184,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,ricciardo,Daniel Ricciardo,8,1440936,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,russell,George Russell,8,1447221,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,stroll,Lance Stroll,8,1439485,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,vettel,Sebastian Vettel,8,1449517,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,leclerc,Charles Leclerc,21,23459,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,raikkonen,Kimi Räikkönen,27,33296,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,ricciardo,Daniel Ricciardo,27,22776,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,grosjean,Romain Grosjean,28,23739,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,perez,Sergio Pérez,28,23164,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,vettel,Sebastian Vettel,28,23016,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,kvyat,Daniil Kvyat,29,23143,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,norris,Lando Norris,29,27603,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,russell,George Russell,29,23662,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,stroll,Lance Stroll,30,22834,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,bottas,Valtteri Bottas,31,23058,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,albon,Alexander Albon,32,22478,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,hamilton,Lewis Hamilton,32,22434,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,leclerc,Charles Leclerc,37,23369,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,grosjean,Romain Grosjean,42,23984,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,raikkonen,Kimi Räikkönen,42,28980,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,albon,Alexander Albon,43,22948,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,bottas,Valtteri Bottas,43,23241,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,kvyat,Daniil Kvyat,43,22457,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,norris,Lando Norris,43,24784,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,perez,Sergio Pérez,43,23694,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,ricciardo,Daniel Ricciardo,43,22942,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,russell,George Russell,43,23460,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,vettel,Sebastian Vettel,43,22482,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,grosjean,Romain Grosjean,44,1181813,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,hamilton,Lewis Hamilton,44,22917,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,raikkonen,Kimi Räikkönen,44,1180724,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,albon,Alexander Albon,45,1302414,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,bottas,Valtteri Bottas,45,1301922,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,hamilton,Lewis Hamilton,45,1300821,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,kvyat,Daniil Kvyat,45,1290312,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,leclerc,Charles Leclerc,45,1285178,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,norris,Lando Norris,45,1292970,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,perez,Sergio Pérez,45,1299719,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,ricciardo,Daniel Ricciardo,45,1299798,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,russell,George Russell,45,1269303,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,vettel,Sebastian Vettel,45,1266682,https://www.formuradar.com
+2020,10,Russian Grand Prix,albon,Alexander Albon,1,30225,https://www.formuradar.com
+2020,10,Russian Grand Prix,norris,Lando Norris,1,37129,https://www.formuradar.com
+2020,10,Russian Grand Prix,russell,George Russell,1,30150,https://www.formuradar.com
+2020,10,Russian Grand Prix,russell,George Russell,14,28434,https://www.formuradar.com
+2020,10,Russian Grand Prix,ricciardo,Daniel Ricciardo,15,30117,https://www.formuradar.com
+2020,10,Russian Grand Prix,giovinazzi,Antonio Giovinazzi,16,30539,https://www.formuradar.com
+2020,10,Russian Grand Prix,hamilton,Lewis Hamilton,16,41324,https://www.formuradar.com
+2020,10,Russian Grand Prix,grosjean,Romain Grosjean,17,27163,https://www.formuradar.com
+2020,10,Russian Grand Prix,latifi,Nicholas Latifi,17,29820,https://www.formuradar.com
+2020,10,Russian Grand Prix,gasly,Pierre Gasly,18,31515,https://www.formuradar.com
+2020,10,Russian Grand Prix,ocon,Esteban Ocon,18,30057,https://www.formuradar.com
+2020,10,Russian Grand Prix,kevin_magnussen,Kevin Magnussen,19,30195,https://www.formuradar.com
+2020,10,Russian Grand Prix,perez,Sergio Pérez,20,29875,https://www.formuradar.com
+2020,10,Russian Grand Prix,max_verstappen,Max Verstappen,25,28751,https://www.formuradar.com
+2020,10,Russian Grand Prix,bottas,Valtteri Bottas,26,29724,https://www.formuradar.com
+2020,10,Russian Grand Prix,albon,Alexander Albon,27,30105,https://www.formuradar.com
+2020,10,Russian Grand Prix,leclerc,Charles Leclerc,28,30304,https://www.formuradar.com
+2020,10,Russian Grand Prix,kvyat,Daniil Kvyat,30,29667,https://www.formuradar.com
+2020,10,Russian Grand Prix,vettel,Sebastian Vettel,30,29342,https://www.formuradar.com
+2020,10,Russian Grand Prix,raikkonen,Kimi Räikkönen,35,33178,https://www.formuradar.com
+2020,10,Russian Grand Prix,gasly,Pierre Gasly,42,29388,https://www.formuradar.com
+2020,10,Russian Grand Prix,grosjean,Romain Grosjean,42,29986,https://www.formuradar.com
+2020,10,Russian Grand Prix,norris,Lando Norris,47,31318,https://www.formuradar.com
+2020,10,Russian Grand Prix,russell,George Russell,50,29658,https://www.formuradar.com
+2020,11,Eifel Grand Prix,albon,Alexander Albon,7,23617,https://www.formuradar.com
+2020,11,Eifel Grand Prix,leclerc,Charles Leclerc,10,22583,https://www.formuradar.com
+2020,11,Eifel Grand Prix,raikkonen,Kimi Räikkönen,10,22798,https://www.formuradar.com
+2020,11,Eifel Grand Prix,russell,George Russell,11,22455,https://www.formuradar.com
+2020,11,Eifel Grand Prix,vettel,Sebastian Vettel,11,22567,https://www.formuradar.com
+2020,11,Eifel Grand Prix,bottas,Valtteri Bottas,13,22626,https://www.formuradar.com
+2020,11,Eifel Grand Prix,kevin_magnussen,Kevin Magnussen,14,22990,https://www.formuradar.com
+2020,11,Eifel Grand Prix,latifi,Nicholas Latifi,14,24676,https://www.formuradar.com
+2020,11,Eifel Grand Prix,giovinazzi,Antonio Giovinazzi,15,22114,https://www.formuradar.com
+2020,11,Eifel Grand Prix,hamilton,Lewis Hamilton,16,23990,https://www.formuradar.com
+2020,11,Eifel Grand Prix,max_verstappen,Max Verstappen,16,22110,https://www.formuradar.com
+2020,11,Eifel Grand Prix,ricciardo,Daniel Ricciardo,16,22144,https://www.formuradar.com
+2020,11,Eifel Grand Prix,kvyat,Daniil Kvyat,17,30808,https://www.formuradar.com
+2020,11,Eifel Grand Prix,grosjean,Romain Grosjean,28,23635,https://www.formuradar.com
+2020,11,Eifel Grand Prix,perez,Sergio Pérez,28,22918,https://www.formuradar.com
+2020,11,Eifel Grand Prix,sainz,Carlos Sainz,28,22638,https://www.formuradar.com
+2020,11,Eifel Grand Prix,hulkenberg,Nico Hülkenberg,29,22707,https://www.formuradar.com
+2020,11,Eifel Grand Prix,norris,Lando Norris,29,21998,https://www.formuradar.com
+2020,11,Eifel Grand Prix,gasly,Pierre Gasly,30,22616,https://www.formuradar.com
+2020,11,Eifel Grand Prix,latifi,Nicholas Latifi,33,23973,https://www.formuradar.com
+2020,11,Eifel Grand Prix,kevin_magnussen,Kevin Magnussen,34,23111,https://www.formuradar.com
+2020,11,Eifel Grand Prix,leclerc,Charles Leclerc,35,23066,https://www.formuradar.com
+2020,11,Eifel Grand Prix,giovinazzi,Antonio Giovinazzi,36,22174,https://www.formuradar.com
+2020,11,Eifel Grand Prix,vettel,Sebastian Vettel,41,24356,https://www.formuradar.com
+2020,11,Eifel Grand Prix,gasly,Pierre Gasly,44,22935,https://www.formuradar.com
+2020,11,Eifel Grand Prix,hulkenberg,Nico Hülkenberg,44,22610,https://www.formuradar.com
+2020,11,Eifel Grand Prix,kvyat,Daniil Kvyat,44,22537,https://www.formuradar.com
+2020,11,Eifel Grand Prix,raikkonen,Kimi Räikkönen,44,33112,https://www.formuradar.com
+2020,11,Eifel Grand Prix,ricciardo,Daniel Ricciardo,44,22521,https://www.formuradar.com
+2020,11,Eifel Grand Prix,sainz,Carlos Sainz,44,22490,https://www.formuradar.com
+2020,11,Eifel Grand Prix,hamilton,Lewis Hamilton,45,23073,https://www.formuradar.com
+2020,11,Eifel Grand Prix,max_verstappen,Max Verstappen,45,22375,https://www.formuradar.com
+2020,11,Eifel Grand Prix,perez,Sergio Pérez,45,22528,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,perez,Sergio Pérez,1,26125,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,raikkonen,Kimi Räikkönen,11,29097,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,ricciardo,Daniel Ricciardo,14,26920,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,norris,Lando Norris,18,34797,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,stroll,Lance Stroll,18,36340,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,albon,Alexander Albon,19,26287,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,max_verstappen,Max Verstappen,23,26386,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,latifi,Nicholas Latifi,24,28710,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,kvyat,Daniil Kvyat,25,27239,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,grosjean,Romain Grosjean,26,26954,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,sainz,Carlos Sainz,26,27279,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,vettel,Sebastian Vettel,27,24006,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,gasly,Pierre Gasly,28,27236,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,giovinazzi,Antonio Giovinazzi,28,26450,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,kevin_magnussen,Kevin Magnussen,31,27352,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,leclerc,Charles Leclerc,34,26948,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,stroll,Lance Stroll,34,37494,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,russell,George Russell,36,32972,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,hamilton,Lewis Hamilton,40,27168,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,bottas,Valtteri Bottas,41,26504,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,norris,Lando Norris,43,27750,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,perez,Sergio Pérez,45,26655,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,albon,Alexander Albon,46,25998,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,ocon,Esteban Ocon,53,28436,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,kvyat,Daniil Kvyat,55,32753,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,stroll,Lance Stroll,1,34815,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,grosjean,Romain Grosjean,9,30101,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,giovinazzi,Antonio Giovinazzi,10,29739,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,russell,George Russell,11,29977,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,leclerc,Charles Leclerc,13,30358,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,norris,Lando Norris,13,29681,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,ocon,Esteban Ocon,13,31741,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,albon,Alexander Albon,14,30177,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,kvyat,Daniil Kvyat,14,30264,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,ricciardo,Daniel Ricciardo,14,30269,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,sainz,Carlos Sainz,17,30252,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,max_verstappen,Max Verstappen,18,29430,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,bottas,Valtteri Bottas,19,29579,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,kevin_magnussen,Kevin Magnussen,27,30111,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,perez,Sergio Pérez,27,30282,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,stroll,Lance Stroll,29,30950,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,hamilton,Lewis Hamilton,30,30371,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,latifi,Nicholas Latifi,34,30146,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,vettel,Sebastian Vettel,39,40468,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,raikkonen,Kimi Räikkönen,48,29827,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,grosjean,Romain Grosjean,50,31188,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,bottas,Valtteri Bottas,51,30453,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,kvyat,Daniil Kvyat,51,29838,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,perez,Sergio Pérez,51,30882,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,sainz,Carlos Sainz,51,30643,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,vettel,Sebastian Vettel,51,29880,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,hamilton,Lewis Hamilton,52,30924,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,stroll,Lance Stroll,52,36894,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,norris,Lando Norris,53,30196,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,albon,Alexander Albon,59,29558,https://www.formuradar.com
+2020,14,Turkish Grand Prix,ocon,Esteban Ocon,1,25736,https://www.formuradar.com
+2020,14,Turkish Grand Prix,leclerc,Charles Leclerc,6,24185,https://www.formuradar.com
+2020,14,Turkish Grand Prix,bottas,Valtteri Bottas,7,23173,https://www.formuradar.com
+2020,14,Turkish Grand Prix,giovinazzi,Antonio Giovinazzi,8,25421,https://www.formuradar.com
+2020,14,Turkish Grand Prix,grosjean,Romain Grosjean,8,26651,https://www.formuradar.com
+2020,14,Turkish Grand Prix,hamilton,Lewis Hamilton,8,23871,https://www.formuradar.com
+2020,14,Turkish Grand Prix,kevin_magnussen,Kevin Magnussen,8,24091,https://www.formuradar.com
+2020,14,Turkish Grand Prix,kvyat,Daniil Kvyat,8,23380,https://www.formuradar.com
+2020,14,Turkish Grand Prix,latifi,Nicholas Latifi,8,24711,https://www.formuradar.com
+2020,14,Turkish Grand Prix,raikkonen,Kimi Räikkönen,8,30780,https://www.formuradar.com
+2020,14,Turkish Grand Prix,vettel,Sebastian Vettel,8,24032,https://www.formuradar.com
+2020,14,Turkish Grand Prix,norris,Lando Norris,9,22680,https://www.formuradar.com
+2020,14,Turkish Grand Prix,stroll,Lance Stroll,9,24957,https://www.formuradar.com
+2020,14,Turkish Grand Prix,gasly,Pierre Gasly,10,23724,https://www.formuradar.com
+2020,14,Turkish Grand Prix,ocon,Esteban Ocon,10,23520,https://www.formuradar.com
+2020,14,Turkish Grand Prix,perez,Sergio Pérez,10,25130,https://www.formuradar.com
+2020,14,Turkish Grand Prix,ricciardo,Daniel Ricciardo,10,23467,https://www.formuradar.com
+2020,14,Turkish Grand Prix,sainz,Carlos Sainz,10,23345,https://www.formuradar.com
+2020,14,Turkish Grand Prix,max_verstappen,Max Verstappen,11,24242,https://www.formuradar.com
+2020,14,Turkish Grand Prix,albon,Alexander Albon,12,22663,https://www.formuradar.com
+2020,14,Turkish Grand Prix,max_verstappen,Max Verstappen,18,21874,https://www.formuradar.com
+2020,14,Turkish Grand Prix,leclerc,Charles Leclerc,30,23695,https://www.formuradar.com
+2020,14,Turkish Grand Prix,raikkonen,Kimi Räikkönen,30,31261,https://www.formuradar.com
+2020,14,Turkish Grand Prix,ricciardo,Daniel Ricciardo,32,23201,https://www.formuradar.com
+2020,14,Turkish Grand Prix,russell,George Russell,32,22686,https://www.formuradar.com
+2020,14,Turkish Grand Prix,gasly,Pierre Gasly,33,23297,https://www.formuradar.com
+2020,14,Turkish Grand Prix,sainz,Carlos Sainz,33,23580,https://www.formuradar.com
+2020,14,Turkish Grand Prix,vettel,Sebastian Vettel,33,25343,https://www.formuradar.com
+2020,14,Turkish Grand Prix,albon,Alexander Albon,34,22527,https://www.formuradar.com
+2020,14,Turkish Grand Prix,kevin_magnussen,Kevin Magnussen,34,154050,https://www.formuradar.com
+2020,14,Turkish Grand Prix,grosjean,Romain Grosjean,36,31437,https://www.formuradar.com
+2020,14,Turkish Grand Prix,norris,Lando Norris,36,23751,https://www.formuradar.com
+2020,14,Turkish Grand Prix,stroll,Lance Stroll,36,23687,https://www.formuradar.com
+2020,14,Turkish Grand Prix,latifi,Nicholas Latifi,38,36613,https://www.formuradar.com
+2020,14,Turkish Grand Prix,russell,George Russell,42,22948,https://www.formuradar.com
+2020,14,Turkish Grand Prix,max_verstappen,Max Verstappen,43,22934,https://www.formuradar.com
+2020,14,Turkish Grand Prix,bottas,Valtteri Bottas,46,22790,https://www.formuradar.com
+2020,14,Turkish Grand Prix,raikkonen,Kimi Räikkönen,50,23184,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,albon,Alexander Albon,1,4761717,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,bottas,Valtteri Bottas,1,4759112,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,gasly,Pierre Gasly,1,4760469,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,giovinazzi,Antonio Giovinazzi,1,4754907,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,hamilton,Lewis Hamilton,1,4764028,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,kevin_magnussen,Kevin Magnussen,1,4756322,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,kvyat,Daniil Kvyat,1,4763000,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,latifi,Nicholas Latifi,1,4757718,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,leclerc,Charles Leclerc,1,4754272,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,max_verstappen,Max Verstappen,1,4764621,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,norris,Lando Norris,1,4753899,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,ocon,Esteban Ocon,1,4760936,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,perez,Sergio Pérez,1,4763437,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,raikkonen,Kimi Räikkönen,1,4761554,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,ricciardo,Daniel Ricciardo,1,4760395,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,russell,George Russell,1,4763492,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,sainz,Carlos Sainz,1,4757332,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,stroll,Lance Stroll,1,4753816,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,vettel,Sebastian Vettel,1,4756998,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,kevin_magnussen,Kevin Magnussen,3,38144,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,bottas,Valtteri Bottas,4,24926,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,ricciardo,Daniel Ricciardo,16,24633,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,kvyat,Daniil Kvyat,17,36481,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,ocon,Esteban Ocon,17,24111,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,raikkonen,Kimi Räikkönen,17,32271,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,norris,Lando Norris,18,24757,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,albon,Alexander Albon,19,24168,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,hamilton,Lewis Hamilton,19,24059,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,giovinazzi,Antonio Giovinazzi,20,24092,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,max_verstappen,Max Verstappen,20,24642,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,perez,Sergio Pérez,20,24372,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,russell,George Russell,20,23993,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,vettel,Sebastian Vettel,20,25890,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,latifi,Nicholas Latifi,21,24192,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,sainz,Carlos Sainz,21,24468,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,leclerc,Charles Leclerc,23,25187,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,bottas,Valtteri Bottas,25,24751,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,gasly,Pierre Gasly,25,24504,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,kevin_magnussen,Kevin Magnussen,27,25911,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,kvyat,Daniil Kvyat,33,24169,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,albon,Alexander Albon,34,23785,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,max_verstappen,Max Verstappen,34,26922,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,ocon,Esteban Ocon,34,25245,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,hamilton,Lewis Hamilton,35,24352,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,perez,Sergio Pérez,36,24579,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,ricciardo,Daniel Ricciardo,36,24801,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,latifi,Nicholas Latifi,37,24042,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,bottas,Valtteri Bottas,38,24682,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,norris,Lando Norris,38,24680,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,russell,George Russell,39,27140,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,sainz,Carlos Sainz,39,25469,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,vettel,Sebastian Vettel,39,25496,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,leclerc,Charles Leclerc,40,24839,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,raikkonen,Kimi Räikkönen,40,25257,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,max_verstappen,Max Verstappen,46,23953,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,giovinazzi,Antonio Giovinazzi,53,24884,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,kevin_magnussen,Kevin Magnussen,53,25751,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,perez,Sergio Pérez,1,23636,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,norris,Lando Norris,20,24875,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,raikkonen,Kimi Räikkönen,23,28474,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,giovinazzi,Antonio Giovinazzi,26,24811,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,kevin_magnussen,Kevin Magnussen,26,25464,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,kvyat,Daniil Kvyat,27,24161,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,latifi,Nicholas Latifi,27,24256,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,gasly,Pierre Gasly,28,25105,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,sainz,Carlos Sainz,28,24175,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,ricciardo,Daniel Ricciardo,29,24545,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,aitken,Jack Aitken,31,23131,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,pietro_fittipaldi,Pietro Fittipaldi,31,27683,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,vettel,Sebastian Vettel,31,26246,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,ocon,Esteban Ocon,41,24413,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,stroll,Lance Stroll,42,24365,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,russell,George Russell,45,24713,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,albon,Alexander Albon,47,23831,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,perez,Sergio Pérez,47,24474,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,bottas,Valtteri Bottas,49,24632,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,gasly,Pierre Gasly,51,24531,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,kvyat,Daniil Kvyat,53,24257,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,pietro_fittipaldi,Pietro Fittipaldi,53,26388,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,aitken,Jack Aitken,54,25733,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,giovinazzi,Antonio Giovinazzi,54,24550,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,kevin_magnussen,Kevin Magnussen,54,25501,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,norris,Lando Norris,54,24240,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,raikkonen,Kimi Räikkönen,54,24414,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,vettel,Sebastian Vettel,54,28070,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,ricciardo,Daniel Ricciardo,55,23110,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,sainz,Carlos Sainz,55,24724,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,aitken,Jack Aitken,59,40030,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,albon,Alexander Albon,62,23659,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,bottas,Valtteri Bottas,62,52831,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,raikkonen,Kimi Räikkönen,62,24736,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,russell,George Russell,62,28807,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,pietro_fittipaldi,Pietro Fittipaldi,63,25813,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,russell,George Russell,63,24754,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,vettel,Sebastian Vettel,63,24902,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,russell,George Russell,78,24302,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,albon,Alexander Albon,10,21495,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,bottas,Valtteri Bottas,10,21630,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,gasly,Pierre Gasly,10,22006,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,hamilton,Lewis Hamilton,10,22405,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,kvyat,Daniil Kvyat,10,25722,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,max_verstappen,Max Verstappen,10,21250,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,norris,Lando Norris,10,21862,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,ocon,Esteban Ocon,10,21325,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,pietro_fittipaldi,Pietro Fittipaldi,10,26313,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,raikkonen,Kimi Räikkönen,10,21947,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,russell,George Russell,10,21844,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,sainz,Carlos Sainz,10,22159,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,stroll,Lance Stroll,10,22352,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,latifi,Nicholas Latifi,11,21348,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,leclerc,Charles Leclerc,22,22195,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,giovinazzi,Antonio Giovinazzi,27,21548,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,kevin_magnussen,Kevin Magnussen,31,22739,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,pietro_fittipaldi,Pietro Fittipaldi,34,28413,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,latifi,Nicholas Latifi,35,22314,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,vettel,Sebastian Vettel,35,22031,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,ricciardo,Daniel Ricciardo,39,22161,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,kevin_magnussen,Kevin Magnussen,47,23191,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,pietro_fittipaldi,Pietro Fittipaldi,48,23189,https://www.formuradar.com

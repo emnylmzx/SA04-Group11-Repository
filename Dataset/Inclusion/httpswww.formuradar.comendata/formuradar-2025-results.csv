@@ -1,0 +1,480 @@
+season,round,event,date,driver_id,driver,constructor,grid,position,points,status,time_ms,source
+2025,1,Australian Grand Prix,2025-03-16,norris,Lando Norris,McLaren,1,1,25.0,Finished,6126304,https://www.formuradar.com
+2025,1,Australian Grand Prix,2025-03-16,max_verstappen,Max Verstappen,Red Bull,3,2,18.0,Finished,6127199,https://www.formuradar.com
+2025,1,Australian Grand Prix,2025-03-16,russell,George Russell,Mercedes,4,3,15.0,Finished,6134785,https://www.formuradar.com
+2025,1,Australian Grand Prix,2025-03-16,antonelli,Andrea Kimi Antonelli,Mercedes,16,4,12.0,Finished,6136439,https://www.formuradar.com
+2025,1,Australian Grand Prix,2025-03-16,albon,Alexander Albon,Williams,6,5,10.0,Finished,6139077,https://www.formuradar.com
+2025,1,Australian Grand Prix,2025-03-16,stroll,Lance Stroll,Aston Martin,13,6,8.0,Finished,6143717,https://www.formuradar.com
+2025,1,Australian Grand Prix,2025-03-16,hulkenberg,Nico Hülkenberg,Sauber,17,7,6.0,Finished,6144727,https://www.formuradar.com
+2025,1,Australian Grand Prix,2025-03-16,leclerc,Charles Leclerc,Ferrari,7,8,4.0,Finished,6146130,https://www.formuradar.com
+2025,1,Australian Grand Prix,2025-03-16,piastri,Oscar Piastri,McLaren,2,9,2.0,Finished,6146752,https://www.formuradar.com
+2025,1,Australian Grand Prix,2025-03-16,hamilton,Lewis Hamilton,Ferrari,8,10,1.0,Finished,6148777,https://www.formuradar.com
+2025,1,Australian Grand Prix,2025-03-16,gasly,Pierre Gasly,Alpine F1 Team,9,11,0.0,Finished,6152806,https://www.formuradar.com
+2025,1,Australian Grand Prix,2025-03-16,tsunoda,Yuki Tsunoda,RB F1 Team,5,12,0.0,Finished,6156188,https://www.formuradar.com
+2025,1,Australian Grand Prix,2025-03-16,ocon,Esteban Ocon,Haas F1 Team,19,13,0.0,Finished,6159465,https://www.formuradar.com
+2025,1,Australian Grand Prix,2025-03-16,bearman,Oliver Bearman,Haas F1 Team,20,14,0.0,Finished,6166655,https://www.formuradar.com
+2025,1,Australian Grand Prix,2025-03-16,lawson,Liam Lawson,Red Bull,18,15,0.0,Retired,,https://www.formuradar.com
+2025,1,Australian Grand Prix,2025-03-16,bortoleto,Gabriel Bortoleto,Sauber,15,16,0.0,Retired,,https://www.formuradar.com
+2025,1,Australian Grand Prix,2025-03-16,alonso,Fernando Alonso,Aston Martin,12,17,0.0,Retired,,https://www.formuradar.com
+2025,1,Australian Grand Prix,2025-03-16,sainz,Carlos Sainz,Williams,10,18,0.0,Retired,,https://www.formuradar.com
+2025,1,Australian Grand Prix,2025-03-16,doohan,Jack Doohan,Alpine F1 Team,14,19,0.0,Retired,,https://www.formuradar.com
+2025,1,Australian Grand Prix,2025-03-16,hadjar,Isack Hadjar,RB F1 Team,11,20,0.0,Retired,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,2025-03-23,piastri,Oscar Piastri,McLaren,1,1,25.0,Finished,5455026,https://www.formuradar.com
+2025,2,Chinese Grand Prix,2025-03-23,norris,Lando Norris,McLaren,3,2,18.0,Finished,5464774,https://www.formuradar.com
+2025,2,Chinese Grand Prix,2025-03-23,russell,George Russell,Mercedes,2,3,15.0,Finished,5466123,https://www.formuradar.com
+2025,2,Chinese Grand Prix,2025-03-23,max_verstappen,Max Verstappen,Red Bull,4,4,12.0,Finished,5471682,https://www.formuradar.com
+2025,2,Chinese Grand Prix,2025-03-23,ocon,Esteban Ocon,Haas F1 Team,11,5,10.0,Finished,5504995,https://www.formuradar.com
+2025,2,Chinese Grand Prix,2025-03-23,antonelli,Andrea Kimi Antonelli,Mercedes,8,6,8.0,Finished,5508774,https://www.formuradar.com
+2025,2,Chinese Grand Prix,2025-03-23,albon,Alexander Albon,Williams,10,7,6.0,Finished,5511347,https://www.formuradar.com
+2025,2,Chinese Grand Prix,2025-03-23,bearman,Oliver Bearman,Haas F1 Team,17,8,4.0,Finished,5516329,https://www.formuradar.com
+2025,2,Chinese Grand Prix,2025-03-23,stroll,Lance Stroll,Aston Martin,14,9,2.0,Finished,5525230,https://www.formuradar.com
+2025,2,Chinese Grand Prix,2025-03-23,sainz,Carlos Sainz,Williams,15,10,1.0,Finished,5531413,https://www.formuradar.com
+2025,2,Chinese Grand Prix,2025-03-23,hadjar,Isack Hadjar,RB F1 Team,7,11,0.0,Finished,5533901,https://www.formuradar.com
+2025,2,Chinese Grand Prix,2025-03-23,lawson,Liam Lawson,Red Bull,20,12,0.0,Finished,5536173,https://www.formuradar.com
+2025,2,Chinese Grand Prix,2025-03-23,doohan,Jack Doohan,Alpine F1 Team,18,13,0.0,Finished,5543427,https://www.formuradar.com
+2025,2,Chinese Grand Prix,2025-03-23,bortoleto,Gabriel Bortoleto,Sauber,19,14,0.0,Lapped,5465782,https://www.formuradar.com
+2025,2,Chinese Grand Prix,2025-03-23,hulkenberg,Nico Hülkenberg,Sauber,12,15,0.0,Lapped,5475252,https://www.formuradar.com
+2025,2,Chinese Grand Prix,2025-03-23,tsunoda,Yuki Tsunoda,RB F1 Team,9,16,0.0,Lapped,5478537,https://www.formuradar.com
+2025,2,Chinese Grand Prix,2025-03-23,alonso,Fernando Alonso,Aston Martin,13,17,0.0,Retired,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,2025-03-23,leclerc,Charles Leclerc,Ferrari,6,18,0.0,Disqualified,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,2025-03-23,hamilton,Lewis Hamilton,Ferrari,5,19,0.0,Disqualified,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,2025-03-23,gasly,Pierre Gasly,Alpine F1 Team,16,20,0.0,Disqualified,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,2025-04-06,max_verstappen,Max Verstappen,Red Bull,1,1,25.0,Finished,4926983,https://www.formuradar.com
+2025,3,Japanese Grand Prix,2025-04-06,norris,Lando Norris,McLaren,2,2,18.0,Finished,4928406,https://www.formuradar.com
+2025,3,Japanese Grand Prix,2025-04-06,piastri,Oscar Piastri,McLaren,3,3,15.0,Finished,4929112,https://www.formuradar.com
+2025,3,Japanese Grand Prix,2025-04-06,leclerc,Charles Leclerc,Ferrari,4,4,12.0,Finished,4943080,https://www.formuradar.com
+2025,3,Japanese Grand Prix,2025-04-06,russell,George Russell,Mercedes,5,5,10.0,Finished,4944345,https://www.formuradar.com
+2025,3,Japanese Grand Prix,2025-04-06,antonelli,Andrea Kimi Antonelli,Mercedes,6,6,8.0,Finished,4945654,https://www.formuradar.com
+2025,3,Japanese Grand Prix,2025-04-06,hamilton,Lewis Hamilton,Ferrari,8,7,6.0,Finished,4956165,https://www.formuradar.com
+2025,3,Japanese Grand Prix,2025-04-06,hadjar,Isack Hadjar,RB F1 Team,7,8,4.0,Finished,4964117,https://www.formuradar.com
+2025,3,Japanese Grand Prix,2025-04-06,albon,Alexander Albon,Williams,9,9,2.0,Finished,4967350,https://www.formuradar.com
+2025,3,Japanese Grand Prix,2025-04-06,bearman,Oliver Bearman,Haas F1 Team,10,10,1.0,Finished,4981512,https://www.formuradar.com
+2025,3,Japanese Grand Prix,2025-04-06,alonso,Fernando Alonso,Aston Martin,12,11,0.0,Finished,4984316,https://www.formuradar.com
+2025,3,Japanese Grand Prix,2025-04-06,tsunoda,Yuki Tsunoda,Red Bull,14,12,0.0,Finished,4985384,https://www.formuradar.com
+2025,3,Japanese Grand Prix,2025-04-06,gasly,Pierre Gasly,Alpine F1 Team,11,13,0.0,Finished,4989105,https://www.formuradar.com
+2025,3,Japanese Grand Prix,2025-04-06,sainz,Carlos Sainz,Williams,15,14,0.0,Finished,5001112,https://www.formuradar.com
+2025,3,Japanese Grand Prix,2025-04-06,doohan,Jack Doohan,Alpine F1 Team,19,15,0.0,Finished,5008297,https://www.formuradar.com
+2025,3,Japanese Grand Prix,2025-04-06,hulkenberg,Nico Hülkenberg,Sauber,16,16,0.0,Finished,5008940,https://www.formuradar.com
+2025,3,Japanese Grand Prix,2025-04-06,lawson,Liam Lawson,RB F1 Team,13,17,0.0,Finished,5009717,https://www.formuradar.com
+2025,3,Japanese Grand Prix,2025-04-06,ocon,Esteban Ocon,Haas F1 Team,18,18,0.0,Finished,5010421,https://www.formuradar.com
+2025,3,Japanese Grand Prix,2025-04-06,bortoleto,Gabriel Bortoleto,Sauber,17,19,0.0,Finished,5010880,https://www.formuradar.com
+2025,3,Japanese Grand Prix,2025-04-06,stroll,Lance Stroll,Aston Martin,20,20,0.0,Lapped,4939912,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,2025-04-13,piastri,Oscar Piastri,McLaren,1,1,25.0,Finished,5739435,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,2025-04-13,russell,George Russell,Mercedes,3,2,18.0,Finished,5754934,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,2025-04-13,norris,Lando Norris,McLaren,6,3,15.0,Finished,5755708,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,2025-04-13,leclerc,Charles Leclerc,Ferrari,2,4,12.0,Finished,5759114,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,2025-04-13,hamilton,Lewis Hamilton,Ferrari,9,5,10.0,Finished,5767428,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,2025-04-13,max_verstappen,Max Verstappen,Red Bull,7,6,8.0,Finished,5773830,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,2025-04-13,gasly,Pierre Gasly,Alpine F1 Team,4,7,6.0,Finished,5775437,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,2025-04-13,ocon,Esteban Ocon,Haas F1 Team,14,8,4.0,Finished,5783679,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,2025-04-13,tsunoda,Yuki Tsunoda,Red Bull,10,9,2.0,Finished,5784496,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,2025-04-13,bearman,Oliver Bearman,Haas F1 Team,20,10,1.0,Finished,5787029,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,2025-04-13,antonelli,Andrea Kimi Antonelli,Mercedes,5,11,0.0,Finished,5787451,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,2025-04-13,albon,Alexander Albon,Williams,15,12,0.0,Finished,5788274,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,2025-04-13,hadjar,Isack Hadjar,RB F1 Team,12,13,0.0,Finished,5795749,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,2025-04-13,doohan,Jack Doohan,Alpine F1 Team,11,14,0.0,Finished,5797241,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,2025-04-13,alonso,Fernando Alonso,Aston Martin,13,15,0.0,Finished,5799775,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,2025-04-13,lawson,Liam Lawson,RB F1 Team,17,16,0.0,Finished,5803870,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,2025-04-13,stroll,Lance Stroll,Aston Martin,19,17,0.0,Finished,5804924,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,2025-04-13,bortoleto,Gabriel Bortoleto,Sauber,18,18,0.0,Finished,5806307,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,2025-04-13,sainz,Carlos Sainz,Williams,8,19,0.0,Retired,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,2025-04-13,hulkenberg,Nico Hülkenberg,Sauber,16,20,0.0,Disqualified,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,2025-04-20,piastri,Oscar Piastri,McLaren,2,1,25.0,Finished,4866758,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,2025-04-20,max_verstappen,Max Verstappen,Red Bull,1,2,18.0,Finished,4869601,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,2025-04-20,leclerc,Charles Leclerc,Ferrari,4,3,15.0,Finished,4874862,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,2025-04-20,norris,Lando Norris,McLaren,10,4,12.0,Finished,4875954,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,2025-04-20,russell,George Russell,Mercedes,3,5,10.0,Finished,4893994,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,2025-04-20,antonelli,Andrea Kimi Antonelli,Mercedes,5,6,8.0,Finished,4901446,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,2025-04-20,hamilton,Lewis Hamilton,Ferrari,7,7,6.0,Finished,4905831,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,2025-04-20,sainz,Carlos Sainz,Williams,6,8,4.0,Finished,4931388,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,2025-04-20,albon,Alexander Albon,Williams,11,9,2.0,Finished,4933273,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,2025-04-20,hadjar,Isack Hadjar,RB F1 Team,14,10,1.0,Finished,4933849,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,2025-04-20,alonso,Fernando Alonso,Aston Martin,13,11,0.0,Finished,4942675,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,2025-04-20,lawson,Liam Lawson,RB F1 Team,12,12,0.0,Finished,4945209,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,2025-04-20,bearman,Oliver Bearman,Haas F1 Team,15,13,0.0,Finished,4945952,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,2025-04-20,ocon,Esteban Ocon,Haas F1 Team,19,14,0.0,Finished,4966481,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,2025-04-20,hulkenberg,Nico Hülkenberg,Sauber,18,15,0.0,Lapped,4871367,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,2025-04-20,stroll,Lance Stroll,Aston Martin,16,16,0.0,Lapped,4872285,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,2025-04-20,doohan,Jack Doohan,Alpine F1 Team,17,17,0.0,Lapped,4886022,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,2025-04-20,bortoleto,Gabriel Bortoleto,Sauber,20,18,0.0,Lapped,4886064,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,2025-04-20,tsunoda,Yuki Tsunoda,Red Bull,8,19,0.0,Retired,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,2025-04-20,gasly,Pierre Gasly,Alpine F1 Team,9,20,0.0,Retired,,https://www.formuradar.com
+2025,6,Miami Grand Prix,2025-05-04,piastri,Oscar Piastri,McLaren,4,1,25.0,Finished,5331587,https://www.formuradar.com
+2025,6,Miami Grand Prix,2025-05-04,norris,Lando Norris,McLaren,2,2,18.0,Finished,5336217,https://www.formuradar.com
+2025,6,Miami Grand Prix,2025-05-04,russell,George Russell,Mercedes,5,3,15.0,Finished,5369231,https://www.formuradar.com
+2025,6,Miami Grand Prix,2025-05-04,max_verstappen,Max Verstappen,Red Bull,1,4,12.0,Finished,5371543,https://www.formuradar.com
+2025,6,Miami Grand Prix,2025-05-04,albon,Alexander Albon,Williams,7,5,10.0,Finished,5379654,https://www.formuradar.com
+2025,6,Miami Grand Prix,2025-05-04,antonelli,Andrea Kimi Antonelli,Mercedes,3,6,8.0,Finished,5387089,https://www.formuradar.com
+2025,6,Miami Grand Prix,2025-05-04,leclerc,Charles Leclerc,Ferrari,8,7,6.0,Finished,5388623,https://www.formuradar.com
+2025,6,Miami Grand Prix,2025-05-04,hamilton,Lewis Hamilton,Ferrari,12,8,4.0,Finished,5391773,https://www.formuradar.com
+2025,6,Miami Grand Prix,2025-05-04,sainz,Carlos Sainz,Williams,6,9,2.0,Finished,5392164,https://www.formuradar.com
+2025,6,Miami Grand Prix,2025-05-04,tsunoda,Yuki Tsunoda,Red Bull,10,10,1.0,Finished,5406021,https://www.formuradar.com
+2025,6,Miami Grand Prix,2025-05-04,hadjar,Isack Hadjar,RB F1 Team,11,11,0.0,Finished,5406189,https://www.formuradar.com
+2025,6,Miami Grand Prix,2025-05-04,ocon,Esteban Ocon,Haas F1 Team,9,12,0.0,Finished,5413593,https://www.formuradar.com
+2025,6,Miami Grand Prix,2025-05-04,gasly,Pierre Gasly,Alpine F1 Team,20,13,0.0,Finished,5422032,https://www.formuradar.com
+2025,6,Miami Grand Prix,2025-05-04,hulkenberg,Nico Hülkenberg,Sauber,16,14,0.0,Lapped,5332742,https://www.formuradar.com
+2025,6,Miami Grand Prix,2025-05-04,alonso,Fernando Alonso,Aston Martin,17,15,0.0,Lapped,5352566,https://www.formuradar.com
+2025,6,Miami Grand Prix,2025-05-04,stroll,Lance Stroll,Aston Martin,18,16,0.0,Lapped,5356749,https://www.formuradar.com
+2025,6,Miami Grand Prix,2025-05-04,lawson,Liam Lawson,RB F1 Team,15,17,0.0,Retired,,https://www.formuradar.com
+2025,6,Miami Grand Prix,2025-05-04,bortoleto,Gabriel Bortoleto,Sauber,13,18,0.0,Retired,,https://www.formuradar.com
+2025,6,Miami Grand Prix,2025-05-04,bearman,Oliver Bearman,Haas F1 Team,19,19,0.0,Retired,,https://www.formuradar.com
+2025,6,Miami Grand Prix,2025-05-04,doohan,Jack Doohan,Alpine F1 Team,14,20,0.0,Retired,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,2025-05-18,max_verstappen,Max Verstappen,Red Bull,2,1,25.0,Finished,5493199,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,2025-05-18,norris,Lando Norris,McLaren,4,2,18.0,Finished,5499308,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,2025-05-18,piastri,Oscar Piastri,McLaren,1,3,15.0,Finished,5506155,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,2025-05-18,hamilton,Lewis Hamilton,Ferrari,12,4,12.0,Finished,5507555,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,2025-05-18,albon,Alexander Albon,Williams,7,5,10.0,Finished,5511144,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,2025-05-18,leclerc,Charles Leclerc,Ferrari,11,6,8.0,Finished,5513973,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,2025-05-18,russell,George Russell,Mercedes,3,7,6.0,Finished,5515233,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,2025-05-18,sainz,Carlos Sainz,Williams,6,8,4.0,Finished,5516097,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,2025-05-18,hadjar,Isack Hadjar,RB F1 Team,9,9,2.0,Finished,5516785,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,2025-05-18,tsunoda,Yuki Tsunoda,Red Bull,20,10,1.0,Finished,5519645,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,2025-05-18,alonso,Fernando Alonso,Aston Martin,5,11,0.0,Finished,5520449,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,2025-05-18,hulkenberg,Nico Hülkenberg,Sauber,17,12,0.0,Finished,5523495,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,2025-05-18,gasly,Pierre Gasly,Alpine F1 Team,10,13,0.0,Finished,5524623,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,2025-05-18,lawson,Liam Lawson,RB F1 Team,15,14,0.0,Finished,5525710,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,2025-05-18,stroll,Lance Stroll,Aston Martin,8,15,0.0,Finished,5526192,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,2025-05-18,colapinto,Franco Colapinto,Alpine F1 Team,16,16,0.0,Finished,5526610,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,2025-05-18,bearman,Oliver Bearman,Haas F1 Team,19,17,0.0,Finished,5527007,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,2025-05-18,bortoleto,Gabriel Bortoleto,Sauber,14,18,0.0,Finished,5531771,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,2025-05-18,antonelli,Andrea Kimi Antonelli,Mercedes,13,19,0.0,Retired,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,2025-05-18,ocon,Esteban Ocon,Haas F1 Team,18,20,0.0,Retired,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,2025-05-25,norris,Lando Norris,McLaren,1,1,25.0,Finished,6033843,https://www.formuradar.com
+2025,8,Monaco Grand Prix,2025-05-25,leclerc,Charles Leclerc,Ferrari,2,2,18.0,Finished,6036974,https://www.formuradar.com
+2025,8,Monaco Grand Prix,2025-05-25,piastri,Oscar Piastri,McLaren,3,3,15.0,Finished,6037501,https://www.formuradar.com
+2025,8,Monaco Grand Prix,2025-05-25,max_verstappen,Max Verstappen,Red Bull,4,4,12.0,Finished,6054415,https://www.formuradar.com
+2025,8,Monaco Grand Prix,2025-05-25,hamilton,Lewis Hamilton,Ferrari,7,5,10.0,Finished,6085230,https://www.formuradar.com
+2025,8,Monaco Grand Prix,2025-05-25,hadjar,Isack Hadjar,RB F1 Team,5,6,8.0,Lapped,6098925,https://www.formuradar.com
+2025,8,Monaco Grand Prix,2025-05-25,ocon,Esteban Ocon,Haas F1 Team,8,7,6.0,Lapped,6099872,https://www.formuradar.com
+2025,8,Monaco Grand Prix,2025-05-25,lawson,Liam Lawson,RB F1 Team,9,8,4.0,Lapped,6100589,https://www.formuradar.com
+2025,8,Monaco Grand Prix,2025-05-25,albon,Alexander Albon,Williams,10,9,2.0,Lapped,6045712,https://www.formuradar.com
+2025,8,Monaco Grand Prix,2025-05-25,sainz,Carlos Sainz,Williams,11,10,1.0,Lapped,6049075,https://www.formuradar.com
+2025,8,Monaco Grand Prix,2025-05-25,russell,George Russell,Mercedes,14,11,0.0,Lapped,6067687,https://www.formuradar.com
+2025,8,Monaco Grand Prix,2025-05-25,bearman,Oliver Bearman,Haas F1 Team,20,12,0.0,Lapped,6088536,https://www.formuradar.com
+2025,8,Monaco Grand Prix,2025-05-25,colapinto,Franco Colapinto,Alpine F1 Team,18,13,0.0,Lapped,6090957,https://www.formuradar.com
+2025,8,Monaco Grand Prix,2025-05-25,bortoleto,Gabriel Bortoleto,Sauber,16,14,0.0,Lapped,6102267,https://www.formuradar.com
+2025,8,Monaco Grand Prix,2025-05-25,stroll,Lance Stroll,Aston Martin,19,15,0.0,Lapped,6104238,https://www.formuradar.com
+2025,8,Monaco Grand Prix,2025-05-25,hulkenberg,Nico Hülkenberg,Sauber,13,16,0.0,Lapped,6105387,https://www.formuradar.com
+2025,8,Monaco Grand Prix,2025-05-25,tsunoda,Yuki Tsunoda,Red Bull,12,17,0.0,Lapped,6105692,https://www.formuradar.com
+2025,8,Monaco Grand Prix,2025-05-25,antonelli,Andrea Kimi Antonelli,Mercedes,15,18,0.0,Lapped,6042252,https://www.formuradar.com
+2025,8,Monaco Grand Prix,2025-05-25,alonso,Fernando Alonso,Aston Martin,6,19,0.0,Retired,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,2025-05-25,gasly,Pierre Gasly,Alpine F1 Team,17,20,0.0,Retired,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,2025-06-01,piastri,Oscar Piastri,McLaren,1,1,25.0,Finished,5577375,https://www.formuradar.com
+2025,9,Spanish Grand Prix,2025-06-01,norris,Lando Norris,McLaren,2,2,18.0,Finished,5579846,https://www.formuradar.com
+2025,9,Spanish Grand Prix,2025-06-01,leclerc,Charles Leclerc,Ferrari,7,3,15.0,Finished,5587830,https://www.formuradar.com
+2025,9,Spanish Grand Prix,2025-06-01,russell,George Russell,Mercedes,4,4,12.0,Finished,5588734,https://www.formuradar.com
+2025,9,Spanish Grand Prix,2025-06-01,hulkenberg,Nico Hülkenberg,Sauber,15,5,10.0,Finished,5591023,https://www.formuradar.com
+2025,9,Spanish Grand Prix,2025-06-01,hamilton,Lewis Hamilton,Ferrari,5,6,8.0,Finished,5592883,https://www.formuradar.com
+2025,9,Spanish Grand Prix,2025-06-01,hadjar,Isack Hadjar,RB F1 Team,9,7,6.0,Finished,5593397,https://www.formuradar.com
+2025,9,Spanish Grand Prix,2025-06-01,gasly,Pierre Gasly,Alpine F1 Team,8,8,4.0,Finished,5595257,https://www.formuradar.com
+2025,9,Spanish Grand Prix,2025-06-01,alonso,Fernando Alonso,Aston Martin,10,9,2.0,Finished,5598939,https://www.formuradar.com
+2025,9,Spanish Grand Prix,2025-06-01,max_verstappen,Max Verstappen,Red Bull,3,10,1.0,Finished,5599201,https://www.formuradar.com
+2025,9,Spanish Grand Prix,2025-06-01,lawson,Liam Lawson,RB F1 Team,13,11,0.0,Finished,5602907,https://www.formuradar.com
+2025,9,Spanish Grand Prix,2025-06-01,bortoleto,Gabriel Bortoleto,Sauber,12,12,0.0,Finished,5603371,https://www.formuradar.com
+2025,9,Spanish Grand Prix,2025-06-01,tsunoda,Yuki Tsunoda,Red Bull,19,13,0.0,Finished,5606197,https://www.formuradar.com
+2025,9,Spanish Grand Prix,2025-06-01,sainz,Carlos Sainz,Williams,17,14,0.0,Finished,5606684,https://www.formuradar.com
+2025,9,Spanish Grand Prix,2025-06-01,colapinto,Franco Colapinto,Alpine F1 Team,18,15,0.0,Finished,5608756,https://www.formuradar.com
+2025,9,Spanish Grand Prix,2025-06-01,ocon,Esteban Ocon,Haas F1 Team,16,16,0.0,Finished,5609572,https://www.formuradar.com
+2025,9,Spanish Grand Prix,2025-06-01,bearman,Oliver Bearman,Haas F1 Team,14,17,0.0,Finished,5614440,https://www.formuradar.com
+2025,9,Spanish Grand Prix,2025-06-01,antonelli,Andrea Kimi Antonelli,Mercedes,6,18,0.0,Retired,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,2025-06-01,albon,Alexander Albon,Williams,11,19,0.0,Retired,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,2025-06-15,russell,George Russell,Mercedes,1,1,25.0,Finished,5512688,https://www.formuradar.com
+2025,10,Canadian Grand Prix,2025-06-15,max_verstappen,Max Verstappen,Red Bull,2,2,18.0,Finished,5512916,https://www.formuradar.com
+2025,10,Canadian Grand Prix,2025-06-15,antonelli,Andrea Kimi Antonelli,Mercedes,4,3,15.0,Finished,5513702,https://www.formuradar.com
+2025,10,Canadian Grand Prix,2025-06-15,piastri,Oscar Piastri,McLaren,3,4,12.0,Finished,5514797,https://www.formuradar.com
+2025,10,Canadian Grand Prix,2025-06-15,leclerc,Charles Leclerc,Ferrari,8,5,10.0,Finished,5516130,https://www.formuradar.com
+2025,10,Canadian Grand Prix,2025-06-15,hamilton,Lewis Hamilton,Ferrari,5,6,8.0,Finished,5523401,https://www.formuradar.com
+2025,10,Canadian Grand Prix,2025-06-15,alonso,Fernando Alonso,Aston Martin,6,7,6.0,Finished,5523660,https://www.formuradar.com
+2025,10,Canadian Grand Prix,2025-06-15,hulkenberg,Nico Hülkenberg,Sauber,11,8,4.0,Finished,5528052,https://www.formuradar.com
+2025,10,Canadian Grand Prix,2025-06-15,ocon,Esteban Ocon,Haas F1 Team,14,9,2.0,Lapped,5514161,https://www.formuradar.com
+2025,10,Canadian Grand Prix,2025-06-15,sainz,Carlos Sainz,Williams,16,10,1.0,Lapped,5514574,https://www.formuradar.com
+2025,10,Canadian Grand Prix,2025-06-15,bearman,Oliver Bearman,Haas F1 Team,13,11,0.0,Lapped,5516405,https://www.formuradar.com
+2025,10,Canadian Grand Prix,2025-06-15,tsunoda,Yuki Tsunoda,Red Bull,18,12,0.0,Lapped,5518144,https://www.formuradar.com
+2025,10,Canadian Grand Prix,2025-06-15,colapinto,Franco Colapinto,Alpine F1 Team,10,13,0.0,Lapped,5519706,https://www.formuradar.com
+2025,10,Canadian Grand Prix,2025-06-15,bortoleto,Gabriel Bortoleto,Sauber,15,14,0.0,Lapped,5520567,https://www.formuradar.com
+2025,10,Canadian Grand Prix,2025-06-15,gasly,Pierre Gasly,Alpine F1 Team,20,15,0.0,Lapped,5520638,https://www.formuradar.com
+2025,10,Canadian Grand Prix,2025-06-15,hadjar,Isack Hadjar,RB F1 Team,12,16,0.0,Lapped,5521425,https://www.formuradar.com
+2025,10,Canadian Grand Prix,2025-06-15,stroll,Lance Stroll,Aston Martin,17,17,0.0,Lapped,5521751,https://www.formuradar.com
+2025,10,Canadian Grand Prix,2025-06-15,norris,Lando Norris,McLaren,7,18,0.0,Retired,5042470,https://www.formuradar.com
+2025,10,Canadian Grand Prix,2025-06-15,lawson,Liam Lawson,RB F1 Team,19,19,0.0,Retired,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,2025-06-15,albon,Alexander Albon,Williams,9,20,0.0,Retired,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,2025-06-29,norris,Lando Norris,McLaren,1,1,25.0,Finished,5027693,https://www.formuradar.com
+2025,11,Austrian Grand Prix,2025-06-29,piastri,Oscar Piastri,McLaren,3,2,18.0,Finished,5030388,https://www.formuradar.com
+2025,11,Austrian Grand Prix,2025-06-29,leclerc,Charles Leclerc,Ferrari,2,3,15.0,Finished,5047513,https://www.formuradar.com
+2025,11,Austrian Grand Prix,2025-06-29,hamilton,Lewis Hamilton,Ferrari,4,4,12.0,Finished,5056713,https://www.formuradar.com
+2025,11,Austrian Grand Prix,2025-06-29,russell,George Russell,Mercedes,5,5,10.0,Finished,5090089,https://www.formuradar.com
+2025,11,Austrian Grand Prix,2025-06-29,lawson,Liam Lawson,RB F1 Team,6,6,8.0,Finished,5095447,https://www.formuradar.com
+2025,11,Austrian Grand Prix,2025-06-29,alonso,Fernando Alonso,Aston Martin,11,7,6.0,Lapped,5029130,https://www.formuradar.com
+2025,11,Austrian Grand Prix,2025-06-29,bortoleto,Gabriel Bortoleto,Sauber,8,8,4.0,Lapped,5029645,https://www.formuradar.com
+2025,11,Austrian Grand Prix,2025-06-29,hulkenberg,Nico Hülkenberg,Sauber,20,9,2.0,Lapped,5035413,https://www.formuradar.com
+2025,11,Austrian Grand Prix,2025-06-29,ocon,Esteban Ocon,Haas F1 Team,17,10,1.0,Lapped,5037679,https://www.formuradar.com
+2025,11,Austrian Grand Prix,2025-06-29,bearman,Oliver Bearman,Haas F1 Team,15,11,0.0,Lapped,5052547,https://www.formuradar.com
+2025,11,Austrian Grand Prix,2025-06-29,hadjar,Isack Hadjar,RB F1 Team,13,12,0.0,Lapped,5055650,https://www.formuradar.com
+2025,11,Austrian Grand Prix,2025-06-29,gasly,Pierre Gasly,Alpine F1 Team,10,13,0.0,Lapped,5060748,https://www.formuradar.com
+2025,11,Austrian Grand Prix,2025-06-29,stroll,Lance Stroll,Aston Martin,16,14,0.0,Lapped,5062155,https://www.formuradar.com
+2025,11,Austrian Grand Prix,2025-06-29,colapinto,Franco Colapinto,Alpine F1 Team,14,15,0.0,Lapped,5070385,https://www.formuradar.com
+2025,11,Austrian Grand Prix,2025-06-29,tsunoda,Yuki Tsunoda,Red Bull,18,16,0.0,Lapped,5030672,https://www.formuradar.com
+2025,11,Austrian Grand Prix,2025-06-29,albon,Alexander Albon,Williams,12,17,0.0,Retired,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,2025-06-29,max_verstappen,Max Verstappen,Red Bull,7,18,0.0,Retired,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,2025-06-29,antonelli,Andrea Kimi Antonelli,Mercedes,9,19,0.0,Retired,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,2025-06-29,sainz,Carlos Sainz,Williams,19,20,0.0,Did not start,,https://www.formuradar.com
+2025,12,British Grand Prix,2025-07-06,norris,Lando Norris,McLaren,3,1,25.0,Finished,5835735,https://www.formuradar.com
+2025,12,British Grand Prix,2025-07-06,piastri,Oscar Piastri,McLaren,2,2,18.0,Finished,5842547,https://www.formuradar.com
+2025,12,British Grand Prix,2025-07-06,hulkenberg,Nico Hülkenberg,Sauber,19,3,15.0,Finished,5870477,https://www.formuradar.com
+2025,12,British Grand Prix,2025-07-06,hamilton,Lewis Hamilton,Ferrari,5,4,12.0,Finished,5875547,https://www.formuradar.com
+2025,12,British Grand Prix,2025-07-06,max_verstappen,Max Verstappen,Red Bull,1,5,10.0,Finished,5892516,https://www.formuradar.com
+2025,12,British Grand Prix,2025-07-06,gasly,Pierre Gasly,Alpine F1 Team,8,6,8.0,Finished,5895592,https://www.formuradar.com
+2025,12,British Grand Prix,2025-07-06,stroll,Lance Stroll,Aston Martin,17,7,6.0,Finished,5896338,https://www.formuradar.com
+2025,12,British Grand Prix,2025-07-06,albon,Alexander Albon,Williams,13,8,4.0,Finished,5899870,https://www.formuradar.com
+2025,12,British Grand Prix,2025-07-06,alonso,Fernando Alonso,Aston Martin,7,9,2.0,Finished,5901593,https://www.formuradar.com
+2025,12,British Grand Prix,2025-07-06,russell,George Russell,Mercedes,4,10,1.0,Finished,5906409,https://www.formuradar.com
+2025,12,British Grand Prix,2025-07-06,bearman,Oliver Bearman,Haas F1 Team,18,11,0.0,Finished,5907830,https://www.formuradar.com
+2025,12,British Grand Prix,2025-07-06,sainz,Carlos Sainz,Williams,9,12,0.0,Finished,5912327,https://www.formuradar.com
+2025,12,British Grand Prix,2025-07-06,ocon,Esteban Ocon,Haas F1 Team,14,13,0.0,Finished,5913036,https://www.formuradar.com
+2025,12,British Grand Prix,2025-07-06,leclerc,Charles Leclerc,Ferrari,6,14,0.0,Finished,5920212,https://www.formuradar.com
+2025,12,British Grand Prix,2025-07-06,tsunoda,Yuki Tsunoda,Red Bull,11,15,0.0,Lapped,5867985,https://www.formuradar.com
+2025,12,British Grand Prix,2025-07-06,antonelli,Andrea Kimi Antonelli,Mercedes,10,16,0.0,Retired,,https://www.formuradar.com
+2025,12,British Grand Prix,2025-07-06,hadjar,Isack Hadjar,RB F1 Team,12,17,0.0,Retired,,https://www.formuradar.com
+2025,12,British Grand Prix,2025-07-06,bortoleto,Gabriel Bortoleto,Sauber,16,18,0.0,Retired,,https://www.formuradar.com
+2025,12,British Grand Prix,2025-07-06,lawson,Liam Lawson,RB F1 Team,15,19,0.0,Retired,,https://www.formuradar.com
+2025,12,British Grand Prix,2025-07-06,colapinto,Franco Colapinto,Alpine F1 Team,20,20,0.0,Did not start,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,2025-07-27,piastri,Oscar Piastri,McLaren,2,1,25.0,Finished,5122601,https://www.formuradar.com
+2025,13,Belgian Grand Prix,2025-07-27,norris,Lando Norris,McLaren,1,2,18.0,Finished,5126016,https://www.formuradar.com
+2025,13,Belgian Grand Prix,2025-07-27,leclerc,Charles Leclerc,Ferrari,3,3,15.0,Finished,5142786,https://www.formuradar.com
+2025,13,Belgian Grand Prix,2025-07-27,max_verstappen,Max Verstappen,Red Bull,4,4,12.0,Finished,5144332,https://www.formuradar.com
+2025,13,Belgian Grand Prix,2025-07-27,russell,George Russell,Mercedes,6,5,10.0,Finished,5157464,https://www.formuradar.com
+2025,13,Belgian Grand Prix,2025-07-27,albon,Alexander Albon,Williams,5,6,8.0,Finished,5162527,https://www.formuradar.com
+2025,13,Belgian Grand Prix,2025-07-27,hamilton,Lewis Hamilton,Ferrari,18,7,6.0,Finished,5163280,https://www.formuradar.com
+2025,13,Belgian Grand Prix,2025-07-27,lawson,Liam Lawson,RB F1 Team,9,8,4.0,Finished,5174634,https://www.formuradar.com
+2025,13,Belgian Grand Prix,2025-07-27,bortoleto,Gabriel Bortoleto,Sauber,10,9,2.0,Finished,5179035,https://www.formuradar.com
+2025,13,Belgian Grand Prix,2025-07-27,gasly,Pierre Gasly,Alpine F1 Team,13,10,1.0,Finished,5195315,https://www.formuradar.com
+2025,13,Belgian Grand Prix,2025-07-27,bearman,Oliver Bearman,Haas F1 Team,12,11,0.0,Finished,5195746,https://www.formuradar.com
+2025,13,Belgian Grand Prix,2025-07-27,hulkenberg,Nico Hülkenberg,Sauber,14,12,0.0,Finished,5196229,https://www.formuradar.com
+2025,13,Belgian Grand Prix,2025-07-27,tsunoda,Yuki Tsunoda,Red Bull,7,13,0.0,Finished,5197996,https://www.formuradar.com
+2025,13,Belgian Grand Prix,2025-07-27,stroll,Lance Stroll,Aston Martin,16,14,0.0,Finished,5202432,https://www.formuradar.com
+2025,13,Belgian Grand Prix,2025-07-27,ocon,Esteban Ocon,Haas F1 Team,11,15,0.0,Finished,5208664,https://www.formuradar.com
+2025,13,Belgian Grand Prix,2025-07-27,antonelli,Andrea Kimi Antonelli,Mercedes,19,16,0.0,Finished,5209322,https://www.formuradar.com
+2025,13,Belgian Grand Prix,2025-07-27,alonso,Fernando Alonso,Aston Martin,20,17,0.0,Finished,5210525,https://www.formuradar.com
+2025,13,Belgian Grand Prix,2025-07-27,sainz,Carlos Sainz,Williams,17,18,0.0,Finished,5214625,https://www.formuradar.com
+2025,13,Belgian Grand Prix,2025-07-27,colapinto,Franco Colapinto,Alpine F1 Team,15,19,0.0,Finished,5217851,https://www.formuradar.com
+2025,13,Belgian Grand Prix,2025-07-27,hadjar,Isack Hadjar,RB F1 Team,8,20,0.0,Lapped,5135543,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,2025-08-03,norris,Lando Norris,McLaren,3,1,25.0,Finished,5721231,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,2025-08-03,piastri,Oscar Piastri,McLaren,2,2,18.0,Finished,5721929,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,2025-08-03,russell,George Russell,Mercedes,4,3,15.0,Finished,5743147,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,2025-08-03,leclerc,Charles Leclerc,Ferrari,1,4,12.0,Finished,5763791,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,2025-08-03,alonso,Fernando Alonso,Aston Martin,5,5,10.0,Finished,5780271,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,2025-08-03,bortoleto,Gabriel Bortoleto,Sauber,7,6,8.0,Finished,5787400,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,2025-08-03,stroll,Lance Stroll,Aston Martin,6,7,6.0,Finished,5789405,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,2025-08-03,lawson,Liam Lawson,RB F1 Team,9,8,4.0,Finished,5790682,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,2025-08-03,max_verstappen,Max Verstappen,Red Bull,8,9,2.0,Finished,5793876,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,2025-08-03,antonelli,Andrea Kimi Antonelli,Mercedes,15,10,1.0,Lapped,5728880,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,2025-08-03,hadjar,Isack Hadjar,RB F1 Team,10,11,0.0,Lapped,5729731,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,2025-08-03,hamilton,Lewis Hamilton,Ferrari,12,12,0.0,Lapped,5731092,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,2025-08-03,hulkenberg,Nico Hülkenberg,Sauber,18,13,0.0,Lapped,5752499,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,2025-08-03,sainz,Carlos Sainz,Williams,13,14,0.0,Lapped,5754557,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,2025-08-03,albon,Alexander Albon,Williams,19,15,0.0,Lapped,5759342,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,2025-08-03,ocon,Esteban Ocon,Haas F1 Team,17,16,0.0,Lapped,5766489,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,2025-08-03,tsunoda,Yuki Tsunoda,Red Bull,20,17,0.0,Lapped,5768174,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,2025-08-03,colapinto,Franco Colapinto,Alpine F1 Team,14,18,0.0,Lapped,5768601,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,2025-08-03,gasly,Pierre Gasly,Alpine F1 Team,16,19,0.0,Lapped,5777575,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,2025-08-03,bearman,Oliver Bearman,Haas F1 Team,11,20,0.0,Retired,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,2025-08-31,piastri,Oscar Piastri,McLaren,1,1,25.0,Finished,5909849,https://www.formuradar.com
+2025,15,Dutch Grand Prix,2025-08-31,max_verstappen,Max Verstappen,Red Bull,3,2,18.0,Finished,5911120,https://www.formuradar.com
+2025,15,Dutch Grand Prix,2025-08-31,hadjar,Isack Hadjar,RB F1 Team,4,3,15.0,Finished,5913082,https://www.formuradar.com
+2025,15,Dutch Grand Prix,2025-08-31,russell,George Russell,Mercedes,5,4,12.0,Finished,5915503,https://www.formuradar.com
+2025,15,Dutch Grand Prix,2025-08-31,albon,Alexander Albon,Williams,15,5,10.0,Finished,5916176,https://www.formuradar.com
+2025,15,Dutch Grand Prix,2025-08-31,bearman,Oliver Bearman,Haas F1 Team,20,6,8.0,Finished,5918893,https://www.formuradar.com
+2025,15,Dutch Grand Prix,2025-08-31,stroll,Lance Stroll,Aston Martin,19,7,6.0,Finished,5919346,https://www.formuradar.com
+2025,15,Dutch Grand Prix,2025-08-31,alonso,Fernando Alonso,Aston Martin,10,8,4.0,Finished,5921558,https://www.formuradar.com
+2025,15,Dutch Grand Prix,2025-08-31,tsunoda,Yuki Tsunoda,Red Bull,12,9,2.0,Finished,5923446,https://www.formuradar.com
+2025,15,Dutch Grand Prix,2025-08-31,ocon,Esteban Ocon,Haas F1 Team,18,10,1.0,Finished,5923912,https://www.formuradar.com
+2025,15,Dutch Grand Prix,2025-08-31,colapinto,Franco Colapinto,Alpine F1 Team,16,11,0.0,Finished,5924360,https://www.formuradar.com
+2025,15,Dutch Grand Prix,2025-08-31,lawson,Liam Lawson,RB F1 Team,8,12,0.0,Finished,5926912,https://www.formuradar.com
+2025,15,Dutch Grand Prix,2025-08-31,sainz,Carlos Sainz,Williams,9,13,0.0,Finished,5927225,https://www.formuradar.com
+2025,15,Dutch Grand Prix,2025-08-31,hulkenberg,Nico Hülkenberg,Sauber,17,14,0.0,Finished,5929574,https://www.formuradar.com
+2025,15,Dutch Grand Prix,2025-08-31,bortoleto,Gabriel Bortoleto,Sauber,13,15,0.0,Finished,5931414,https://www.formuradar.com
+2025,15,Dutch Grand Prix,2025-08-31,antonelli,Andrea Kimi Antonelli,Mercedes,11,16,0.0,Finished,5931878,https://www.formuradar.com
+2025,15,Dutch Grand Prix,2025-08-31,gasly,Pierre Gasly,Alpine F1 Team,14,17,0.0,Finished,5933478,https://www.formuradar.com
+2025,15,Dutch Grand Prix,2025-08-31,norris,Lando Norris,McLaren,2,18,0.0,Retired,5168487,https://www.formuradar.com
+2025,15,Dutch Grand Prix,2025-08-31,leclerc,Charles Leclerc,Ferrari,6,19,0.0,Retired,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,2025-08-31,hamilton,Lewis Hamilton,Ferrari,7,20,0.0,Retired,,https://www.formuradar.com
+2025,16,Italian Grand Prix,2025-09-07,max_verstappen,Max Verstappen,Red Bull,1,1,25.0,Finished,4404325,https://www.formuradar.com
+2025,16,Italian Grand Prix,2025-09-07,norris,Lando Norris,McLaren,2,2,18.0,Finished,4423532,https://www.formuradar.com
+2025,16,Italian Grand Prix,2025-09-07,piastri,Oscar Piastri,McLaren,3,3,15.0,Finished,4425676,https://www.formuradar.com
+2025,16,Italian Grand Prix,2025-09-07,leclerc,Charles Leclerc,Ferrari,4,4,12.0,Finished,4429949,https://www.formuradar.com
+2025,16,Italian Grand Prix,2025-09-07,russell,George Russell,Mercedes,5,5,10.0,Finished,4437206,https://www.formuradar.com
+2025,16,Italian Grand Prix,2025-09-07,hamilton,Lewis Hamilton,Ferrari,10,6,8.0,Finished,4441774,https://www.formuradar.com
+2025,16,Italian Grand Prix,2025-09-07,albon,Alexander Albon,Williams,14,7,6.0,Finished,4454862,https://www.formuradar.com
+2025,16,Italian Grand Prix,2025-09-07,bortoleto,Gabriel Bortoleto,Sauber,7,8,4.0,Finished,4462809,https://www.formuradar.com
+2025,16,Italian Grand Prix,2025-09-07,antonelli,Andrea Kimi Antonelli,Mercedes,6,9,2.0,Finished,4464087,https://www.formuradar.com
+2025,16,Italian Grand Prix,2025-09-07,hadjar,Isack Hadjar,RB F1 Team,19,10,1.0,Finished,4468216,https://www.formuradar.com
+2025,16,Italian Grand Prix,2025-09-07,sainz,Carlos Sainz,Williams,13,11,0.0,Finished,4468794,https://www.formuradar.com
+2025,16,Italian Grand Prix,2025-09-07,bearman,Oliver Bearman,Haas F1 Team,11,12,0.0,Finished,4483613,https://www.formuradar.com
+2025,16,Italian Grand Prix,2025-09-07,tsunoda,Yuki Tsunoda,Red Bull,9,13,0.0,Finished,4485026,https://www.formuradar.com
+2025,16,Italian Grand Prix,2025-09-07,lawson,Liam Lawson,RB F1 Team,18,14,0.0,Finished,4486676,https://www.formuradar.com
+2025,16,Italian Grand Prix,2025-09-07,ocon,Esteban Ocon,Haas F1 Team,15,15,0.0,Lapped,4406460,https://www.formuradar.com
+2025,16,Italian Grand Prix,2025-09-07,gasly,Pierre Gasly,Alpine F1 Team,20,16,0.0,Lapped,4410162,https://www.formuradar.com
+2025,16,Italian Grand Prix,2025-09-07,colapinto,Franco Colapinto,Alpine F1 Team,17,17,0.0,Lapped,4411773,https://www.formuradar.com
+2025,16,Italian Grand Prix,2025-09-07,stroll,Lance Stroll,Aston Martin,16,18,0.0,Lapped,4413626,https://www.formuradar.com
+2025,16,Italian Grand Prix,2025-09-07,alonso,Fernando Alonso,Aston Martin,8,19,0.0,Retired,,https://www.formuradar.com
+2025,16,Italian Grand Prix,2025-09-07,hulkenberg,Nico Hülkenberg,Sauber,12,20,0.0,Did not start,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,2025-09-21,max_verstappen,Max Verstappen,Red Bull,1,1,25.0,Finished,5606408,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,2025-09-21,russell,George Russell,Mercedes,5,2,18.0,Finished,5621017,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,2025-09-21,sainz,Carlos Sainz,Williams,2,3,15.0,Finished,5625607,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,2025-09-21,antonelli,Andrea Kimi Antonelli,Mercedes,4,4,12.0,Finished,5628168,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,2025-09-21,lawson,Liam Lawson,RB F1 Team,3,5,10.0,Finished,5639698,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,2025-09-21,tsunoda,Yuki Tsunoda,Red Bull,6,6,8.0,Finished,5640216,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,2025-09-21,norris,Lando Norris,McLaren,7,7,6.0,Finished,5640635,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,2025-09-21,hamilton,Lewis Hamilton,Ferrari,12,8,4.0,Finished,5642718,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,2025-09-21,leclerc,Charles Leclerc,Ferrari,10,9,2.0,Finished,5643182,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,2025-09-21,hadjar,Isack Hadjar,RB F1 Team,8,10,1.0,Finished,5645390,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,2025-09-21,bortoleto,Gabriel Bortoleto,Sauber,13,11,0.0,Finished,5674014,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,2025-09-21,bearman,Oliver Bearman,Haas F1 Team,15,12,0.0,Finished,5674670,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,2025-09-21,albon,Alexander Albon,Williams,19,13,0.0,Finished,5679278,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,2025-09-21,ocon,Esteban Ocon,Haas F1 Team,20,14,0.0,Finished,5683988,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,2025-09-21,alonso,Fernando Alonso,Aston Martin,11,15,0.0,Finished,5685115,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,2025-09-21,hulkenberg,Nico Hülkenberg,Sauber,17,16,0.0,Finished,5686645,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,2025-09-21,stroll,Lance Stroll,Aston Martin,14,17,0.0,Finished,5702800,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,2025-09-21,gasly,Pierre Gasly,Alpine F1 Team,18,18,0.0,Lapped,5610273,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,2025-09-21,colapinto,Franco Colapinto,Alpine F1 Team,16,19,0.0,Lapped,5612733,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,2025-09-21,piastri,Oscar Piastri,McLaren,9,20,0.0,Retired,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,2025-10-05,russell,George Russell,Mercedes,1,1,25.0,Finished,6022367,https://www.formuradar.com
+2025,18,Singapore Grand Prix,2025-10-05,max_verstappen,Max Verstappen,Red Bull,2,2,18.0,Finished,6027797,https://www.formuradar.com
+2025,18,Singapore Grand Prix,2025-10-05,norris,Lando Norris,McLaren,5,3,15.0,Finished,6028433,https://www.formuradar.com
+2025,18,Singapore Grand Prix,2025-10-05,piastri,Oscar Piastri,McLaren,3,4,12.0,Finished,6030513,https://www.formuradar.com
+2025,18,Singapore Grand Prix,2025-10-05,antonelli,Andrea Kimi Antonelli,Mercedes,4,5,10.0,Finished,6056048,https://www.formuradar.com
+2025,18,Singapore Grand Prix,2025-10-05,leclerc,Charles Leclerc,Ferrari,7,6,8.0,Finished,6068363,https://www.formuradar.com
+2025,18,Singapore Grand Prix,2025-10-05,alonso,Fernando Alonso,Aston Martin,10,7,6.0,Finished,6103034,https://www.formuradar.com
+2025,18,Singapore Grand Prix,2025-10-05,hamilton,Lewis Hamilton,Ferrari,6,8,4.0,Finished,6107618,https://www.formuradar.com
+2025,18,Singapore Grand Prix,2025-10-05,bearman,Oliver Bearman,Haas F1 Team,9,9,2.0,Finished,6115894,https://www.formuradar.com
+2025,18,Singapore Grand Prix,2025-10-05,sainz,Carlos Sainz,Williams,18,10,1.0,Lapped,6033121,https://www.formuradar.com
+2025,18,Singapore Grand Prix,2025-10-05,hadjar,Isack Hadjar,RB F1 Team,8,11,0.0,Lapped,6039702,https://www.formuradar.com
+2025,18,Singapore Grand Prix,2025-10-05,tsunoda,Yuki Tsunoda,Red Bull,13,12,0.0,Lapped,6041636,https://www.formuradar.com
+2025,18,Singapore Grand Prix,2025-10-05,stroll,Lance Stroll,Aston Martin,15,13,0.0,Lapped,6046857,https://www.formuradar.com
+2025,18,Singapore Grand Prix,2025-10-05,albon,Alexander Albon,Williams,20,14,0.0,Lapped,6047687,https://www.formuradar.com
+2025,18,Singapore Grand Prix,2025-10-05,lawson,Liam Lawson,RB F1 Team,12,15,0.0,Lapped,6049512,https://www.formuradar.com
+2025,18,Singapore Grand Prix,2025-10-05,colapinto,Franco Colapinto,Alpine F1 Team,16,16,0.0,Lapped,6065257,https://www.formuradar.com
+2025,18,Singapore Grand Prix,2025-10-05,bortoleto,Gabriel Bortoleto,Sauber,14,17,0.0,Lapped,6069120,https://www.formuradar.com
+2025,18,Singapore Grand Prix,2025-10-05,ocon,Esteban Ocon,Haas F1 Team,17,18,0.0,Lapped,6069500,https://www.formuradar.com
+2025,18,Singapore Grand Prix,2025-10-05,gasly,Pierre Gasly,Alpine F1 Team,19,19,0.0,Lapped,6069828,https://www.formuradar.com
+2025,18,Singapore Grand Prix,2025-10-05,hulkenberg,Nico Hülkenberg,Sauber,11,20,0.0,Lapped,6071407,https://www.formuradar.com
+2025,19,United States Grand Prix,2025-10-19,max_verstappen,Max Verstappen,Red Bull,1,1,25.0,Finished,5640161,https://www.formuradar.com
+2025,19,United States Grand Prix,2025-10-19,norris,Lando Norris,McLaren,2,2,18.0,Finished,5648120,https://www.formuradar.com
+2025,19,United States Grand Prix,2025-10-19,leclerc,Charles Leclerc,Ferrari,3,3,15.0,Finished,5655534,https://www.formuradar.com
+2025,19,United States Grand Prix,2025-10-19,hamilton,Lewis Hamilton,Ferrari,5,4,12.0,Finished,5668697,https://www.formuradar.com
+2025,19,United States Grand Prix,2025-10-19,piastri,Oscar Piastri,McLaren,6,5,10.0,Finished,5669839,https://www.formuradar.com
+2025,19,United States Grand Prix,2025-10-19,russell,George Russell,Mercedes,4,6,8.0,Finished,5673617,https://www.formuradar.com
+2025,19,United States Grand Prix,2025-10-19,tsunoda,Yuki Tsunoda,Red Bull,13,7,6.0,Finished,5692875,https://www.formuradar.com
+2025,19,United States Grand Prix,2025-10-19,hulkenberg,Nico Hülkenberg,Sauber,11,8,4.0,Finished,5697410,https://www.formuradar.com
+2025,19,United States Grand Prix,2025-10-19,bearman,Oliver Bearman,Haas F1 Team,8,9,2.0,Finished,5704883,https://www.formuradar.com
+2025,19,United States Grand Prix,2025-10-19,alonso,Fernando Alonso,Aston Martin,10,10,1.0,Finished,5710162,https://www.formuradar.com
+2025,19,United States Grand Prix,2025-10-19,lawson,Liam Lawson,RB F1 Team,12,11,0.0,Finished,5713370,https://www.formuradar.com
+2025,19,United States Grand Prix,2025-10-19,stroll,Lance Stroll,Aston Martin,19,12,0.0,Finished,5714939,https://www.formuradar.com
+2025,19,United States Grand Prix,2025-10-19,antonelli,Andrea Kimi Antonelli,Mercedes,7,13,0.0,Finished,5715907,https://www.formuradar.com
+2025,19,United States Grand Prix,2025-10-19,albon,Alexander Albon,Williams,18,14,0.0,Finished,5720161,https://www.formuradar.com
+2025,19,United States Grand Prix,2025-10-19,ocon,Esteban Ocon,Haas F1 Team,17,15,0.0,Finished,5723204,https://www.formuradar.com
+2025,19,United States Grand Prix,2025-10-19,hadjar,Isack Hadjar,RB F1 Team,20,16,0.0,Finished,5732968,https://www.formuradar.com
+2025,19,United States Grand Prix,2025-10-19,colapinto,Franco Colapinto,Alpine F1 Team,15,17,0.0,Lapped,5642468,https://www.formuradar.com
+2025,19,United States Grand Prix,2025-10-19,bortoleto,Gabriel Bortoleto,Sauber,16,18,0.0,Lapped,5643718,https://www.formuradar.com
+2025,19,United States Grand Prix,2025-10-19,gasly,Pierre Gasly,Alpine F1 Team,14,19,0.0,Lapped,5646316,https://www.formuradar.com
+2025,19,United States Grand Prix,2025-10-19,sainz,Carlos Sainz,Williams,9,20,0.0,Retired,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,2025-10-26,norris,Lando Norris,McLaren,1,1,25.0,Finished,5878574,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,2025-10-26,leclerc,Charles Leclerc,Ferrari,2,2,18.0,Finished,5908898,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,2025-10-26,max_verstappen,Max Verstappen,Red Bull,5,3,15.0,Finished,5909623,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,2025-10-26,bearman,Oliver Bearman,Haas F1 Team,9,4,12.0,Finished,5919529,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,2025-10-26,piastri,Oscar Piastri,McLaren,7,5,10.0,Finished,5920639,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,2025-10-26,antonelli,Andrea Kimi Antonelli,Mercedes,6,6,8.0,Finished,5926411,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,2025-10-26,russell,George Russell,Mercedes,4,7,6.0,Finished,5928861,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,2025-10-26,hamilton,Lewis Hamilton,Ferrari,3,8,4.0,Finished,5935020,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,2025-10-26,ocon,Esteban Ocon,Haas F1 Team,11,9,2.0,Finished,5954038,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,2025-10-26,bortoleto,Gabriel Bortoleto,Sauber,16,10,1.0,Finished,5955437,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,2025-10-26,tsunoda,Yuki Tsunoda,Red Bull,10,11,0.0,Finished,5957622,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,2025-10-26,albon,Alexander Albon,Williams,17,12,0.0,Lapped,5881024,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,2025-10-26,hadjar,Isack Hadjar,RB F1 Team,8,13,0.0,Lapped,5885230,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,2025-10-26,stroll,Lance Stroll,Aston Martin,19,14,0.0,Lapped,5885609,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,2025-10-26,gasly,Pierre Gasly,Alpine F1 Team,18,15,0.0,Lapped,5922654,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,2025-10-26,colapinto,Franco Colapinto,Alpine F1 Team,20,16,0.0,Lapped,5922950,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,2025-10-26,sainz,Carlos Sainz,Williams,12,17,0.0,Retired,5614132,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,2025-10-26,alonso,Fernando Alonso,Aston Martin,14,18,0.0,Retired,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,2025-10-26,hulkenberg,Nico Hülkenberg,Sauber,13,19,0.0,Retired,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,2025-10-26,lawson,Liam Lawson,RB F1 Team,15,20,0.0,Retired,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,2025-11-09,norris,Lando Norris,McLaren,1,1,25.0,Finished,5521596,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,2025-11-09,antonelli,Andrea Kimi Antonelli,Mercedes,2,2,18.0,Finished,5531984,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,2025-11-09,max_verstappen,Max Verstappen,Red Bull,19,3,15.0,Finished,5532346,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,2025-11-09,russell,George Russell,Mercedes,6,4,12.0,Finished,5536863,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,2025-11-09,piastri,Oscar Piastri,McLaren,4,5,10.0,Finished,5537345,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,2025-11-09,bearman,Oliver Bearman,Haas F1 Team,8,6,8.0,Finished,5551226,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,2025-11-09,lawson,Liam Lawson,RB F1 Team,7,7,6.0,Finished,5574238,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,2025-11-09,hadjar,Isack Hadjar,RB F1 Team,5,8,4.0,Finished,5574469,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,2025-11-09,hulkenberg,Nico Hülkenberg,Sauber,10,9,2.0,Finished,5574920,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,2025-11-09,gasly,Pierre Gasly,Alpine F1 Team,9,10,1.0,Finished,5575510,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,2025-11-09,albon,Alexander Albon,Williams,12,11,0.0,Finished,5575780,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,2025-11-09,ocon,Esteban Ocon,Haas F1 Team,20,12,0.0,Finished,5576292,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,2025-11-09,sainz,Carlos Sainz,Williams,15,13,0.0,Finished,5577016,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,2025-11-09,alonso,Fernando Alonso,Aston Martin,11,14,0.0,Finished,5577362,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,2025-11-09,colapinto,Franco Colapinto,Alpine F1 Team,16,15,0.0,Finished,5579373,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,2025-11-09,stroll,Lance Stroll,Aston Martin,14,16,0.0,Finished,5579843,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,2025-11-09,tsunoda,Yuki Tsunoda,Red Bull,17,17,0.0,Finished,5590772,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,2025-11-09,hamilton,Lewis Hamilton,Ferrari,13,18,0.0,Retired,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,2025-11-09,leclerc,Charles Leclerc,Ferrari,3,19,0.0,Retired,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,2025-11-09,bortoleto,Gabriel Bortoleto,Sauber,18,20,0.0,Retired,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,2025-11-23,max_verstappen,Max Verstappen,Red Bull,2,1,25.0,Finished,4868429,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,2025-11-23,russell,George Russell,Mercedes,4,2,18.0,Finished,4891975,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,2025-11-23,antonelli,Andrea Kimi Antonelli,Mercedes,17,3,15.0,Finished,4898917,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,2025-11-23,leclerc,Charles Leclerc,Ferrari,9,4,12.0,Finished,4899107,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,2025-11-23,sainz,Carlos Sainz,Williams,3,5,10.0,Finished,4903353,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,2025-11-23,hadjar,Isack Hadjar,RB F1 Team,8,6,8.0,Finished,4913686,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,2025-11-23,hulkenberg,Nico Hülkenberg,Sauber,11,7,6.0,Finished,4919563,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,2025-11-23,hamilton,Lewis Hamilton,Ferrari,19,8,4.0,Finished,4927798,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,2025-11-23,ocon,Esteban Ocon,Haas F1 Team,13,9,2.0,Finished,4929064,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,2025-11-23,bearman,Oliver Bearman,Haas F1 Team,14,10,1.0,Finished,4938978,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,2025-11-23,alonso,Fernando Alonso,Aston Martin,7,11,0.0,Finished,4953737,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,2025-11-23,tsunoda,Yuki Tsunoda,Red Bull,20,12,0.0,Finished,4955403,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,2025-11-23,gasly,Pierre Gasly,Alpine F1 Team,10,13,0.0,Finished,4960131,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,2025-11-23,lawson,Liam Lawson,RB F1 Team,6,14,0.0,Lapped,4871720,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,2025-11-23,colapinto,Franco Colapinto,Alpine F1 Team,15,15,0.0,Lapped,4878888,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,2025-11-23,albon,Alexander Albon,Williams,16,16,0.0,Retired,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,2025-11-23,bortoleto,Gabriel Bortoleto,Sauber,18,17,0.0,Retired,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,2025-11-23,stroll,Lance Stroll,Aston Martin,12,18,0.0,Retired,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,2025-11-23,norris,Lando Norris,McLaren,1,19,0.0,Disqualified,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,2025-11-23,piastri,Oscar Piastri,McLaren,5,20,0.0,Disqualified,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,2025-11-30,max_verstappen,Max Verstappen,Red Bull,3,1,25.0,Finished,5078241,https://www.formuradar.com
+2025,23,Qatar Grand Prix,2025-11-30,piastri,Oscar Piastri,McLaren,1,2,18.0,Finished,5086236,https://www.formuradar.com
+2025,23,Qatar Grand Prix,2025-11-30,sainz,Carlos Sainz,Williams,7,3,15.0,Finished,5100906,https://www.formuradar.com
+2025,23,Qatar Grand Prix,2025-11-30,norris,Lando Norris,McLaren,2,4,12.0,Finished,5101556,https://www.formuradar.com
+2025,23,Qatar Grand Prix,2025-11-30,antonelli,Andrea Kimi Antonelli,Mercedes,5,5,10.0,Finished,5106558,https://www.formuradar.com
+2025,23,Qatar Grand Prix,2025-11-30,russell,George Russell,Mercedes,4,6,8.0,Finished,5126840,https://www.formuradar.com
+2025,23,Qatar Grand Prix,2025-11-30,alonso,Fernando Alonso,Aston Martin,8,7,6.0,Finished,5132286,https://www.formuradar.com
+2025,23,Qatar Grand Prix,2025-11-30,leclerc,Charles Leclerc,Ferrari,10,8,4.0,Finished,5135026,https://www.formuradar.com
+2025,23,Qatar Grand Prix,2025-11-30,lawson,Liam Lawson,RB F1 Team,12,9,2.0,Finished,5138314,https://www.formuradar.com
+2025,23,Qatar Grand Prix,2025-11-30,tsunoda,Yuki Tsunoda,Red Bull,15,10,1.0,Finished,5140011,https://www.formuradar.com
+2025,23,Qatar Grand Prix,2025-11-30,albon,Alexander Albon,Williams,14,11,0.0,Finished,5145172,https://www.formuradar.com
+2025,23,Qatar Grand Prix,2025-11-30,hamilton,Lewis Hamilton,Ferrari,17,12,0.0,Finished,5155971,https://www.formuradar.com
+2025,23,Qatar Grand Prix,2025-11-30,bortoleto,Gabriel Bortoleto,Sauber,19,13,0.0,Finished,5163053,https://www.formuradar.com
+2025,23,Qatar Grand Prix,2025-11-30,colapinto,Franco Colapinto,Alpine F1 Team,20,14,0.0,Lapped,5081524,https://www.formuradar.com
+2025,23,Qatar Grand Prix,2025-11-30,ocon,Esteban Ocon,Haas F1 Team,16,15,0.0,Lapped,5082494,https://www.formuradar.com
+2025,23,Qatar Grand Prix,2025-11-30,gasly,Pierre Gasly,Alpine F1 Team,9,16,0.0,Lapped,5083182,https://www.formuradar.com
+2025,23,Qatar Grand Prix,2025-11-30,stroll,Lance Stroll,Aston Martin,18,17,0.0,Retired,5015203,https://www.formuradar.com
+2025,23,Qatar Grand Prix,2025-11-30,hadjar,Isack Hadjar,RB F1 Team,6,18,0.0,Retired,5032324,https://www.formuradar.com
+2025,23,Qatar Grand Prix,2025-11-30,bearman,Oliver Bearman,Haas F1 Team,13,19,0.0,Retired,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,2025-11-30,hulkenberg,Nico Hülkenberg,Sauber,11,20,0.0,Retired,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,2025-12-07,max_verstappen,Max Verstappen,Red Bull,1,1,25.0,Finished,5167469,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,2025-12-07,piastri,Oscar Piastri,McLaren,3,2,18.0,Finished,5180063,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,2025-12-07,norris,Lando Norris,McLaren,2,3,15.0,Finished,5184041,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,2025-12-07,leclerc,Charles Leclerc,Ferrari,5,4,12.0,Finished,5190748,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,2025-12-07,russell,George Russell,Mercedes,4,5,10.0,Finished,5216032,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,2025-12-07,alonso,Fernando Alonso,Aston Martin,6,6,8.0,Finished,5235031,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,2025-12-07,ocon,Esteban Ocon,Haas F1 Team,8,7,6.0,Finished,5237345,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,2025-12-07,hamilton,Lewis Hamilton,Ferrari,16,8,4.0,Finished,5240139,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,2025-12-07,hulkenberg,Nico Hülkenberg,Sauber,18,9,2.0,Finished,5246483,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,2025-12-07,stroll,Lance Stroll,Aston Martin,15,10,1.0,Finished,5246992,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,2025-12-07,bortoleto,Gabriel Bortoleto,Sauber,7,11,0.0,Finished,5248512,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,2025-12-07,bearman,Oliver Bearman,Haas F1 Team,11,12,0.0,Finished,5248635,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,2025-12-07,sainz,Carlos Sainz,Williams,12,13,0.0,Finished,5249627,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,2025-12-07,tsunoda,Yuki Tsunoda,Red Bull,10,14,0.0,Finished,5251263,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,2025-12-07,antonelli,Andrea Kimi Antonelli,Mercedes,14,15,0.0,Finished,5251868,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,2025-12-07,albon,Alexander Albon,Williams,17,16,0.0,Finished,5257796,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,2025-12-07,hadjar,Isack Hadjar,RB F1 Team,9,17,0.0,Lapped,5168796,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,2025-12-07,lawson,Liam Lawson,RB F1 Team,13,18,0.0,Lapped,5172128,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,2025-12-07,gasly,Pierre Gasly,Alpine F1 Team,19,19,0.0,Lapped,5179377,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,2025-12-07,colapinto,Franco Colapinto,Alpine F1 Team,20,20,0.0,Lapped,5181472,https://www.formuradar.com

@@ -1,0 +1,804 @@
+season,round,event,driver_id,driver,lap,duration_ms,source
+2022,1,Bahrain Grand Prix,alonso,Fernando Alonso,11,25386,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,hamilton,Lewis Hamilton,11,25208,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,mick_schumacher,Mick Schumacher,12,25188,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,albon,Alexander Albon,13,24906,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,bottas,Valtteri Bottas,14,25937,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,gasly,Pierre Gasly,14,24578,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,kevin_magnussen,Kevin Magnussen,14,25438,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,latifi,Nicholas Latifi,14,24437,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,max_verstappen,Max Verstappen,14,24914,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,ocon,Esteban Ocon,14,30491,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,sainz,Carlos Sainz,14,24738,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,leclerc,Charles Leclerc,15,25033,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,perez,Sergio Pérez,15,25003,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,russell,George Russell,15,25894,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,tsunoda,Yuki Tsunoda,15,26118,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,zhou,Guanyu Zhou,15,25457,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,ricciardo,Daniel Ricciardo,17,24931,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,stroll,Lance Stroll,18,25761,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,hulkenberg,Nico Hülkenberg,19,27358,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,norris,Lando Norris,24,24574,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,alonso,Fernando Alonso,25,24956,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,hamilton,Lewis Hamilton,27,25778,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,tsunoda,Yuki Tsunoda,29,24361,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,max_verstappen,Max Verstappen,30,24945,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,ocon,Esteban Ocon,30,25419,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,leclerc,Charles Leclerc,31,24513,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,gasly,Pierre Gasly,32,26163,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,latifi,Nicholas Latifi,32,24630,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,perez,Sergio Pérez,33,24149,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,ricciardo,Daniel Ricciardo,33,24928,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,russell,George Russell,33,25332,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,sainz,Carlos Sainz,33,24394,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,kevin_magnussen,Kevin Magnussen,34,25878,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,albon,Alexander Albon,35,25612,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,mick_schumacher,Mick Schumacher,35,25591,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,bottas,Valtteri Bottas,36,25137,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,hulkenberg,Nico Hülkenberg,37,26685,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,zhou,Guanyu Zhou,37,25340,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,stroll,Lance Stroll,38,27001,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,norris,Lando Norris,41,27350,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,alonso,Fernando Alonso,42,24539,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,max_verstappen,Max Verstappen,43,24352,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,ocon,Esteban Ocon,43,24417,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,perez,Sergio Pérez,43,24917,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,hamilton,Lewis Hamilton,44,25595,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,hulkenberg,Nico Hülkenberg,44,25799,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,ricciardo,Daniel Ricciardo,44,25153,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,sainz,Carlos Sainz,44,24289,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,tsunoda,Yuki Tsunoda,44,24160,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,bottas,Valtteri Bottas,45,25211,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,latifi,Nicholas Latifi,45,24635,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,norris,Lando Norris,45,25018,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,russell,George Russell,45,25166,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,stroll,Lance Stroll,45,25033,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,zhou,Guanyu Zhou,45,28652,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,albon,Alexander Albon,46,25083,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,kevin_magnussen,Kevin Magnussen,46,26053,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,leclerc,Charles Leclerc,46,24602,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,ricciardo,Daniel Ricciardo,8,20637,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,albon,Alexander Albon,13,20668,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,stroll,Lance Stroll,13,22343,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,gasly,Pierre Gasly,15,22812,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,perez,Sergio Pérez,15,20478,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,alonso,Fernando Alonso,16,21525,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,bottas,Valtteri Bottas,16,22567,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,leclerc,Charles Leclerc,16,21024,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,max_verstappen,Max Verstappen,16,20731,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,norris,Lando Norris,16,20383,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,ocon,Esteban Ocon,16,21129,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,russell,George Russell,16,21420,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,sainz,Carlos Sainz,16,21548,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,zhou,Guanyu Zhou,16,33653,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,zhou,Guanyu Zhou,27,15105,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,bottas,Valtteri Bottas,35,22789,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,hulkenberg,Nico Hülkenberg,37,21441,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,kevin_magnussen,Kevin Magnussen,37,22382,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,hamilton,Lewis Hamilton,40,21798,https://www.formuradar.com
+2022,3,Australian Grand Prix,stroll,Lance Stroll,3,18248,https://www.formuradar.com
+2022,3,Australian Grand Prix,stroll,Lance Stroll,4,18576,https://www.formuradar.com
+2022,3,Australian Grand Prix,latifi,Nicholas Latifi,13,18565,https://www.formuradar.com
+2022,3,Australian Grand Prix,mick_schumacher,Mick Schumacher,14,19076,https://www.formuradar.com
+2022,3,Australian Grand Prix,ocon,Esteban Ocon,17,19115,https://www.formuradar.com
+2022,3,Australian Grand Prix,max_verstappen,Max Verstappen,18,18272,https://www.formuradar.com
+2022,3,Australian Grand Prix,tsunoda,Yuki Tsunoda,18,18415,https://www.formuradar.com
+2022,3,Australian Grand Prix,norris,Lando Norris,20,17566,https://www.formuradar.com
+2022,3,Australian Grand Prix,perez,Sergio Pérez,20,17415,https://www.formuradar.com
+2022,3,Australian Grand Prix,gasly,Pierre Gasly,21,18909,https://www.formuradar.com
+2022,3,Australian Grand Prix,ricciardo,Daniel Ricciardo,21,18132,https://www.formuradar.com
+2022,3,Australian Grand Prix,zhou,Guanyu Zhou,21,18358,https://www.formuradar.com
+2022,3,Australian Grand Prix,bottas,Valtteri Bottas,22,18413,https://www.formuradar.com
+2022,3,Australian Grand Prix,hamilton,Lewis Hamilton,22,17930,https://www.formuradar.com
+2022,3,Australian Grand Prix,leclerc,Charles Leclerc,22,17963,https://www.formuradar.com
+2022,3,Australian Grand Prix,latifi,Nicholas Latifi,23,17928,https://www.formuradar.com
+2022,3,Australian Grand Prix,russell,George Russell,23,18537,https://www.formuradar.com
+2022,3,Australian Grand Prix,stroll,Lance Stroll,23,20399,https://www.formuradar.com
+2022,3,Australian Grand Prix,alonso,Fernando Alonso,39,18816,https://www.formuradar.com
+2022,3,Australian Grand Prix,kevin_magnussen,Kevin Magnussen,39,19082,https://www.formuradar.com
+2022,3,Australian Grand Prix,alonso,Fernando Alonso,53,18429,https://www.formuradar.com
+2022,3,Australian Grand Prix,albon,Alexander Albon,57,19889,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,ricciardo,Daniel Ricciardo,2,32348,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,ricciardo,Daniel Ricciardo,16,30409,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,albon,Alexander Albon,17,30763,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,gasly,Pierre Gasly,17,30378,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,vettel,Sebastian Vettel,17,30486,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,bottas,Valtteri Bottas,18,40927,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,hamilton,Lewis Hamilton,18,32725,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,kevin_magnussen,Kevin Magnussen,18,33754,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,latifi,Nicholas Latifi,18,31116,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,mick_schumacher,Mick Schumacher,18,31311,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,ocon,Esteban Ocon,18,31415,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,perez,Sergio Pérez,18,30346,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,russell,George Russell,18,31047,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,stroll,Lance Stroll,18,32691,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,tsunoda,Yuki Tsunoda,18,30358,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,zhou,Guanyu Zhou,18,32195,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,leclerc,Charles Leclerc,19,31802,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,max_verstappen,Max Verstappen,19,30108,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,norris,Lando Norris,19,30056,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,ricciardo,Daniel Ricciardo,30,30160,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,leclerc,Charles Leclerc,49,30059,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,perez,Sergio Pérez,50,29736,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,max_verstappen,Max Verstappen,51,29933,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,mick_schumacher,Mick Schumacher,52,31033,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,leclerc,Charles Leclerc,53,36513,https://www.formuradar.com
+2022,5,Miami Grand Prix,tsunoda,Yuki Tsunoda,11,18848,https://www.formuradar.com
+2022,5,Miami Grand Prix,kevin_magnussen,Kevin Magnussen,12,19736,https://www.formuradar.com
+2022,5,Miami Grand Prix,mick_schumacher,Mick Schumacher,14,20410,https://www.formuradar.com
+2022,5,Miami Grand Prix,alonso,Fernando Alonso,15,21596,https://www.formuradar.com
+2022,5,Miami Grand Prix,albon,Alexander Albon,16,20052,https://www.formuradar.com
+2022,5,Miami Grand Prix,gasly,Pierre Gasly,16,19500,https://www.formuradar.com
+2022,5,Miami Grand Prix,norris,Lando Norris,18,19928,https://www.formuradar.com
+2022,5,Miami Grand Prix,hamilton,Lewis Hamilton,22,18783,https://www.formuradar.com
+2022,5,Miami Grand Prix,leclerc,Charles Leclerc,24,19718,https://www.formuradar.com
+2022,5,Miami Grand Prix,bottas,Valtteri Bottas,26,19607,https://www.formuradar.com
+2022,5,Miami Grand Prix,max_verstappen,Max Verstappen,26,18819,https://www.formuradar.com
+2022,5,Miami Grand Prix,perez,Sergio Pérez,27,18561,https://www.formuradar.com
+2022,5,Miami Grand Prix,sainz,Carlos Sainz,27,22044,https://www.formuradar.com
+2022,5,Miami Grand Prix,ricciardo,Daniel Ricciardo,30,19506,https://www.formuradar.com
+2022,5,Miami Grand Prix,latifi,Nicholas Latifi,34,19175,https://www.formuradar.com
+2022,5,Miami Grand Prix,gasly,Pierre Gasly,40,18995,https://www.formuradar.com
+2022,5,Miami Grand Prix,russell,George Russell,40,19016,https://www.formuradar.com
+2022,5,Miami Grand Prix,stroll,Lance Stroll,40,19088,https://www.formuradar.com
+2022,5,Miami Grand Prix,ocon,Esteban Ocon,41,19028,https://www.formuradar.com
+2022,5,Miami Grand Prix,perez,Sergio Pérez,41,18466,https://www.formuradar.com
+2022,5,Miami Grand Prix,ricciardo,Daniel Ricciardo,41,19326,https://www.formuradar.com
+2022,5,Miami Grand Prix,tsunoda,Yuki Tsunoda,41,19489,https://www.formuradar.com
+2022,5,Miami Grand Prix,vettel,Sebastian Vettel,41,19861,https://www.formuradar.com
+2022,5,Miami Grand Prix,kevin_magnussen,Kevin Magnussen,42,20649,https://www.formuradar.com
+2022,5,Miami Grand Prix,mick_schumacher,Mick Schumacher,54,32384,https://www.formuradar.com
+2022,6,Spanish Grand Prix,hamilton,Lewis Hamilton,1,31078,https://www.formuradar.com
+2022,6,Spanish Grand Prix,kevin_magnussen,Kevin Magnussen,1,29619,https://www.formuradar.com
+2022,6,Spanish Grand Prix,alonso,Fernando Alonso,10,22389,https://www.formuradar.com
+2022,6,Spanish Grand Prix,gasly,Pierre Gasly,10,21886,https://www.formuradar.com
+2022,6,Spanish Grand Prix,sainz,Carlos Sainz,10,22260,https://www.formuradar.com
+2022,6,Spanish Grand Prix,zhou,Guanyu Zhou,10,23142,https://www.formuradar.com
+2022,6,Spanish Grand Prix,albon,Alexander Albon,11,23406,https://www.formuradar.com
+2022,6,Spanish Grand Prix,ricciardo,Daniel Ricciardo,11,22118,https://www.formuradar.com
+2022,6,Spanish Grand Prix,tsunoda,Yuki Tsunoda,11,23071,https://www.formuradar.com
+2022,6,Spanish Grand Prix,latifi,Nicholas Latifi,12,23270,https://www.formuradar.com
+2022,6,Spanish Grand Prix,mick_schumacher,Mick Schumacher,12,23572,https://www.formuradar.com
+2022,6,Spanish Grand Prix,norris,Lando Norris,12,21929,https://www.formuradar.com
+2022,6,Spanish Grand Prix,max_verstappen,Max Verstappen,13,22190,https://www.formuradar.com
+2022,6,Spanish Grand Prix,ocon,Esteban Ocon,13,22106,https://www.formuradar.com
+2022,6,Spanish Grand Prix,russell,George Russell,13,22029,https://www.formuradar.com
+2022,6,Spanish Grand Prix,bottas,Valtteri Bottas,14,22972,https://www.formuradar.com
+2022,6,Spanish Grand Prix,stroll,Lance Stroll,14,22858,https://www.formuradar.com
+2022,6,Spanish Grand Prix,perez,Sergio Pérez,17,22016,https://www.formuradar.com
+2022,6,Spanish Grand Prix,leclerc,Charles Leclerc,21,21739,https://www.formuradar.com
+2022,6,Spanish Grand Prix,vettel,Sebastian Vettel,21,22469,https://www.formuradar.com
+2022,6,Spanish Grand Prix,hamilton,Lewis Hamilton,22,22052,https://www.formuradar.com
+2022,6,Spanish Grand Prix,albon,Alexander Albon,25,22655,https://www.formuradar.com
+2022,6,Spanish Grand Prix,latifi,Nicholas Latifi,26,22302,https://www.formuradar.com
+2022,6,Spanish Grand Prix,stroll,Lance Stroll,27,23398,https://www.formuradar.com
+2022,6,Spanish Grand Prix,max_verstappen,Max Verstappen,28,21969,https://www.formuradar.com
+2022,6,Spanish Grand Prix,gasly,Pierre Gasly,29,27924,https://www.formuradar.com
+2022,6,Spanish Grand Prix,kevin_magnussen,Kevin Magnussen,29,23839,https://www.formuradar.com
+2022,6,Spanish Grand Prix,mick_schumacher,Mick Schumacher,30,23099,https://www.formuradar.com
+2022,6,Spanish Grand Prix,alonso,Fernando Alonso,31,21936,https://www.formuradar.com
+2022,6,Spanish Grand Prix,ricciardo,Daniel Ricciardo,31,22390,https://www.formuradar.com
+2022,6,Spanish Grand Prix,sainz,Carlos Sainz,31,21842,https://www.formuradar.com
+2022,6,Spanish Grand Prix,tsunoda,Yuki Tsunoda,32,22781,https://www.formuradar.com
+2022,6,Spanish Grand Prix,norris,Lando Norris,33,23285,https://www.formuradar.com
+2022,6,Spanish Grand Prix,bottas,Valtteri Bottas,34,22526,https://www.formuradar.com
+2022,6,Spanish Grand Prix,ocon,Esteban Ocon,35,22903,https://www.formuradar.com
+2022,6,Spanish Grand Prix,russell,George Russell,36,22021,https://www.formuradar.com
+2022,6,Spanish Grand Prix,perez,Sergio Pérez,37,21592,https://www.formuradar.com
+2022,6,Spanish Grand Prix,vettel,Sebastian Vettel,42,22475,https://www.formuradar.com
+2022,6,Spanish Grand Prix,max_verstappen,Max Verstappen,44,22021,https://www.formuradar.com
+2022,6,Spanish Grand Prix,albon,Alexander Albon,45,23251,https://www.formuradar.com
+2022,6,Spanish Grand Prix,sainz,Carlos Sainz,45,22209,https://www.formuradar.com
+2022,6,Spanish Grand Prix,gasly,Pierre Gasly,46,21916,https://www.formuradar.com
+2022,6,Spanish Grand Prix,stroll,Lance Stroll,46,23799,https://www.formuradar.com
+2022,6,Spanish Grand Prix,hamilton,Lewis Hamilton,48,22224,https://www.formuradar.com
+2022,6,Spanish Grand Prix,ricciardo,Daniel Ricciardo,48,22134,https://www.formuradar.com
+2022,6,Spanish Grand Prix,latifi,Nicholas Latifi,50,22757,https://www.formuradar.com
+2022,6,Spanish Grand Prix,norris,Lando Norris,51,22133,https://www.formuradar.com
+2022,6,Spanish Grand Prix,russell,George Russell,51,22821,https://www.formuradar.com
+2022,6,Spanish Grand Prix,ocon,Esteban Ocon,52,22040,https://www.formuradar.com
+2022,6,Spanish Grand Prix,tsunoda,Yuki Tsunoda,52,22337,https://www.formuradar.com
+2022,6,Spanish Grand Prix,alonso,Fernando Alonso,53,25402,https://www.formuradar.com
+2022,6,Spanish Grand Prix,perez,Sergio Pérez,53,21678,https://www.formuradar.com
+2022,6,Spanish Grand Prix,albon,Alexander Albon,54,23442,https://www.formuradar.com
+2022,7,Monaco Grand Prix,latifi,Nicholas Latifi,1,36522,https://www.formuradar.com
+2022,7,Monaco Grand Prix,stroll,Lance Stroll,1,26717,https://www.formuradar.com
+2022,7,Monaco Grand Prix,gasly,Pierre Gasly,2,35158,https://www.formuradar.com
+2022,7,Monaco Grand Prix,latifi,Nicholas Latifi,2,36127,https://www.formuradar.com
+2022,7,Monaco Grand Prix,stroll,Lance Stroll,2,32729,https://www.formuradar.com
+2022,7,Monaco Grand Prix,mick_schumacher,Mick Schumacher,4,27421,https://www.formuradar.com
+2022,7,Monaco Grand Prix,tsunoda,Yuki Tsunoda,6,24776,https://www.formuradar.com
+2022,7,Monaco Grand Prix,vettel,Sebastian Vettel,6,24945,https://www.formuradar.com
+2022,7,Monaco Grand Prix,hamilton,Lewis Hamilton,15,24691,https://www.formuradar.com
+2022,7,Monaco Grand Prix,perez,Sergio Pérez,16,24271,https://www.formuradar.com
+2022,7,Monaco Grand Prix,mick_schumacher,Mick Schumacher,17,36840,https://www.formuradar.com
+2022,7,Monaco Grand Prix,norris,Lando Norris,17,24547,https://www.formuradar.com
+2022,7,Monaco Grand Prix,albon,Alexander Albon,18,26948,https://www.formuradar.com
+2022,7,Monaco Grand Prix,leclerc,Charles Leclerc,18,25676,https://www.formuradar.com
+2022,7,Monaco Grand Prix,max_verstappen,Max Verstappen,18,26772,https://www.formuradar.com
+2022,7,Monaco Grand Prix,latifi,Nicholas Latifi,19,26630,https://www.formuradar.com
+2022,7,Monaco Grand Prix,ricciardo,Daniel Ricciardo,19,26050,https://www.formuradar.com
+2022,7,Monaco Grand Prix,zhou,Guanyu Zhou,19,25600,https://www.formuradar.com
+2022,7,Monaco Grand Prix,bottas,Valtteri Bottas,20,25840,https://www.formuradar.com
+2022,7,Monaco Grand Prix,alonso,Fernando Alonso,21,24501,https://www.formuradar.com
+2022,7,Monaco Grand Prix,leclerc,Charles Leclerc,21,28045,https://www.formuradar.com
+2022,7,Monaco Grand Prix,ocon,Esteban Ocon,21,24836,https://www.formuradar.com
+2022,7,Monaco Grand Prix,russell,George Russell,21,25303,https://www.formuradar.com
+2022,7,Monaco Grand Prix,sainz,Carlos Sainz,21,24604,https://www.formuradar.com
+2022,7,Monaco Grand Prix,tsunoda,Yuki Tsunoda,21,25952,https://www.formuradar.com
+2022,7,Monaco Grand Prix,albon,Alexander Albon,22,31316,https://www.formuradar.com
+2022,7,Monaco Grand Prix,gasly,Pierre Gasly,22,28702,https://www.formuradar.com
+2022,7,Monaco Grand Prix,hamilton,Lewis Hamilton,22,24397,https://www.formuradar.com
+2022,7,Monaco Grand Prix,max_verstappen,Max Verstappen,22,26895,https://www.formuradar.com
+2022,7,Monaco Grand Prix,norris,Lando Norris,22,24707,https://www.formuradar.com
+2022,7,Monaco Grand Prix,perez,Sergio Pérez,22,24552,https://www.formuradar.com
+2022,7,Monaco Grand Prix,vettel,Sebastian Vettel,23,25114,https://www.formuradar.com
+2022,7,Monaco Grand Prix,stroll,Lance Stroll,24,25639,https://www.formuradar.com
+2022,7,Monaco Grand Prix,albon,Alexander Albon,29,1185385,https://www.formuradar.com
+2022,7,Monaco Grand Prix,latifi,Nicholas Latifi,29,1181581,https://www.formuradar.com
+2022,7,Monaco Grand Prix,stroll,Lance Stroll,29,1175021,https://www.formuradar.com
+2022,7,Monaco Grand Prix,tsunoda,Yuki Tsunoda,29,1174148,https://www.formuradar.com
+2022,7,Monaco Grand Prix,zhou,Guanyu Zhou,29,1174277,https://www.formuradar.com
+2022,7,Monaco Grand Prix,alonso,Fernando Alonso,30,1182105,https://www.formuradar.com
+2022,7,Monaco Grand Prix,bottas,Valtteri Bottas,30,1186482,https://www.formuradar.com
+2022,7,Monaco Grand Prix,gasly,Pierre Gasly,30,1169140,https://www.formuradar.com
+2022,7,Monaco Grand Prix,hamilton,Lewis Hamilton,30,1186205,https://www.formuradar.com
+2022,7,Monaco Grand Prix,leclerc,Charles Leclerc,30,1176849,https://www.formuradar.com
+2022,7,Monaco Grand Prix,max_verstappen,Max Verstappen,30,1175562,https://www.formuradar.com
+2022,7,Monaco Grand Prix,norris,Lando Norris,30,1183011,https://www.formuradar.com
+2022,7,Monaco Grand Prix,ocon,Esteban Ocon,30,1186528,https://www.formuradar.com
+2022,7,Monaco Grand Prix,perez,Sergio Pérez,30,1172072,https://www.formuradar.com
+2022,7,Monaco Grand Prix,ricciardo,Daniel Ricciardo,30,1168735,https://www.formuradar.com
+2022,7,Monaco Grand Prix,russell,George Russell,30,1177521,https://www.formuradar.com
+2022,7,Monaco Grand Prix,sainz,Carlos Sainz,30,1174797,https://www.formuradar.com
+2022,7,Monaco Grand Prix,vettel,Sebastian Vettel,30,1169508,https://www.formuradar.com
+2022,7,Monaco Grand Prix,norris,Lando Norris,51,24580,https://www.formuradar.com
+2022,7,Monaco Grand Prix,tsunoda,Yuki Tsunoda,56,25089,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,latifi,Nicholas Latifi,3,29374,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,albon,Alexander Albon,9,25553,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,gasly,Pierre Gasly,9,22687,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,hamilton,Lewis Hamilton,9,21525,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,kevin_magnussen,Kevin Magnussen,9,21516,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,leclerc,Charles Leclerc,9,23229,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,mick_schumacher,Mick Schumacher,9,27042,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,russell,George Russell,9,20492,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,tsunoda,Yuki Tsunoda,9,23077,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,vettel,Sebastian Vettel,9,20217,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,zhou,Guanyu Zhou,9,22960,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,perez,Sergio Pérez,16,23395,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,latifi,Nicholas Latifi,17,22128,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,alonso,Fernando Alonso,18,20584,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,max_verstappen,Max Verstappen,18,21483,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,norris,Lando Norris,20,21428,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,mick_schumacher,Mick Schumacher,23,22307,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,albon,Alexander Albon,29,21529,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,stroll,Lance Stroll,30,22031,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,bottas,Valtteri Bottas,33,20959,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,hamilton,Lewis Hamilton,33,20793,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,max_verstappen,Max Verstappen,33,20678,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,ocon,Esteban Ocon,33,22620,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,perez,Sergio Pérez,33,22341,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,ricciardo,Daniel Ricciardo,33,21775,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,russell,George Russell,33,20427,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,tsunoda,Yuki Tsunoda,38,41502,https://www.formuradar.com
+2022,9,Canadian Grand Prix,gasly,Pierre Gasly,5,23565,https://www.formuradar.com
+2022,9,Canadian Grand Prix,vettel,Sebastian Vettel,5,23401,https://www.formuradar.com
+2022,9,Canadian Grand Prix,kevin_magnussen,Kevin Magnussen,7,38257,https://www.formuradar.com
+2022,9,Canadian Grand Prix,hamilton,Lewis Hamilton,9,23848,https://www.formuradar.com
+2022,9,Canadian Grand Prix,latifi,Nicholas Latifi,9,24045,https://www.formuradar.com
+2022,9,Canadian Grand Prix,max_verstappen,Max Verstappen,9,24244,https://www.formuradar.com
+2022,9,Canadian Grand Prix,tsunoda,Yuki Tsunoda,9,23270,https://www.formuradar.com
+2022,9,Canadian Grand Prix,albon,Alexander Albon,18,23796,https://www.formuradar.com
+2022,9,Canadian Grand Prix,norris,Lando Norris,19,43032,https://www.formuradar.com
+2022,9,Canadian Grand Prix,ocon,Esteban Ocon,19,25676,https://www.formuradar.com
+2022,9,Canadian Grand Prix,ricciardo,Daniel Ricciardo,19,27953,https://www.formuradar.com
+2022,9,Canadian Grand Prix,russell,George Russell,19,23923,https://www.formuradar.com
+2022,9,Canadian Grand Prix,vettel,Sebastian Vettel,19,23681,https://www.formuradar.com
+2022,9,Canadian Grand Prix,zhou,Guanyu Zhou,19,24239,https://www.formuradar.com
+2022,9,Canadian Grand Prix,sainz,Carlos Sainz,20,24178,https://www.formuradar.com
+2022,9,Canadian Grand Prix,alonso,Fernando Alonso,28,23778,https://www.formuradar.com
+2022,9,Canadian Grand Prix,gasly,Pierre Gasly,36,23611,https://www.formuradar.com
+2022,9,Canadian Grand Prix,latifi,Nicholas Latifi,37,30010,https://www.formuradar.com
+2022,9,Canadian Grand Prix,leclerc,Charles Leclerc,41,26284,https://www.formuradar.com
+2022,9,Canadian Grand Prix,norris,Lando Norris,42,24039,https://www.formuradar.com
+2022,9,Canadian Grand Prix,max_verstappen,Max Verstappen,43,23691,https://www.formuradar.com
+2022,9,Canadian Grand Prix,hamilton,Lewis Hamilton,44,23859,https://www.formuradar.com
+2022,9,Canadian Grand Prix,russell,George Russell,45,24079,https://www.formuradar.com
+2022,9,Canadian Grand Prix,stroll,Lance Stroll,47,25267,https://www.formuradar.com
+2022,9,Canadian Grand Prix,albon,Alexander Albon,48,23560,https://www.formuradar.com
+2022,9,Canadian Grand Prix,alonso,Fernando Alonso,49,25111,https://www.formuradar.com
+2022,9,Canadian Grand Prix,bottas,Valtteri Bottas,49,26007,https://www.formuradar.com
+2022,9,Canadian Grand Prix,ocon,Esteban Ocon,49,23944,https://www.formuradar.com
+2022,9,Canadian Grand Prix,ricciardo,Daniel Ricciardo,49,24856,https://www.formuradar.com
+2022,9,Canadian Grand Prix,sainz,Carlos Sainz,49,24897,https://www.formuradar.com
+2022,9,Canadian Grand Prix,zhou,Guanyu Zhou,49,23944,https://www.formuradar.com
+2022,10,British Grand Prix,alonso,Fernando Alonso,1,3055751,https://www.formuradar.com
+2022,10,British Grand Prix,bottas,Valtteri Bottas,1,3055836,https://www.formuradar.com
+2022,10,British Grand Prix,gasly,Pierre Gasly,1,3048881,https://www.formuradar.com
+2022,10,British Grand Prix,hamilton,Lewis Hamilton,1,3046948,https://www.formuradar.com
+2022,10,British Grand Prix,kevin_magnussen,Kevin Magnussen,1,3063521,https://www.formuradar.com
+2022,10,British Grand Prix,latifi,Nicholas Latifi,1,3051869,https://www.formuradar.com
+2022,10,British Grand Prix,leclerc,Charles Leclerc,1,3036448,https://www.formuradar.com
+2022,10,British Grand Prix,max_verstappen,Max Verstappen,1,3037359,https://www.formuradar.com
+2022,10,British Grand Prix,mick_schumacher,Mick Schumacher,1,3065077,https://www.formuradar.com
+2022,10,British Grand Prix,norris,Lando Norris,1,3043247,https://www.formuradar.com
+2022,10,British Grand Prix,ocon,Esteban Ocon,1,2950816,https://www.formuradar.com
+2022,10,British Grand Prix,perez,Sergio Pérez,1,3034882,https://www.formuradar.com
+2022,10,British Grand Prix,ricciardo,Daniel Ricciardo,1,3063294,https://www.formuradar.com
+2022,10,British Grand Prix,sainz,Carlos Sainz,1,3031806,https://www.formuradar.com
+2022,10,British Grand Prix,stroll,Lance Stroll,1,3069059,https://www.formuradar.com
+2022,10,British Grand Prix,tsunoda,Yuki Tsunoda,1,3011858,https://www.formuradar.com
+2022,10,British Grand Prix,vettel,Sebastian Vettel,1,3067224,https://www.formuradar.com
+2022,10,British Grand Prix,perez,Sergio Pérez,5,37284,https://www.formuradar.com
+2022,10,British Grand Prix,vettel,Sebastian Vettel,6,29792,https://www.formuradar.com
+2022,10,British Grand Prix,max_verstappen,Max Verstappen,12,29400,https://www.formuradar.com
+2022,10,British Grand Prix,stroll,Lance Stroll,15,28638,https://www.formuradar.com
+2022,10,British Grand Prix,gasly,Pierre Gasly,16,29643,https://www.formuradar.com
+2022,10,British Grand Prix,tsunoda,Yuki Tsunoda,18,34769,https://www.formuradar.com
+2022,10,British Grand Prix,latifi,Nicholas Latifi,19,28787,https://www.formuradar.com
+2022,10,British Grand Prix,mick_schumacher,Mick Schumacher,19,29152,https://www.formuradar.com
+2022,10,British Grand Prix,ricciardo,Daniel Ricciardo,20,30269,https://www.formuradar.com
+2022,10,British Grand Prix,sainz,Carlos Sainz,20,28544,https://www.formuradar.com
+2022,10,British Grand Prix,kevin_magnussen,Kevin Magnussen,22,29449,https://www.formuradar.com
+2022,10,British Grand Prix,ocon,Esteban Ocon,22,30289,https://www.formuradar.com
+2022,10,British Grand Prix,max_verstappen,Max Verstappen,23,29305,https://www.formuradar.com
+2022,10,British Grand Prix,leclerc,Charles Leclerc,25,28834,https://www.formuradar.com
+2022,10,British Grand Prix,ricciardo,Daniel Ricciardo,32,30629,https://www.formuradar.com
+2022,10,British Grand Prix,alonso,Fernando Alonso,33,28691,https://www.formuradar.com
+2022,10,British Grand Prix,hamilton,Lewis Hamilton,33,29810,https://www.formuradar.com
+2022,10,British Grand Prix,norris,Lando Norris,34,28959,https://www.formuradar.com
+2022,10,British Grand Prix,ricciardo,Daniel Ricciardo,38,29352,https://www.formuradar.com
+2022,10,British Grand Prix,tsunoda,Yuki Tsunoda,38,29462,https://www.formuradar.com
+2022,10,British Grand Prix,alonso,Fernando Alonso,39,28796,https://www.formuradar.com
+2022,10,British Grand Prix,hamilton,Lewis Hamilton,39,28991,https://www.formuradar.com
+2022,10,British Grand Prix,latifi,Nicholas Latifi,39,28450,https://www.formuradar.com
+2022,10,British Grand Prix,max_verstappen,Max Verstappen,39,28696,https://www.formuradar.com
+2022,10,British Grand Prix,mick_schumacher,Mick Schumacher,39,30850,https://www.formuradar.com
+2022,10,British Grand Prix,perez,Sergio Pérez,39,28171,https://www.formuradar.com
+2022,10,British Grand Prix,sainz,Carlos Sainz,39,28415,https://www.formuradar.com
+2022,10,British Grand Prix,vettel,Sebastian Vettel,39,28584,https://www.formuradar.com
+2022,10,British Grand Prix,norris,Lando Norris,40,28657,https://www.formuradar.com
+2022,10,British Grand Prix,stroll,Lance Stroll,40,29761,https://www.formuradar.com
+2022,11,Austrian Grand Prix,perez,Sergio Pérez,1,23674,https://www.formuradar.com
+2022,11,Austrian Grand Prix,bottas,Valtteri Bottas,6,24506,https://www.formuradar.com
+2022,11,Austrian Grand Prix,albon,Alexander Albon,11,22297,https://www.formuradar.com
+2022,11,Austrian Grand Prix,russell,George Russell,11,38212,https://www.formuradar.com
+2022,11,Austrian Grand Prix,gasly,Pierre Gasly,12,22658,https://www.formuradar.com
+2022,11,Austrian Grand Prix,latifi,Nicholas Latifi,12,21734,https://www.formuradar.com
+2022,11,Austrian Grand Prix,ricciardo,Daniel Ricciardo,12,21362,https://www.formuradar.com
+2022,11,Austrian Grand Prix,max_verstappen,Max Verstappen,13,22008,https://www.formuradar.com
+2022,11,Austrian Grand Prix,norris,Lando Norris,14,22708,https://www.formuradar.com
+2022,11,Austrian Grand Prix,kevin_magnussen,Kevin Magnussen,15,22105,https://www.formuradar.com
+2022,11,Austrian Grand Prix,mick_schumacher,Mick Schumacher,16,22150,https://www.formuradar.com
+2022,11,Austrian Grand Prix,ocon,Esteban Ocon,16,21712,https://www.formuradar.com
+2022,11,Austrian Grand Prix,vettel,Sebastian Vettel,20,21359,https://www.formuradar.com
+2022,11,Austrian Grand Prix,zhou,Guanyu Zhou,24,22599,https://www.formuradar.com
+2022,11,Austrian Grand Prix,leclerc,Charles Leclerc,26,21477,https://www.formuradar.com
+2022,11,Austrian Grand Prix,tsunoda,Yuki Tsunoda,26,21655,https://www.formuradar.com
+2022,11,Austrian Grand Prix,alonso,Fernando Alonso,27,21549,https://www.formuradar.com
+2022,11,Austrian Grand Prix,sainz,Carlos Sainz,27,21232,https://www.formuradar.com
+2022,11,Austrian Grand Prix,hamilton,Lewis Hamilton,28,23030,https://www.formuradar.com
+2022,11,Austrian Grand Prix,stroll,Lance Stroll,29,21429,https://www.formuradar.com
+2022,11,Austrian Grand Prix,latifi,Nicholas Latifi,35,21229,https://www.formuradar.com
+2022,11,Austrian Grand Prix,max_verstappen,Max Verstappen,36,21448,https://www.formuradar.com
+2022,11,Austrian Grand Prix,bottas,Valtteri Bottas,39,22278,https://www.formuradar.com
+2022,11,Austrian Grand Prix,gasly,Pierre Gasly,40,27600,https://www.formuradar.com
+2022,11,Austrian Grand Prix,russell,George Russell,40,21717,https://www.formuradar.com
+2022,11,Austrian Grand Prix,albon,Alexander Albon,41,22097,https://www.formuradar.com
+2022,11,Austrian Grand Prix,kevin_magnussen,Kevin Magnussen,41,21994,https://www.formuradar.com
+2022,11,Austrian Grand Prix,mick_schumacher,Mick Schumacher,43,22923,https://www.formuradar.com
+2022,11,Austrian Grand Prix,norris,Lando Norris,43,27324,https://www.formuradar.com
+2022,11,Austrian Grand Prix,ocon,Esteban Ocon,44,22142,https://www.formuradar.com
+2022,11,Austrian Grand Prix,ricciardo,Daniel Ricciardo,44,21859,https://www.formuradar.com
+2022,11,Austrian Grand Prix,vettel,Sebastian Vettel,44,21592,https://www.formuradar.com
+2022,11,Austrian Grand Prix,tsunoda,Yuki Tsunoda,46,21454,https://www.formuradar.com
+2022,11,Austrian Grand Prix,zhou,Guanyu Zhou,46,28867,https://www.formuradar.com
+2022,11,Austrian Grand Prix,stroll,Lance Stroll,48,21952,https://www.formuradar.com
+2022,11,Austrian Grand Prix,leclerc,Charles Leclerc,49,21323,https://www.formuradar.com
+2022,11,Austrian Grand Prix,sainz,Carlos Sainz,50,21523,https://www.formuradar.com
+2022,11,Austrian Grand Prix,hamilton,Lewis Hamilton,51,22263,https://www.formuradar.com
+2022,11,Austrian Grand Prix,alonso,Fernando Alonso,57,21832,https://www.formuradar.com
+2022,11,Austrian Grand Prix,alonso,Fernando Alonso,58,24442,https://www.formuradar.com
+2022,11,Austrian Grand Prix,leclerc,Charles Leclerc,58,21662,https://www.formuradar.com
+2022,11,Austrian Grand Prix,max_verstappen,Max Verstappen,58,21337,https://www.formuradar.com
+2022,12,French Grand Prix,kevin_magnussen,Kevin Magnussen,8,36783,https://www.formuradar.com
+2022,12,French Grand Prix,mick_schumacher,Mick Schumacher,9,36792,https://www.formuradar.com
+2022,12,French Grand Prix,zhou,Guanyu Zhou,9,36406,https://www.formuradar.com
+2022,12,French Grand Prix,tsunoda,Yuki Tsunoda,11,37602,https://www.formuradar.com
+2022,12,French Grand Prix,max_verstappen,Max Verstappen,16,35266,https://www.formuradar.com
+2022,12,French Grand Prix,albon,Alexander Albon,18,37345,https://www.formuradar.com
+2022,12,French Grand Prix,alonso,Fernando Alonso,18,36509,https://www.formuradar.com
+2022,12,French Grand Prix,bottas,Valtteri Bottas,18,37819,https://www.formuradar.com
+2022,12,French Grand Prix,gasly,Pierre Gasly,18,35958,https://www.formuradar.com
+2022,12,French Grand Prix,hamilton,Lewis Hamilton,18,37199,https://www.formuradar.com
+2022,12,French Grand Prix,kevin_magnussen,Kevin Magnussen,18,36475,https://www.formuradar.com
+2022,12,French Grand Prix,mick_schumacher,Mick Schumacher,18,36995,https://www.formuradar.com
+2022,12,French Grand Prix,norris,Lando Norris,18,37501,https://www.formuradar.com
+2022,12,French Grand Prix,ocon,Esteban Ocon,18,44725,https://www.formuradar.com
+2022,12,French Grand Prix,perez,Sergio Pérez,18,38128,https://www.formuradar.com
+2022,12,French Grand Prix,ricciardo,Daniel Ricciardo,18,36263,https://www.formuradar.com
+2022,12,French Grand Prix,russell,George Russell,18,38266,https://www.formuradar.com
+2022,12,French Grand Prix,sainz,Carlos Sainz,18,41534,https://www.formuradar.com
+2022,12,French Grand Prix,stroll,Lance Stroll,18,39962,https://www.formuradar.com
+2022,12,French Grand Prix,latifi,Nicholas Latifi,19,37592,https://www.formuradar.com
+2022,12,French Grand Prix,vettel,Sebastian Vettel,19,36639,https://www.formuradar.com
+2022,12,French Grand Prix,zhou,Guanyu Zhou,22,50802,https://www.formuradar.com
+2022,12,French Grand Prix,bottas,Valtteri Bottas,36,36282,https://www.formuradar.com
+2022,12,French Grand Prix,latifi,Nicholas Latifi,38,37020,https://www.formuradar.com
+2022,12,French Grand Prix,sainz,Carlos Sainz,42,42395,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,albon,Alexander Albon,2,31245,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,kevin_magnussen,Kevin Magnussen,6,29635,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,tsunoda,Yuki Tsunoda,13,21590,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,norris,Lando Norris,14,23639,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,stroll,Lance Stroll,14,21758,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,ricciardo,Daniel Ricciardo,15,21552,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,vettel,Sebastian Vettel,15,21356,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,gasly,Pierre Gasly,16,21691,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,max_verstappen,Max Verstappen,16,21348,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,russell,George Russell,16,22781,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,sainz,Carlos Sainz,17,22823,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,latifi,Nicholas Latifi,18,21835,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,perez,Sergio Pérez,18,21120,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,hamilton,Lewis Hamilton,19,21679,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,albon,Alexander Albon,21,21787,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,alonso,Fernando Alonso,21,22069,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,leclerc,Charles Leclerc,21,21762,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,mick_schumacher,Mick Schumacher,21,22958,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,ocon,Esteban Ocon,23,23606,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,bottas,Valtteri Bottas,26,22281,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,zhou,Guanyu Zhou,27,22250,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,tsunoda,Yuki Tsunoda,33,22037,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,kevin_magnussen,Kevin Magnussen,35,23229,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,max_verstappen,Max Verstappen,38,21185,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,latifi,Nicholas Latifi,39,22481,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,leclerc,Charles Leclerc,39,21978,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,russell,George Russell,39,21711,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,albon,Alexander Albon,40,24272,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,mick_schumacher,Mick Schumacher,41,22579,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,norris,Lando Norris,42,21868,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,perez,Sergio Pérez,42,21157,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,gasly,Pierre Gasly,46,21437,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,ricciardo,Daniel Ricciardo,46,21535,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,stroll,Lance Stroll,46,21654,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,vettel,Sebastian Vettel,46,25027,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,sainz,Carlos Sainz,47,23443,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,hamilton,Lewis Hamilton,51,22043,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,tsunoda,Yuki Tsunoda,51,22105,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,zhou,Guanyu Zhou,51,28258,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,leclerc,Charles Leclerc,54,21563,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,latifi,Nicholas Latifi,56,28777,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,kevin_magnussen,Kevin Magnussen,67,23100,https://www.formuradar.com
+2022,14,Belgian Grand Prix,latifi,Nicholas Latifi,3,35736,https://www.formuradar.com
+2022,14,Belgian Grand Prix,leclerc,Charles Leclerc,3,24228,https://www.formuradar.com
+2022,14,Belgian Grand Prix,albon,Alexander Albon,10,23334,https://www.formuradar.com
+2022,14,Belgian Grand Prix,gasly,Pierre Gasly,10,22831,https://www.formuradar.com
+2022,14,Belgian Grand Prix,alonso,Fernando Alonso,11,22610,https://www.formuradar.com
+2022,14,Belgian Grand Prix,kevin_magnussen,Kevin Magnussen,11,26790,https://www.formuradar.com
+2022,14,Belgian Grand Prix,sainz,Carlos Sainz,11,22551,https://www.formuradar.com
+2022,14,Belgian Grand Prix,ocon,Esteban Ocon,12,23525,https://www.formuradar.com
+2022,14,Belgian Grand Prix,ricciardo,Daniel Ricciardo,12,23082,https://www.formuradar.com
+2022,14,Belgian Grand Prix,norris,Lando Norris,13,23006,https://www.formuradar.com
+2022,14,Belgian Grand Prix,russell,George Russell,13,22810,https://www.formuradar.com
+2022,14,Belgian Grand Prix,mick_schumacher,Mick Schumacher,14,24175,https://www.formuradar.com
+2022,14,Belgian Grand Prix,perez,Sergio Pérez,14,22352,https://www.formuradar.com
+2022,14,Belgian Grand Prix,vettel,Sebastian Vettel,14,23245,https://www.formuradar.com
+2022,14,Belgian Grand Prix,zhou,Guanyu Zhou,14,23741,https://www.formuradar.com
+2022,14,Belgian Grand Prix,latifi,Nicholas Latifi,15,24151,https://www.formuradar.com
+2022,14,Belgian Grand Prix,max_verstappen,Max Verstappen,15,22955,https://www.formuradar.com
+2022,14,Belgian Grand Prix,stroll,Lance Stroll,15,23573,https://www.formuradar.com
+2022,14,Belgian Grand Prix,tsunoda,Yuki Tsunoda,18,30049,https://www.formuradar.com
+2022,14,Belgian Grand Prix,gasly,Pierre Gasly,22,22562,https://www.formuradar.com
+2022,14,Belgian Grand Prix,alonso,Fernando Alonso,25,23994,https://www.formuradar.com
+2022,14,Belgian Grand Prix,leclerc,Charles Leclerc,25,23187,https://www.formuradar.com
+2022,14,Belgian Grand Prix,sainz,Carlos Sainz,25,22780,https://www.formuradar.com
+2022,14,Belgian Grand Prix,albon,Alexander Albon,26,24400,https://www.formuradar.com
+2022,14,Belgian Grand Prix,stroll,Lance Stroll,26,23240,https://www.formuradar.com
+2022,14,Belgian Grand Prix,kevin_magnussen,Kevin Magnussen,27,23419,https://www.formuradar.com
+2022,14,Belgian Grand Prix,perez,Sergio Pérez,27,22676,https://www.formuradar.com
+2022,14,Belgian Grand Prix,zhou,Guanyu Zhou,28,23386,https://www.formuradar.com
+2022,14,Belgian Grand Prix,norris,Lando Norris,29,23666,https://www.formuradar.com
+2022,14,Belgian Grand Prix,russell,George Russell,29,23005,https://www.formuradar.com
+2022,14,Belgian Grand Prix,max_verstappen,Max Verstappen,30,22349,https://www.formuradar.com
+2022,14,Belgian Grand Prix,mick_schumacher,Mick Schumacher,30,24854,https://www.formuradar.com
+2022,14,Belgian Grand Prix,tsunoda,Yuki Tsunoda,30,24236,https://www.formuradar.com
+2022,14,Belgian Grand Prix,ocon,Esteban Ocon,32,23507,https://www.formuradar.com
+2022,14,Belgian Grand Prix,ricciardo,Daniel Ricciardo,32,23149,https://www.formuradar.com
+2022,14,Belgian Grand Prix,vettel,Sebastian Vettel,33,22861,https://www.formuradar.com
+2022,14,Belgian Grand Prix,latifi,Nicholas Latifi,34,23406,https://www.formuradar.com
+2022,14,Belgian Grand Prix,leclerc,Charles Leclerc,42,23358,https://www.formuradar.com
+2022,15,Dutch Grand Prix,vettel,Sebastian Vettel,9,22383,https://www.formuradar.com
+2022,15,Dutch Grand Prix,gasly,Pierre Gasly,11,18795,https://www.formuradar.com
+2022,15,Dutch Grand Prix,ricciardo,Daniel Ricciardo,11,19637,https://www.formuradar.com
+2022,15,Dutch Grand Prix,alonso,Fernando Alonso,12,19552,https://www.formuradar.com
+2022,15,Dutch Grand Prix,zhou,Guanyu Zhou,12,19669,https://www.formuradar.com
+2022,15,Dutch Grand Prix,latifi,Nicholas Latifi,13,20318,https://www.formuradar.com
+2022,15,Dutch Grand Prix,mick_schumacher,Mick Schumacher,13,26886,https://www.formuradar.com
+2022,15,Dutch Grand Prix,tsunoda,Yuki Tsunoda,13,18783,https://www.formuradar.com
+2022,15,Dutch Grand Prix,kevin_magnussen,Kevin Magnussen,14,20767,https://www.formuradar.com
+2022,15,Dutch Grand Prix,perez,Sergio Pérez,14,18912,https://www.formuradar.com
+2022,15,Dutch Grand Prix,sainz,Carlos Sainz,14,29770,https://www.formuradar.com
+2022,15,Dutch Grand Prix,bottas,Valtteri Bottas,16,19724,https://www.formuradar.com
+2022,15,Dutch Grand Prix,stroll,Lance Stroll,16,20233,https://www.formuradar.com
+2022,15,Dutch Grand Prix,leclerc,Charles Leclerc,17,19210,https://www.formuradar.com
+2022,15,Dutch Grand Prix,norris,Lando Norris,17,19275,https://www.formuradar.com
+2022,15,Dutch Grand Prix,max_verstappen,Max Verstappen,18,19586,https://www.formuradar.com
+2022,15,Dutch Grand Prix,ocon,Esteban Ocon,18,19643,https://www.formuradar.com
+2022,15,Dutch Grand Prix,albon,Alexander Albon,21,19345,https://www.formuradar.com
+2022,15,Dutch Grand Prix,latifi,Nicholas Latifi,26,20690,https://www.formuradar.com
+2022,15,Dutch Grand Prix,ricciardo,Daniel Ricciardo,27,19557,https://www.formuradar.com
+2022,15,Dutch Grand Prix,hamilton,Lewis Hamilton,29,18985,https://www.formuradar.com
+2022,15,Dutch Grand Prix,russell,George Russell,31,19386,https://www.formuradar.com
+2022,15,Dutch Grand Prix,gasly,Pierre Gasly,32,18695,https://www.formuradar.com
+2022,15,Dutch Grand Prix,mick_schumacher,Mick Schumacher,33,21805,https://www.formuradar.com
+2022,15,Dutch Grand Prix,bottas,Valtteri Bottas,34,21047,https://www.formuradar.com
+2022,15,Dutch Grand Prix,kevin_magnussen,Kevin Magnussen,34,23786,https://www.formuradar.com
+2022,15,Dutch Grand Prix,vettel,Sebastian Vettel,35,19158,https://www.formuradar.com
+2022,15,Dutch Grand Prix,zhou,Guanyu Zhou,37,25422,https://www.formuradar.com
+2022,15,Dutch Grand Prix,stroll,Lance Stroll,38,20210,https://www.formuradar.com
+2022,15,Dutch Grand Prix,perez,Sergio Pérez,40,18542,https://www.formuradar.com
+2022,15,Dutch Grand Prix,albon,Alexander Albon,42,19866,https://www.formuradar.com
+2022,15,Dutch Grand Prix,tsunoda,Yuki Tsunoda,42,19371,https://www.formuradar.com
+2022,15,Dutch Grand Prix,sainz,Carlos Sainz,43,19544,https://www.formuradar.com
+2022,15,Dutch Grand Prix,leclerc,Charles Leclerc,45,19177,https://www.formuradar.com
+2022,15,Dutch Grand Prix,alonso,Fernando Alonso,47,21610,https://www.formuradar.com
+2022,15,Dutch Grand Prix,kevin_magnussen,Kevin Magnussen,47,23749,https://www.formuradar.com
+2022,15,Dutch Grand Prix,mick_schumacher,Mick Schumacher,47,20315,https://www.formuradar.com
+2022,15,Dutch Grand Prix,norris,Lando Norris,47,21229,https://www.formuradar.com
+2022,15,Dutch Grand Prix,ricciardo,Daniel Ricciardo,47,19808,https://www.formuradar.com
+2022,15,Dutch Grand Prix,hamilton,Lewis Hamilton,48,19156,https://www.formuradar.com
+2022,15,Dutch Grand Prix,max_verstappen,Max Verstappen,48,19564,https://www.formuradar.com
+2022,15,Dutch Grand Prix,russell,George Russell,48,20784,https://www.formuradar.com
+2022,15,Dutch Grand Prix,vettel,Sebastian Vettel,48,18794,https://www.formuradar.com
+2022,15,Dutch Grand Prix,latifi,Nicholas Latifi,54,20097,https://www.formuradar.com
+2022,15,Dutch Grand Prix,albon,Alexander Albon,55,20484,https://www.formuradar.com
+2022,15,Dutch Grand Prix,latifi,Nicholas Latifi,55,14257,https://www.formuradar.com
+2022,15,Dutch Grand Prix,ricciardo,Daniel Ricciardo,55,20394,https://www.formuradar.com
+2022,15,Dutch Grand Prix,zhou,Guanyu Zhou,55,20203,https://www.formuradar.com
+2022,15,Dutch Grand Prix,albon,Alexander Albon,56,14119,https://www.formuradar.com
+2022,15,Dutch Grand Prix,gasly,Pierre Gasly,56,18657,https://www.formuradar.com
+2022,15,Dutch Grand Prix,kevin_magnussen,Kevin Magnussen,56,14367,https://www.formuradar.com
+2022,15,Dutch Grand Prix,leclerc,Charles Leclerc,56,19688,https://www.formuradar.com
+2022,15,Dutch Grand Prix,max_verstappen,Max Verstappen,56,19647,https://www.formuradar.com
+2022,15,Dutch Grand Prix,mick_schumacher,Mick Schumacher,56,14214,https://www.formuradar.com
+2022,15,Dutch Grand Prix,ocon,Esteban Ocon,56,21663,https://www.formuradar.com
+2022,15,Dutch Grand Prix,perez,Sergio Pérez,56,19227,https://www.formuradar.com
+2022,15,Dutch Grand Prix,ricciardo,Daniel Ricciardo,56,14468,https://www.formuradar.com
+2022,15,Dutch Grand Prix,stroll,Lance Stroll,56,19126,https://www.formuradar.com
+2022,15,Dutch Grand Prix,vettel,Sebastian Vettel,56,14365,https://www.formuradar.com
+2022,15,Dutch Grand Prix,zhou,Guanyu Zhou,56,14157,https://www.formuradar.com
+2022,15,Dutch Grand Prix,alonso,Fernando Alonso,57,15841,https://www.formuradar.com
+2022,15,Dutch Grand Prix,gasly,Pierre Gasly,57,13904,https://www.formuradar.com
+2022,15,Dutch Grand Prix,hamilton,Lewis Hamilton,57,14146,https://www.formuradar.com
+2022,15,Dutch Grand Prix,leclerc,Charles Leclerc,57,14136,https://www.formuradar.com
+2022,15,Dutch Grand Prix,max_verstappen,Max Verstappen,57,14111,https://www.formuradar.com
+2022,15,Dutch Grand Prix,norris,Lando Norris,57,21217,https://www.formuradar.com
+2022,15,Dutch Grand Prix,ocon,Esteban Ocon,57,14107,https://www.formuradar.com
+2022,15,Dutch Grand Prix,perez,Sergio Pérez,57,14114,https://www.formuradar.com
+2022,15,Dutch Grand Prix,russell,George Russell,57,21329,https://www.formuradar.com
+2022,15,Dutch Grand Prix,sainz,Carlos Sainz,57,21161,https://www.formuradar.com
+2022,15,Dutch Grand Prix,stroll,Lance Stroll,57,14137,https://www.formuradar.com
+2022,16,Italian Grand Prix,perez,Sergio Pérez,7,23881,https://www.formuradar.com
+2022,16,Italian Grand Prix,leclerc,Charles Leclerc,12,23514,https://www.formuradar.com
+2022,16,Italian Grand Prix,latifi,Nicholas Latifi,15,26762,https://www.formuradar.com
+2022,16,Italian Grand Prix,gasly,Pierre Gasly,18,25363,https://www.formuradar.com
+2022,16,Italian Grand Prix,stroll,Lance Stroll,18,24269,https://www.formuradar.com
+2022,16,Italian Grand Prix,zhou,Guanyu Zhou,18,25364,https://www.formuradar.com
+2022,16,Italian Grand Prix,de_vries,Nyck de Vries,19,24637,https://www.formuradar.com
+2022,16,Italian Grand Prix,ocon,Esteban Ocon,19,24384,https://www.formuradar.com
+2022,16,Italian Grand Prix,ricciardo,Daniel Ricciardo,19,25153,https://www.formuradar.com
+2022,16,Italian Grand Prix,tsunoda,Yuki Tsunoda,19,23994,https://www.formuradar.com
+2022,16,Italian Grand Prix,russell,George Russell,23,25076,https://www.formuradar.com
+2022,16,Italian Grand Prix,kevin_magnussen,Kevin Magnussen,24,30151,https://www.formuradar.com
+2022,16,Italian Grand Prix,max_verstappen,Max Verstappen,25,23793,https://www.formuradar.com
+2022,16,Italian Grand Prix,sainz,Carlos Sainz,30,23692,https://www.formuradar.com
+2022,16,Italian Grand Prix,hamilton,Lewis Hamilton,33,24284,https://www.formuradar.com
+2022,16,Italian Grand Prix,leclerc,Charles Leclerc,33,23938,https://www.formuradar.com
+2022,16,Italian Grand Prix,mick_schumacher,Mick Schumacher,33,24796,https://www.formuradar.com
+2022,16,Italian Grand Prix,bottas,Valtteri Bottas,35,24729,https://www.formuradar.com
+2022,16,Italian Grand Prix,norris,Lando Norris,35,26776,https://www.formuradar.com
+2022,16,Italian Grand Prix,perez,Sergio Pérez,42,23302,https://www.formuradar.com
+2022,16,Italian Grand Prix,kevin_magnussen,Kevin Magnussen,46,24895,https://www.formuradar.com
+2022,16,Italian Grand Prix,latifi,Nicholas Latifi,47,24230,https://www.formuradar.com
+2022,16,Italian Grand Prix,norris,Lando Norris,47,24809,https://www.formuradar.com
+2022,16,Italian Grand Prix,russell,George Russell,47,24139,https://www.formuradar.com
+2022,16,Italian Grand Prix,sainz,Carlos Sainz,47,24528,https://www.formuradar.com
+2022,16,Italian Grand Prix,tsunoda,Yuki Tsunoda,47,23916,https://www.formuradar.com
+2022,16,Italian Grand Prix,leclerc,Charles Leclerc,48,23640,https://www.formuradar.com
+2022,16,Italian Grand Prix,max_verstappen,Max Verstappen,48,24078,https://www.formuradar.com
+2022,17,Singapore Grand Prix,kevin_magnussen,Kevin Magnussen,7,39234,https://www.formuradar.com
+2022,17,Singapore Grand Prix,russell,George Russell,21,30374,https://www.formuradar.com
+2022,17,Singapore Grand Prix,bottas,Valtteri Bottas,33,32164,https://www.formuradar.com
+2022,17,Singapore Grand Prix,gasly,Pierre Gasly,33,29827,https://www.formuradar.com
+2022,17,Singapore Grand Prix,kevin_magnussen,Kevin Magnussen,33,32597,https://www.formuradar.com
+2022,17,Singapore Grand Prix,tsunoda,Yuki Tsunoda,33,31306,https://www.formuradar.com
+2022,17,Singapore Grand Prix,hamilton,Lewis Hamilton,34,41014,https://www.formuradar.com
+2022,17,Singapore Grand Prix,leclerc,Charles Leclerc,34,32016,https://www.formuradar.com
+2022,17,Singapore Grand Prix,mick_schumacher,Mick Schumacher,34,31217,https://www.formuradar.com
+2022,17,Singapore Grand Prix,vettel,Sebastian Vettel,34,29691,https://www.formuradar.com
+2022,17,Singapore Grand Prix,max_verstappen,Max Verstappen,35,29413,https://www.formuradar.com
+2022,17,Singapore Grand Prix,perez,Sergio Pérez,35,29541,https://www.formuradar.com
+2022,17,Singapore Grand Prix,russell,George Russell,35,29728,https://www.formuradar.com
+2022,17,Singapore Grand Prix,sainz,Carlos Sainz,35,30594,https://www.formuradar.com
+2022,17,Singapore Grand Prix,stroll,Lance Stroll,35,29885,https://www.formuradar.com
+2022,17,Singapore Grand Prix,norris,Lando Norris,36,30515,https://www.formuradar.com
+2022,17,Singapore Grand Prix,ricciardo,Daniel Ricciardo,36,30943,https://www.formuradar.com
+2022,17,Singapore Grand Prix,max_verstappen,Max Verstappen,40,29802,https://www.formuradar.com
+2022,17,Singapore Grand Prix,mick_schumacher,Mick Schumacher,41,34815,https://www.formuradar.com
+2022,17,Singapore Grand Prix,russell,George Russell,41,33244,https://www.formuradar.com
+2022,17,Singapore Grand Prix,russell,George Russell,51,29908,https://www.formuradar.com
+2022,18,Japanese Grand Prix,gasly,Pierre Gasly,1,41218,https://www.formuradar.com
+2022,18,Japanese Grand Prix,alonso,Fernando Alonso,2,7596878,https://www.formuradar.com
+2022,18,Japanese Grand Prix,bottas,Valtteri Bottas,2,7607532,https://www.formuradar.com
+2022,18,Japanese Grand Prix,gasly,Pierre Gasly,2,7608952,https://www.formuradar.com
+2022,18,Japanese Grand Prix,hamilton,Lewis Hamilton,2,7596539,https://www.formuradar.com
+2022,18,Japanese Grand Prix,kevin_magnussen,Kevin Magnussen,2,7602008,https://www.formuradar.com
+2022,18,Japanese Grand Prix,latifi,Nicholas Latifi,2,7607349,https://www.formuradar.com
+2022,18,Japanese Grand Prix,leclerc,Charles Leclerc,2,7589915,https://www.formuradar.com
+2022,18,Japanese Grand Prix,max_verstappen,Max Verstappen,2,7587407,https://www.formuradar.com
+2022,18,Japanese Grand Prix,mick_schumacher,Mick Schumacher,2,7600803,https://www.formuradar.com
+2022,18,Japanese Grand Prix,norris,Lando Norris,2,7606224,https://www.formuradar.com
+2022,18,Japanese Grand Prix,ocon,Esteban Ocon,2,7593516,https://www.formuradar.com
+2022,18,Japanese Grand Prix,perez,Sergio Pérez,2,7592458,https://www.formuradar.com
+2022,18,Japanese Grand Prix,ricciardo,Daniel Ricciardo,2,7601689,https://www.formuradar.com
+2022,18,Japanese Grand Prix,russell,George Russell,2,7601012,https://www.formuradar.com
+2022,18,Japanese Grand Prix,stroll,Lance Stroll,2,7600437,https://www.formuradar.com
+2022,18,Japanese Grand Prix,tsunoda,Yuki Tsunoda,2,7602457,https://www.formuradar.com
+2022,18,Japanese Grand Prix,vettel,Sebastian Vettel,2,7609650,https://www.formuradar.com
+2022,18,Japanese Grand Prix,zhou,Guanyu Zhou,2,7610050,https://www.formuradar.com
+2022,18,Japanese Grand Prix,latifi,Nicholas Latifi,5,24808,https://www.formuradar.com
+2022,18,Japanese Grand Prix,vettel,Sebastian Vettel,5,24295,https://www.formuradar.com
+2022,18,Japanese Grand Prix,bottas,Valtteri Bottas,6,25178,https://www.formuradar.com
+2022,18,Japanese Grand Prix,norris,Lando Norris,6,24902,https://www.formuradar.com
+2022,18,Japanese Grand Prix,gasly,Pierre Gasly,7,24978,https://www.formuradar.com
+2022,18,Japanese Grand Prix,hamilton,Lewis Hamilton,7,25138,https://www.formuradar.com
+2022,18,Japanese Grand Prix,kevin_magnussen,Kevin Magnussen,7,25599,https://www.formuradar.com
+2022,18,Japanese Grand Prix,leclerc,Charles Leclerc,7,26188,https://www.formuradar.com
+2022,18,Japanese Grand Prix,max_verstappen,Max Verstappen,7,24655,https://www.formuradar.com
+2022,18,Japanese Grand Prix,ocon,Esteban Ocon,7,25483,https://www.formuradar.com
+2022,18,Japanese Grand Prix,perez,Sergio Pérez,7,25608,https://www.formuradar.com
+2022,18,Japanese Grand Prix,russell,George Russell,7,28761,https://www.formuradar.com
+2022,18,Japanese Grand Prix,stroll,Lance Stroll,7,24001,https://www.formuradar.com
+2022,18,Japanese Grand Prix,tsunoda,Yuki Tsunoda,7,24455,https://www.formuradar.com
+2022,18,Japanese Grand Prix,alonso,Fernando Alonso,8,24132,https://www.formuradar.com
+2022,18,Japanese Grand Prix,ricciardo,Daniel Ricciardo,8,25409,https://www.formuradar.com
+2022,18,Japanese Grand Prix,zhou,Guanyu Zhou,9,24858,https://www.formuradar.com
+2022,18,Japanese Grand Prix,mick_schumacher,Mick Schumacher,11,24940,https://www.formuradar.com
+2022,18,Japanese Grand Prix,zhou,Guanyu Zhou,18,24320,https://www.formuradar.com
+2022,18,Japanese Grand Prix,gasly,Pierre Gasly,19,24035,https://www.formuradar.com
+2022,18,Japanese Grand Prix,stroll,Lance Stroll,19,23877,https://www.formuradar.com
+2022,18,Japanese Grand Prix,tsunoda,Yuki Tsunoda,20,23757,https://www.formuradar.com
+2022,18,Japanese Grand Prix,alonso,Fernando Alonso,22,24142,https://www.formuradar.com
+2022,19,United States Grand Prix,latifi,Nicholas Latifi,5,25305,https://www.formuradar.com
+2022,19,United States Grand Prix,albon,Alexander Albon,9,24581,https://www.formuradar.com
+2022,19,United States Grand Prix,zhou,Guanyu Zhou,9,27300,https://www.formuradar.com
+2022,19,United States Grand Prix,bottas,Valtteri Bottas,10,24995,https://www.formuradar.com
+2022,19,United States Grand Prix,ricciardo,Daniel Ricciardo,10,26216,https://www.formuradar.com
+2022,19,United States Grand Prix,tsunoda,Yuki Tsunoda,10,23718,https://www.formuradar.com
+2022,19,United States Grand Prix,gasly,Pierre Gasly,11,23671,https://www.formuradar.com
+2022,19,United States Grand Prix,hamilton,Lewis Hamilton,12,24359,https://www.formuradar.com
+2022,19,United States Grand Prix,max_verstappen,Max Verstappen,13,23856,https://www.formuradar.com
+2022,19,United States Grand Prix,russell,George Russell,13,30076,https://www.formuradar.com
+2022,19,United States Grand Prix,norris,Lando Norris,14,24020,https://www.formuradar.com
+2022,19,United States Grand Prix,perez,Sergio Pérez,14,23397,https://www.formuradar.com
+2022,19,United States Grand Prix,stroll,Lance Stroll,15,25419,https://www.formuradar.com
+2022,19,United States Grand Prix,albon,Alexander Albon,18,24331,https://www.formuradar.com
+2022,19,United States Grand Prix,alonso,Fernando Alonso,18,23851,https://www.formuradar.com
+2022,19,United States Grand Prix,kevin_magnussen,Kevin Magnussen,18,29034,https://www.formuradar.com
+2022,19,United States Grand Prix,latifi,Nicholas Latifi,18,24199,https://www.formuradar.com
+2022,19,United States Grand Prix,leclerc,Charles Leclerc,18,24310,https://www.formuradar.com
+2022,19,United States Grand Prix,mick_schumacher,Mick Schumacher,18,25195,https://www.formuradar.com
+2022,19,United States Grand Prix,ocon,Esteban Ocon,18,24828,https://www.formuradar.com
+2022,19,United States Grand Prix,vettel,Sebastian Vettel,18,24344,https://www.formuradar.com
+2022,19,United States Grand Prix,alonso,Fernando Alonso,22,39716,https://www.formuradar.com
+2022,19,United States Grand Prix,zhou,Guanyu Zhou,23,25024,https://www.formuradar.com
+2022,19,United States Grand Prix,gasly,Pierre Gasly,32,28921,https://www.formuradar.com
+2022,19,United States Grand Prix,mick_schumacher,Mick Schumacher,33,24661,https://www.formuradar.com
+2022,19,United States Grand Prix,tsunoda,Yuki Tsunoda,33,23255,https://www.formuradar.com
+2022,19,United States Grand Prix,hamilton,Lewis Hamilton,34,24167,https://www.formuradar.com
+2022,19,United States Grand Prix,norris,Lando Norris,34,23722,https://www.formuradar.com
+2022,19,United States Grand Prix,leclerc,Charles Leclerc,35,23745,https://www.formuradar.com
+2022,19,United States Grand Prix,max_verstappen,Max Verstappen,35,32223,https://www.formuradar.com
+2022,19,United States Grand Prix,ricciardo,Daniel Ricciardo,35,24430,https://www.formuradar.com
+2022,19,United States Grand Prix,russell,George Russell,36,24517,https://www.formuradar.com
+2022,19,United States Grand Prix,perez,Sergio Pérez,38,24791,https://www.formuradar.com
+2022,19,United States Grand Prix,vettel,Sebastian Vettel,41,38218,https://www.formuradar.com
+2022,19,United States Grand Prix,ocon,Esteban Ocon,45,24731,https://www.formuradar.com
+2022,19,United States Grand Prix,russell,George Russell,54,23987,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,stroll,Lance Stroll,17,23513,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,latifi,Nicholas Latifi,23,23824,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,perez,Sergio Pérez,23,24832,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,mick_schumacher,Mick Schumacher,24,23697,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,max_verstappen,Max Verstappen,25,22484,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,leclerc,Charles Leclerc,28,22202,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,hamilton,Lewis Hamilton,29,23310,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,sainz,Carlos Sainz,29,23478,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,tsunoda,Yuki Tsunoda,29,22493,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,norris,Lando Norris,31,22634,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,ocon,Esteban Ocon,33,22313,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,russell,George Russell,34,22775,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,albon,Alexander Albon,38,23187,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,kevin_magnussen,Kevin Magnussen,38,23716,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,vettel,Sebastian Vettel,38,22541,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,bottas,Valtteri Bottas,39,23869,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,alonso,Fernando Alonso,40,23133,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,gasly,Pierre Gasly,40,29155,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,stroll,Lance Stroll,40,23066,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,ricciardo,Daniel Ricciardo,44,22284,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,zhou,Guanyu Zhou,45,24162,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,latifi,Nicholas Latifi,52,24019,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,russell,George Russell,69,23185,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,albon,Alexander Albon,4,24402,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,leclerc,Charles Leclerc,7,30142,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,max_verstappen,Max Verstappen,7,31019,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,alonso,Fernando Alonso,14,23461,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,zhou,Guanyu Zhou,16,24404,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,sainz,Carlos Sainz,17,25209,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,gasly,Pierre Gasly,19,23510,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,latifi,Nicholas Latifi,20,28855,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,tsunoda,Yuki Tsunoda,20,23354,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,leclerc,Charles Leclerc,21,23174,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,max_verstappen,Max Verstappen,23,31754,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,perez,Sergio Pérez,23,22954,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,bottas,Valtteri Bottas,24,24025,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,mick_schumacher,Mick Schumacher,24,24563,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,norris,Lando Norris,24,29410,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,ocon,Esteban Ocon,24,23963,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,russell,George Russell,24,23616,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,albon,Alexander Albon,25,23404,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,vettel,Sebastian Vettel,26,24355,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,hamilton,Lewis Hamilton,29,24123,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,stroll,Lance Stroll,29,23589,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,latifi,Nicholas Latifi,32,24390,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,alonso,Fernando Alonso,35,28881,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,gasly,Pierre Gasly,35,23340,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,sainz,Carlos Sainz,36,23491,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,zhou,Guanyu Zhou,37,25246,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,tsunoda,Yuki Tsunoda,40,23753,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,leclerc,Charles Leclerc,44,23184,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,bottas,Valtteri Bottas,45,24718,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,norris,Lando Norris,45,24663,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,vettel,Sebastian Vettel,45,24111,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,mick_schumacher,Mick Schumacher,46,25247,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,albon,Alexander Albon,47,23272,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,ocon,Esteban Ocon,47,24401,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,perez,Sergio Pérez,47,23272,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,hamilton,Lewis Hamilton,48,23602,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,max_verstappen,Max Verstappen,48,24277,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,stroll,Lance Stroll,48,23834,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,russell,George Russell,49,23456,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,alonso,Fernando Alonso,52,23844,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,gasly,Pierre Gasly,52,23085,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,latifi,Nicholas Latifi,52,23725,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,sainz,Carlos Sainz,53,23831,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,tsunoda,Yuki Tsunoda,54,23717,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,albon,Alexander Albon,12,21729,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,stroll,Lance Stroll,13,21774,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,gasly,Pierre Gasly,14,21865,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,mick_schumacher,Mick Schumacher,14,22244,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,ocon,Esteban Ocon,14,21877,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,tsunoda,Yuki Tsunoda,14,21587,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,latifi,Nicholas Latifi,15,22266,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,norris,Lando Norris,15,22161,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,perez,Sergio Pérez,15,21349,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,russell,George Russell,15,24236,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,zhou,Guanyu Zhou,15,22405,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,sainz,Carlos Sainz,17,21951,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,hamilton,Lewis Hamilton,18,21227,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,alonso,Fernando Alonso,19,21730,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,ricciardo,Daniel Ricciardo,19,21886,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,max_verstappen,Max Verstappen,20,22713,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,leclerc,Charles Leclerc,21,22225,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,vettel,Sebastian Vettel,25,23201,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,kevin_magnussen,Kevin Magnussen,28,22354,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,bottas,Valtteri Bottas,30,22593,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,perez,Sergio Pérez,33,21448,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,mick_schumacher,Mick Schumacher,34,23512,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,albon,Alexander Albon,35,21755,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,latifi,Nicholas Latifi,38,25200,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,tsunoda,Yuki Tsunoda,38,22300,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,russell,George Russell,39,27813,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,sainz,Carlos Sainz,39,21526,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,stroll,Lance Stroll,40,21784,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,ocon,Esteban Ocon,41,21659,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,norris,Lando Norris,42,21563,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,zhou,Guanyu Zhou,44,23165,https://www.formuradar.com

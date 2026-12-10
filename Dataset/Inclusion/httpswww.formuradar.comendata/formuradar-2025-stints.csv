@@ -1,0 +1,1083 @@
+season,round,event,driver_id,driver,stint,compound,lap_start,lap_end,tyre_age_start,source
+2025,1,Australian Grand Prix,albon,Alexander Albon,1,INTERMEDIATE,1,33,,https://www.formuradar.com
+2025,1,Australian Grand Prix,albon,Alexander Albon,2,MEDIUM,34,44,,https://www.formuradar.com
+2025,1,Australian Grand Prix,albon,Alexander Albon,3,INTERMEDIATE,45,,,https://www.formuradar.com
+2025,1,Australian Grand Prix,alonso,Fernando Alonso,1,INTERMEDIATE,1,,,https://www.formuradar.com
+2025,1,Australian Grand Prix,antonelli,Andrea Kimi Antonelli,1,INTERMEDIATE,1,33,,https://www.formuradar.com
+2025,1,Australian Grand Prix,antonelli,Andrea Kimi Antonelli,2,HARD,34,44,,https://www.formuradar.com
+2025,1,Australian Grand Prix,antonelli,Andrea Kimi Antonelli,3,INTERMEDIATE,45,,,https://www.formuradar.com
+2025,1,Australian Grand Prix,bearman,Oliver Bearman,1,INTERMEDIATE,1,39,,https://www.formuradar.com
+2025,1,Australian Grand Prix,bearman,Oliver Bearman,2,MEDIUM,40,44,,https://www.formuradar.com
+2025,1,Australian Grand Prix,bearman,Oliver Bearman,3,INTERMEDIATE,45,,,https://www.formuradar.com
+2025,1,Australian Grand Prix,bortoleto,Gabriel Bortoleto,1,INTERMEDIATE,1,33,,https://www.formuradar.com
+2025,1,Australian Grand Prix,bortoleto,Gabriel Bortoleto,2,MEDIUM,34,44,,https://www.formuradar.com
+2025,1,Australian Grand Prix,bortoleto,Gabriel Bortoleto,3,INTERMEDIATE,45,,,https://www.formuradar.com
+2025,1,Australian Grand Prix,doohan,Jack Doohan,1,INTERMEDIATE,1,,,https://www.formuradar.com
+2025,1,Australian Grand Prix,gasly,Pierre Gasly,1,INTERMEDIATE,1,33,,https://www.formuradar.com
+2025,1,Australian Grand Prix,gasly,Pierre Gasly,2,HARD,34,46,,https://www.formuradar.com
+2025,1,Australian Grand Prix,gasly,Pierre Gasly,3,INTERMEDIATE,47,,,https://www.formuradar.com
+2025,1,Australian Grand Prix,hadjar,Isack Hadjar,1,INTERMEDIATE,1,,,https://www.formuradar.com
+2025,1,Australian Grand Prix,hamilton,Lewis Hamilton,1,INTERMEDIATE,1,33,,https://www.formuradar.com
+2025,1,Australian Grand Prix,hamilton,Lewis Hamilton,2,HARD,34,47,,https://www.formuradar.com
+2025,1,Australian Grand Prix,hamilton,Lewis Hamilton,3,INTERMEDIATE,48,,,https://www.formuradar.com
+2025,1,Australian Grand Prix,hulkenberg,Nico Hülkenberg,1,INTERMEDIATE,1,33,,https://www.formuradar.com
+2025,1,Australian Grand Prix,hulkenberg,Nico Hülkenberg,2,MEDIUM,34,44,,https://www.formuradar.com
+2025,1,Australian Grand Prix,hulkenberg,Nico Hülkenberg,3,INTERMEDIATE,45,,,https://www.formuradar.com
+2025,1,Australian Grand Prix,lawson,Liam Lawson,1,INTERMEDIATE,1,33,,https://www.formuradar.com
+2025,1,Australian Grand Prix,lawson,Liam Lawson,2,MEDIUM,34,,,https://www.formuradar.com
+2025,1,Australian Grand Prix,leclerc,Charles Leclerc,1,INTERMEDIATE,1,34,,https://www.formuradar.com
+2025,1,Australian Grand Prix,leclerc,Charles Leclerc,2,HARD,35,47,,https://www.formuradar.com
+2025,1,Australian Grand Prix,leclerc,Charles Leclerc,3,INTERMEDIATE,48,,,https://www.formuradar.com
+2025,1,Australian Grand Prix,max_verstappen,Max Verstappen,1,INTERMEDIATE,1,34,,https://www.formuradar.com
+2025,1,Australian Grand Prix,max_verstappen,Max Verstappen,2,MEDIUM,35,46,,https://www.formuradar.com
+2025,1,Australian Grand Prix,max_verstappen,Max Verstappen,3,INTERMEDIATE,47,,,https://www.formuradar.com
+2025,1,Australian Grand Prix,norris,Lando Norris,1,INTERMEDIATE,1,34,,https://www.formuradar.com
+2025,1,Australian Grand Prix,norris,Lando Norris,2,HARD,35,44,,https://www.formuradar.com
+2025,1,Australian Grand Prix,norris,Lando Norris,3,INTERMEDIATE,45,,,https://www.formuradar.com
+2025,1,Australian Grand Prix,ocon,Esteban Ocon,1,INTERMEDIATE,1,39,,https://www.formuradar.com
+2025,1,Australian Grand Prix,ocon,Esteban Ocon,2,MEDIUM,40,46,,https://www.formuradar.com
+2025,1,Australian Grand Prix,ocon,Esteban Ocon,3,INTERMEDIATE,47,,,https://www.formuradar.com
+2025,1,Australian Grand Prix,piastri,Oscar Piastri,1,INTERMEDIATE,1,34,,https://www.formuradar.com
+2025,1,Australian Grand Prix,piastri,Oscar Piastri,2,HARD,35,44,,https://www.formuradar.com
+2025,1,Australian Grand Prix,piastri,Oscar Piastri,3,INTERMEDIATE,45,,,https://www.formuradar.com
+2025,1,Australian Grand Prix,russell,George Russell,1,INTERMEDIATE,1,34,,https://www.formuradar.com
+2025,1,Australian Grand Prix,russell,George Russell,2,HARD,35,44,,https://www.formuradar.com
+2025,1,Australian Grand Prix,russell,George Russell,3,INTERMEDIATE,45,,,https://www.formuradar.com
+2025,1,Australian Grand Prix,sainz,Carlos Sainz,1,INTERMEDIATE,1,,,https://www.formuradar.com
+2025,1,Australian Grand Prix,stroll,Lance Stroll,1,INTERMEDIATE,1,33,,https://www.formuradar.com
+2025,1,Australian Grand Prix,stroll,Lance Stroll,2,HARD,34,44,,https://www.formuradar.com
+2025,1,Australian Grand Prix,stroll,Lance Stroll,3,INTERMEDIATE,45,,,https://www.formuradar.com
+2025,1,Australian Grand Prix,tsunoda,Yuki Tsunoda,1,INTERMEDIATE,1,33,,https://www.formuradar.com
+2025,1,Australian Grand Prix,tsunoda,Yuki Tsunoda,2,MEDIUM,34,47,,https://www.formuradar.com
+2025,1,Australian Grand Prix,tsunoda,Yuki Tsunoda,3,INTERMEDIATE,48,,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,albon,Alexander Albon,1,MEDIUM,1,20,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,albon,Alexander Albon,2,HARD,21,,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,alonso,Fernando Alonso,1,MEDIUM,1,,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,antonelli,Andrea Kimi Antonelli,1,MEDIUM,1,12,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,antonelli,Andrea Kimi Antonelli,2,HARD,13,,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,bearman,Oliver Bearman,1,HARD,1,26,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,bearman,Oliver Bearman,2,MEDIUM,27,,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,bortoleto,Gabriel Bortoleto,1,MEDIUM,1,1,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,bortoleto,Gabriel Bortoleto,2,HARD,2,,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,doohan,Jack Doohan,1,MEDIUM,1,11,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,doohan,Jack Doohan,2,HARD,12,,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,gasly,Pierre Gasly,1,MEDIUM,1,10,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,gasly,Pierre Gasly,2,HARD,11,,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,hadjar,Isack Hadjar,1,MEDIUM,1,12,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,hadjar,Isack Hadjar,2,HARD,13,,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,hamilton,Lewis Hamilton,1,MEDIUM,1,13,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,hamilton,Lewis Hamilton,2,HARD,14,,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,hulkenberg,Nico Hülkenberg,1,MEDIUM,1,20,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,hulkenberg,Nico Hülkenberg,2,HARD,21,,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,lawson,Liam Lawson,1,HARD,1,18,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,lawson,Liam Lawson,2,MEDIUM,19,30,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,lawson,Liam Lawson,3,HARD,31,,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,leclerc,Charles Leclerc,1,MEDIUM,1,15,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,leclerc,Charles Leclerc,2,HARD,16,,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,max_verstappen,Max Verstappen,1,MEDIUM,1,13,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,max_verstappen,Max Verstappen,2,HARD,14,,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,norris,Lando Norris,1,MEDIUM,1,15,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,norris,Lando Norris,2,HARD,16,,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,ocon,Esteban Ocon,1,MEDIUM,1,11,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,ocon,Esteban Ocon,2,HARD,12,,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,piastri,Oscar Piastri,1,MEDIUM,1,14,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,piastri,Oscar Piastri,2,HARD,15,,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,russell,George Russell,1,MEDIUM,1,14,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,russell,George Russell,2,HARD,15,,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,sainz,Carlos Sainz,1,MEDIUM,1,17,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,sainz,Carlos Sainz,2,HARD,18,,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,stroll,Lance Stroll,1,HARD,1,36,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,stroll,Lance Stroll,2,MEDIUM,37,,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,tsunoda,Yuki Tsunoda,1,MEDIUM,1,11,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,tsunoda,Yuki Tsunoda,2,HARD,12,46,,https://www.formuradar.com
+2025,2,Chinese Grand Prix,tsunoda,Yuki Tsunoda,3,MEDIUM,47,,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,albon,Alexander Albon,1,MEDIUM,1,24,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,albon,Alexander Albon,2,HARD,25,,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,alonso,Fernando Alonso,1,MEDIUM,1,24,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,alonso,Fernando Alonso,2,HARD,25,,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,antonelli,Andrea Kimi Antonelli,1,MEDIUM,1,31,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,antonelli,Andrea Kimi Antonelli,2,HARD,32,,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,bearman,Oliver Bearman,1,MEDIUM,1,23,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,bearman,Oliver Bearman,2,HARD,24,,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,bortoleto,Gabriel Bortoleto,1,HARD,1,31,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,bortoleto,Gabriel Bortoleto,2,MEDIUM,32,,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,doohan,Jack Doohan,1,SOFT,1,15,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,doohan,Jack Doohan,2,HARD,16,,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,gasly,Pierre Gasly,1,MEDIUM,1,24,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,gasly,Pierre Gasly,2,HARD,25,,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,hadjar,Isack Hadjar,1,MEDIUM,1,25,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,hadjar,Isack Hadjar,2,HARD,26,,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,hamilton,Lewis Hamilton,1,HARD,1,30,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,hamilton,Lewis Hamilton,2,MEDIUM,31,,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,hulkenberg,Nico Hülkenberg,1,MEDIUM,1,22,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,hulkenberg,Nico Hülkenberg,2,HARD,23,,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,lawson,Liam Lawson,1,MEDIUM,1,33,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,lawson,Liam Lawson,2,SOFT,34,,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,leclerc,Charles Leclerc,1,MEDIUM,1,21,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,leclerc,Charles Leclerc,2,HARD,22,,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,max_verstappen,Max Verstappen,1,MEDIUM,1,21,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,max_verstappen,Max Verstappen,2,HARD,22,,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,norris,Lando Norris,1,MEDIUM,1,21,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,norris,Lando Norris,2,HARD,22,,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,ocon,Esteban Ocon,1,HARD,1,32,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,ocon,Esteban Ocon,2,MEDIUM,33,,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,piastri,Oscar Piastri,1,MEDIUM,1,20,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,piastri,Oscar Piastri,2,HARD,21,,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,russell,George Russell,1,MEDIUM,1,19,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,russell,George Russell,2,HARD,20,,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,sainz,Carlos Sainz,1,MEDIUM,1,33,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,sainz,Carlos Sainz,2,SOFT,34,,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,stroll,Lance Stroll,1,SOFT,1,9,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,stroll,Lance Stroll,2,HARD,10,30,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,stroll,Lance Stroll,3,MEDIUM,31,,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,tsunoda,Yuki Tsunoda,1,MEDIUM,1,23,,https://www.formuradar.com
+2025,3,Japanese Grand Prix,tsunoda,Yuki Tsunoda,2,HARD,24,,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,albon,Alexander Albon,1,SOFT,1,16,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,albon,Alexander Albon,2,HARD,17,32,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,albon,Alexander Albon,3,MEDIUM,33,,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,alonso,Fernando Alonso,1,MEDIUM,1,32,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,alonso,Fernando Alonso,2,HARD,33,,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,antonelli,Andrea Kimi Antonelli,1,SOFT,1,12,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,antonelli,Andrea Kimi Antonelli,2,MEDIUM,13,27,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,antonelli,Andrea Kimi Antonelli,3,SOFT,28,,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,bearman,Oliver Bearman,1,SOFT,1,14,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,bearman,Oliver Bearman,2,HARD,15,32,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,bearman,Oliver Bearman,3,SOFT,33,,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,bortoleto,Gabriel Bortoleto,1,MEDIUM,1,13,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,bortoleto,Gabriel Bortoleto,2,HARD,14,32,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,bortoleto,Gabriel Bortoleto,3,MEDIUM,33,,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,doohan,Jack Doohan,1,SOFT,1,9,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,doohan,Jack Doohan,2,MEDIUM,10,28,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,doohan,Jack Doohan,3,HARD,29,,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,gasly,Pierre Gasly,1,SOFT,1,10,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,gasly,Pierre Gasly,2,MEDIUM,11,28,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,gasly,Pierre Gasly,3,HARD,29,,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,hadjar,Isack Hadjar,1,SOFT,1,6,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,hadjar,Isack Hadjar,2,MEDIUM,7,28,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,hadjar,Isack Hadjar,3,HARD,29,,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,hamilton,Lewis Hamilton,1,MEDIUM,1,32,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,hamilton,Lewis Hamilton,2,HARD,33,,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,hulkenberg,Nico Hülkenberg,1,SOFT,1,5,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,hulkenberg,Nico Hülkenberg,2,MEDIUM,6,,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,lawson,Liam Lawson,1,MEDIUM,1,14,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,lawson,Liam Lawson,2,HARD,15,32,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,lawson,Liam Lawson,3,SOFT,33,,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,leclerc,Charles Leclerc,1,MEDIUM,1,32,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,leclerc,Charles Leclerc,2,HARD,33,,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,max_verstappen,Max Verstappen,1,SOFT,1,10,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,max_verstappen,Max Verstappen,2,HARD,11,26,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,max_verstappen,Max Verstappen,3,MEDIUM,27,,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,norris,Lando Norris,1,SOFT,1,10,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,norris,Lando Norris,2,MEDIUM,11,,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,ocon,Esteban Ocon,1,SOFT,1,8,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,ocon,Esteban Ocon,2,MEDIUM,9,27,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,ocon,Esteban Ocon,3,HARD,28,,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,piastri,Oscar Piastri,1,SOFT,1,14,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,piastri,Oscar Piastri,2,MEDIUM,15,,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,russell,George Russell,1,SOFT,1,13,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,russell,George Russell,2,MEDIUM,14,32,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,russell,George Russell,3,SOFT,33,,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,sainz,Carlos Sainz,1,SOFT,1,14,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,sainz,Carlos Sainz,2,MEDIUM,15,32,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,sainz,Carlos Sainz,3,HARD,33,44,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,sainz,Carlos Sainz,4,SOFT,45,,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,stroll,Lance Stroll,1,SOFT,1,12,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,stroll,Lance Stroll,2,MEDIUM,13,32,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,stroll,Lance Stroll,3,HARD,33,,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,tsunoda,Yuki Tsunoda,1,SOFT,1,11,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,tsunoda,Yuki Tsunoda,2,MEDIUM,12,32,,https://www.formuradar.com
+2025,4,Bahrain Grand Prix,tsunoda,Yuki Tsunoda,3,SOFT,33,,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,albon,Alexander Albon,1,MEDIUM,1,22,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,albon,Alexander Albon,2,HARD,23,,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,alonso,Fernando Alonso,1,MEDIUM,1,19,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,alonso,Fernando Alonso,2,HARD,20,,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,antonelli,Andrea Kimi Antonelli,1,MEDIUM,1,19,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,antonelli,Andrea Kimi Antonelli,2,HARD,20,,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,bearman,Oliver Bearman,1,MEDIUM,1,18,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,bearman,Oliver Bearman,2,HARD,19,,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,bortoleto,Gabriel Bortoleto,1,MEDIUM,1,1,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,bortoleto,Gabriel Bortoleto,2,HARD,2,,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,doohan,Jack Doohan,1,MEDIUM,1,1,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,doohan,Jack Doohan,2,HARD,2,,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,gasly,Pierre Gasly,1,MEDIUM,1,,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,hadjar,Isack Hadjar,1,HARD,1,34,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,hadjar,Isack Hadjar,2,MEDIUM,35,,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,hamilton,Lewis Hamilton,1,MEDIUM,1,23,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,hamilton,Lewis Hamilton,2,HARD,24,,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,hulkenberg,Nico Hülkenberg,1,HARD,1,33,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,hulkenberg,Nico Hülkenberg,2,MEDIUM,34,,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,lawson,Liam Lawson,1,MEDIUM,1,20,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,lawson,Liam Lawson,2,HARD,21,,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,leclerc,Charles Leclerc,1,MEDIUM,1,29,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,leclerc,Charles Leclerc,2,HARD,30,,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,max_verstappen,Max Verstappen,1,MEDIUM,1,21,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,max_verstappen,Max Verstappen,2,HARD,22,,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,norris,Lando Norris,1,HARD,1,34,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,norris,Lando Norris,2,MEDIUM,35,,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,ocon,Esteban Ocon,1,MEDIUM,1,1,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,ocon,Esteban Ocon,2,HARD,2,,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,piastri,Oscar Piastri,1,MEDIUM,1,19,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,piastri,Oscar Piastri,2,HARD,20,,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,russell,George Russell,1,MEDIUM,1,20,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,russell,George Russell,2,HARD,21,,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,sainz,Carlos Sainz,1,MEDIUM,1,21,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,sainz,Carlos Sainz,2,HARD,22,,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,stroll,Lance Stroll,1,HARD,1,39,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,stroll,Lance Stroll,2,MEDIUM,40,,,https://www.formuradar.com
+2025,5,Saudi Arabian Grand Prix,tsunoda,Yuki Tsunoda,1,MEDIUM,1,,,https://www.formuradar.com
+2025,6,Miami Grand Prix,albon,Alexander Albon,1,nan,1,24,,https://www.formuradar.com
+2025,6,Miami Grand Prix,albon,Alexander Albon,2,MEDIUM,25,32,,https://www.formuradar.com
+2025,6,Miami Grand Prix,albon,Alexander Albon,3,HARD,33,,,https://www.formuradar.com
+2025,6,Miami Grand Prix,alonso,Fernando Alonso,1,nan,1,23,,https://www.formuradar.com
+2025,6,Miami Grand Prix,alonso,Fernando Alonso,2,HARD,24,32,,https://www.formuradar.com
+2025,6,Miami Grand Prix,alonso,Fernando Alonso,3,MEDIUM,33,,,https://www.formuradar.com
+2025,6,Miami Grand Prix,antonelli,Andrea Kimi Antonelli,1,nan,1,24,,https://www.formuradar.com
+2025,6,Miami Grand Prix,antonelli,Andrea Kimi Antonelli,2,MEDIUM,25,32,,https://www.formuradar.com
+2025,6,Miami Grand Prix,antonelli,Andrea Kimi Antonelli,3,HARD,33,,,https://www.formuradar.com
+2025,6,Miami Grand Prix,bearman,Oliver Bearman,1,nan,1,23,,https://www.formuradar.com
+2025,6,Miami Grand Prix,bearman,Oliver Bearman,2,HARD,24,,,https://www.formuradar.com
+2025,6,Miami Grand Prix,bortoleto,Gabriel Bortoleto,1,MEDIUM,1,19,,https://www.formuradar.com
+2025,6,Miami Grand Prix,bortoleto,Gabriel Bortoleto,2,HARD,20,,,https://www.formuradar.com
+2025,6,Miami Grand Prix,doohan,Jack Doohan,1,MEDIUM,1,,,https://www.formuradar.com
+2025,6,Miami Grand Prix,gasly,Pierre Gasly,1,nan,1,23,,https://www.formuradar.com
+2025,6,Miami Grand Prix,gasly,Pierre Gasly,2,HARD,24,32,,https://www.formuradar.com
+2025,6,Miami Grand Prix,gasly,Pierre Gasly,3,MEDIUM,33,,,https://www.formuradar.com
+2025,6,Miami Grand Prix,hadjar,Isack Hadjar,1,MEDIUM,1,22,,https://www.formuradar.com
+2025,6,Miami Grand Prix,hadjar,Isack Hadjar,2,HARD,23,,,https://www.formuradar.com
+2025,6,Miami Grand Prix,hamilton,Lewis Hamilton,1,nan,1,23,,https://www.formuradar.com
+2025,6,Miami Grand Prix,hamilton,Lewis Hamilton,2,HARD,24,32,,https://www.formuradar.com
+2025,6,Miami Grand Prix,hamilton,Lewis Hamilton,3,MEDIUM,33,,,https://www.formuradar.com
+2025,6,Miami Grand Prix,hulkenberg,Nico Hülkenberg,1,nan,1,23,,https://www.formuradar.com
+2025,6,Miami Grand Prix,hulkenberg,Nico Hülkenberg,2,HARD,24,36,,https://www.formuradar.com
+2025,6,Miami Grand Prix,hulkenberg,Nico Hülkenberg,3,MEDIUM,37,,,https://www.formuradar.com
+2025,6,Miami Grand Prix,lawson,Liam Lawson,1,nan,1,23,,https://www.formuradar.com
+2025,6,Miami Grand Prix,lawson,Liam Lawson,2,HARD,24,31,,https://www.formuradar.com
+2025,6,Miami Grand Prix,lawson,Liam Lawson,3,MEDIUM,32,,,https://www.formuradar.com
+2025,6,Miami Grand Prix,leclerc,Charles Leclerc,1,nan,1,24,,https://www.formuradar.com
+2025,6,Miami Grand Prix,leclerc,Charles Leclerc,2,MEDIUM,25,32,,https://www.formuradar.com
+2025,6,Miami Grand Prix,leclerc,Charles Leclerc,3,HARD,33,,,https://www.formuradar.com
+2025,6,Miami Grand Prix,max_verstappen,Max Verstappen,1,nan,1,24,,https://www.formuradar.com
+2025,6,Miami Grand Prix,max_verstappen,Max Verstappen,2,MEDIUM,25,32,,https://www.formuradar.com
+2025,6,Miami Grand Prix,max_verstappen,Max Verstappen,3,HARD,33,,,https://www.formuradar.com
+2025,6,Miami Grand Prix,norris,Lando Norris,1,nan,1,24,,https://www.formuradar.com
+2025,6,Miami Grand Prix,norris,Lando Norris,2,MEDIUM,25,32,,https://www.formuradar.com
+2025,6,Miami Grand Prix,norris,Lando Norris,3,HARD,33,,,https://www.formuradar.com
+2025,6,Miami Grand Prix,ocon,Esteban Ocon,1,MEDIUM,1,23,,https://www.formuradar.com
+2025,6,Miami Grand Prix,ocon,Esteban Ocon,2,HARD,24,,,https://www.formuradar.com
+2025,6,Miami Grand Prix,piastri,Oscar Piastri,1,nan,1,24,,https://www.formuradar.com
+2025,6,Miami Grand Prix,piastri,Oscar Piastri,2,MEDIUM,25,32,,https://www.formuradar.com
+2025,6,Miami Grand Prix,piastri,Oscar Piastri,3,HARD,33,,,https://www.formuradar.com
+2025,6,Miami Grand Prix,russell,George Russell,1,nan,1,24,,https://www.formuradar.com
+2025,6,Miami Grand Prix,russell,George Russell,2,HARD,25,32,,https://www.formuradar.com
+2025,6,Miami Grand Prix,russell,George Russell,3,MEDIUM,33,,,https://www.formuradar.com
+2025,6,Miami Grand Prix,sainz,Carlos Sainz,1,nan,1,24,,https://www.formuradar.com
+2025,6,Miami Grand Prix,sainz,Carlos Sainz,2,MEDIUM,25,32,,https://www.formuradar.com
+2025,6,Miami Grand Prix,sainz,Carlos Sainz,3,HARD,33,,,https://www.formuradar.com
+2025,6,Miami Grand Prix,stroll,Lance Stroll,1,MEDIUM,1,20,,https://www.formuradar.com
+2025,6,Miami Grand Prix,stroll,Lance Stroll,2,HARD,21,,,https://www.formuradar.com
+2025,6,Miami Grand Prix,tsunoda,Yuki Tsunoda,1,nan,1,24,,https://www.formuradar.com
+2025,6,Miami Grand Prix,tsunoda,Yuki Tsunoda,2,MEDIUM,25,32,,https://www.formuradar.com
+2025,6,Miami Grand Prix,tsunoda,Yuki Tsunoda,3,HARD,33,,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,albon,Alexander Albon,1,MEDIUM,1,29,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,albon,Alexander Albon,2,HARD,30,,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,alonso,Fernando Alonso,1,MEDIUM,1,12,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,alonso,Fernando Alonso,2,HARD,13,46,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,alonso,Fernando Alonso,3,MEDIUM,47,,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,antonelli,Andrea Kimi Antonelli,1,HARD,1,29,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,antonelli,Andrea Kimi Antonelli,2,MEDIUM,30,,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,bearman,Oliver Bearman,1,HARD,1,29,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,bearman,Oliver Bearman,2,MEDIUM,30,31,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,bearman,Oliver Bearman,3,HARD,32,,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,bortoleto,Gabriel Bortoleto,1,MEDIUM,1,12,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,bortoleto,Gabriel Bortoleto,2,HARD,13,46,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,bortoleto,Gabriel Bortoleto,3,MEDIUM,47,,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,colapinto,Franco Colapinto,1,MEDIUM,1,22,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,colapinto,Franco Colapinto,2,HARD,23,,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,gasly,Pierre Gasly,1,MEDIUM,1,9,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,gasly,Pierre Gasly,2,HARD,10,,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,hadjar,Isack Hadjar,1,MEDIUM,1,29,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,hadjar,Isack Hadjar,2,HARD,30,,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,hamilton,Lewis Hamilton,1,HARD,1,29,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,hamilton,Lewis Hamilton,2,MEDIUM,30,46,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,hamilton,Lewis Hamilton,3,HARD,47,,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,hulkenberg,Nico Hülkenberg,1,HARD,1,29,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,hulkenberg,Nico Hülkenberg,2,MEDIUM,30,,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,lawson,Liam Lawson,1,MEDIUM,1,10,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,lawson,Liam Lawson,2,HARD,11,,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,leclerc,Charles Leclerc,1,MEDIUM,1,10,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,leclerc,Charles Leclerc,2,HARD,11,,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,max_verstappen,Max Verstappen,1,MEDIUM,1,29,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,max_verstappen,Max Verstappen,2,HARD,30,,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,norris,Lando Norris,1,MEDIUM,1,28,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,norris,Lando Norris,2,HARD,29,,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,ocon,Esteban Ocon,1,MEDIUM,1,1,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,ocon,Esteban Ocon,2,HARD,2,,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,piastri,Oscar Piastri,1,MEDIUM,1,13,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,piastri,Oscar Piastri,2,HARD,14,,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,russell,George Russell,1,MEDIUM,1,11,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,russell,George Russell,2,HARD,12,,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,sainz,Carlos Sainz,1,MEDIUM,1,11,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,sainz,Carlos Sainz,2,HARD,12,,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,stroll,Lance Stroll,1,MEDIUM,1,14,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,stroll,Lance Stroll,2,HARD,15,46,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,stroll,Lance Stroll,3,MEDIUM,47,,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,tsunoda,Yuki Tsunoda,1,HARD,1,29,,https://www.formuradar.com
+2025,7,Emilia Romagna Grand Prix,tsunoda,Yuki Tsunoda,2,MEDIUM,30,,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,albon,Alexander Albon,1,MEDIUM,1,40,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,albon,Alexander Albon,2,HARD,41,,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,alonso,Fernando Alonso,1,HARD,1,,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,antonelli,Andrea Kimi Antonelli,1,HARD,1,69,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,antonelli,Andrea Kimi Antonelli,2,MEDIUM,70,71,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,antonelli,Andrea Kimi Antonelli,3,HARD,72,,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,bearman,Oliver Bearman,1,MEDIUM,1,1,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,bearman,Oliver Bearman,2,HARD,2,17,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,bearman,Oliver Bearman,3,MEDIUM,18,,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,bortoleto,Gabriel Bortoleto,1,MEDIUM,1,1,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,bortoleto,Gabriel Bortoleto,2,HARD,2,26,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,bortoleto,Gabriel Bortoleto,3,SOFT,27,35,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,bortoleto,Gabriel Bortoleto,4,MEDIUM,36,,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,colapinto,Franco Colapinto,1,HARD,1,13,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,colapinto,Franco Colapinto,2,MEDIUM,14,,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,gasly,Pierre Gasly,1,MEDIUM,1,,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,hadjar,Isack Hadjar,1,MEDIUM,1,14,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,hadjar,Isack Hadjar,2,SOFT,15,19,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,hadjar,Isack Hadjar,3,HARD,20,,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,hamilton,Lewis Hamilton,1,HARD,1,56,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,hamilton,Lewis Hamilton,2,MEDIUM,57,,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,hulkenberg,Nico Hülkenberg,1,MEDIUM,1,12,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,hulkenberg,Nico Hülkenberg,2,HARD,13,44,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,hulkenberg,Nico Hülkenberg,3,SOFT,45,,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,lawson,Liam Lawson,1,MEDIUM,1,31,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,lawson,Liam Lawson,2,SOFT,32,40,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,lawson,Liam Lawson,3,HARD,41,,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,leclerc,Charles Leclerc,1,MEDIUM,1,22,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,leclerc,Charles Leclerc,2,HARD,23,49,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,leclerc,Charles Leclerc,3,MEDIUM,50,,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,max_verstappen,Max Verstappen,1,HARD,1,28,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,max_verstappen,Max Verstappen,2,MEDIUM,29,77,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,max_verstappen,Max Verstappen,3,SOFT,78,,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,norris,Lando Norris,1,MEDIUM,1,19,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,norris,Lando Norris,2,HARD,20,,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,ocon,Esteban Ocon,1,MEDIUM,1,28,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,ocon,Esteban Ocon,2,HARD,29,,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,piastri,Oscar Piastri,1,MEDIUM,1,20,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,piastri,Oscar Piastri,2,HARD,21,,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,russell,George Russell,1,HARD,1,53,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,russell,George Russell,2,MEDIUM,54,68,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,russell,George Russell,3,HARD,69,,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,sainz,Carlos Sainz,1,HARD,1,48,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,sainz,Carlos Sainz,2,MEDIUM,49,,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,stroll,Lance Stroll,1,HARD,1,64,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,stroll,Lance Stroll,2,MEDIUM,65,,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,tsunoda,Yuki Tsunoda,1,SOFT,1,1,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,tsunoda,Yuki Tsunoda,2,HARD,2,73,,https://www.formuradar.com
+2025,8,Monaco Grand Prix,tsunoda,Yuki Tsunoda,3,MEDIUM,74,,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,albon,Alexander Albon,1,SOFT,1,,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,alonso,Fernando Alonso,1,SOFT,1,15,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,alonso,Fernando Alonso,2,MEDIUM,16,42,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,alonso,Fernando Alonso,3,SOFT,43,,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,antonelli,Andrea Kimi Antonelli,1,SOFT,1,21,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,antonelli,Andrea Kimi Antonelli,2,MEDIUM,22,49,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,antonelli,Andrea Kimi Antonelli,3,SOFT,50,,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,bearman,Oliver Bearman,1,SOFT,1,8,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,bearman,Oliver Bearman,2,MEDIUM,9,54,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,bearman,Oliver Bearman,3,SOFT,55,,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,bortoleto,Gabriel Bortoleto,1,SOFT,1,19,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,bortoleto,Gabriel Bortoleto,2,MEDIUM,20,49,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,bortoleto,Gabriel Bortoleto,3,SOFT,50,,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,colapinto,Franco Colapinto,1,SOFT,1,14,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,colapinto,Franco Colapinto,2,MEDIUM,15,39,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,colapinto,Franco Colapinto,3,SOFT,40,,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,gasly,Pierre Gasly,1,SOFT,1,31,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,gasly,Pierre Gasly,2,MEDIUM,32,55,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,gasly,Pierre Gasly,3,SOFT,56,,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,hadjar,Isack Hadjar,1,SOFT,1,19,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,hadjar,Isack Hadjar,2,MEDIUM,20,48,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,hadjar,Isack Hadjar,3,SOFT,49,,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,hamilton,Lewis Hamilton,1,SOFT,1,16,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,hamilton,Lewis Hamilton,2,MEDIUM,17,46,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,hamilton,Lewis Hamilton,3,SOFT,47,,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,hulkenberg,Nico Hülkenberg,1,SOFT,1,9,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,hulkenberg,Nico Hülkenberg,2,MEDIUM,10,45,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,hulkenberg,Nico Hülkenberg,3,SOFT,46,,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,lawson,Liam Lawson,1,SOFT,1,18,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,lawson,Liam Lawson,2,MEDIUM,19,44,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,lawson,Liam Lawson,3,SOFT,45,,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,leclerc,Charles Leclerc,1,SOFT,1,17,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,leclerc,Charles Leclerc,2,MEDIUM,18,55,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,leclerc,Charles Leclerc,3,SOFT,56,,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,max_verstappen,Max Verstappen,1,SOFT,1,29,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,max_verstappen,Max Verstappen,2,MEDIUM,30,47,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,max_verstappen,Max Verstappen,3,SOFT,48,55,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,max_verstappen,Max Verstappen,4,HARD,56,,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,norris,Lando Norris,1,SOFT,1,21,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,norris,Lando Norris,2,MEDIUM,22,48,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,norris,Lando Norris,3,SOFT,49,,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,ocon,Esteban Ocon,1,SOFT,1,20,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,ocon,Esteban Ocon,2,MEDIUM,21,,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,piastri,Oscar Piastri,1,SOFT,1,22,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,piastri,Oscar Piastri,2,MEDIUM,23,49,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,piastri,Oscar Piastri,3,SOFT,50,,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,russell,George Russell,1,SOFT,1,20,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,russell,George Russell,2,MEDIUM,21,41,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,russell,George Russell,3,SOFT,42,,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,sainz,Carlos Sainz,1,SOFT,1,34,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,sainz,Carlos Sainz,2,MEDIUM,35,55,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,sainz,Carlos Sainz,3,SOFT,56,,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,tsunoda,Yuki Tsunoda,1,MEDIUM,1,8,,https://www.formuradar.com
+2025,9,Spanish Grand Prix,tsunoda,Yuki Tsunoda,2,SOFT,9,,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,albon,Alexander Albon,1,MEDIUM,1,23,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,albon,Alexander Albon,2,HARD,24,,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,alonso,Fernando Alonso,1,MEDIUM,1,15,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,alonso,Fernando Alonso,2,HARD,16,,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,antonelli,Andrea Kimi Antonelli,1,MEDIUM,1,14,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,antonelli,Andrea Kimi Antonelli,2,HARD,15,,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,bearman,Oliver Bearman,1,MEDIUM,1,18,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,bearman,Oliver Bearman,2,HARD,19,66,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,bearman,Oliver Bearman,3,SOFT,67,,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,bortoleto,Gabriel Bortoleto,1,HARD,1,49,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,bortoleto,Gabriel Bortoleto,2,MEDIUM,50,,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,colapinto,Franco Colapinto,1,MEDIUM,1,14,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,colapinto,Franco Colapinto,2,HARD,15,,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,gasly,Pierre Gasly,1,HARD,1,53,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,gasly,Pierre Gasly,2,MEDIUM,54,,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,hadjar,Isack Hadjar,1,MEDIUM,1,13,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,hadjar,Isack Hadjar,2,HARD,14,66,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,hadjar,Isack Hadjar,3,SOFT,67,,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,hamilton,Lewis Hamilton,1,MEDIUM,1,15,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,hamilton,Lewis Hamilton,2,HARD,16,,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,hulkenberg,Nico Hülkenberg,1,MEDIUM,1,19,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,hulkenberg,Nico Hülkenberg,2,HARD,20,,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,lawson,Liam Lawson,1,HARD,1,38,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,lawson,Liam Lawson,2,MEDIUM,39,,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,leclerc,Charles Leclerc,1,HARD,1,53,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,leclerc,Charles Leclerc,2,MEDIUM,54,,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,max_verstappen,Max Verstappen,1,MEDIUM,1,12,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,max_verstappen,Max Verstappen,2,HARD,13,,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,norris,Lando Norris,1,HARD,1,29,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,norris,Lando Norris,2,MEDIUM,30,47,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,norris,Lando Norris,3,HARD,48,,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,ocon,Esteban Ocon,1,HARD,1,57,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,ocon,Esteban Ocon,2,MEDIUM,58,,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,piastri,Oscar Piastri,1,MEDIUM,1,16,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,piastri,Oscar Piastri,2,HARD,17,67,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,piastri,Oscar Piastri,3,SOFT,68,,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,russell,George Russell,1,MEDIUM,1,13,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,russell,George Russell,2,HARD,14,,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,sainz,Carlos Sainz,1,HARD,1,57,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,sainz,Carlos Sainz,2,MEDIUM,58,,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,stroll,Lance Stroll,1,HARD,1,51,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,stroll,Lance Stroll,2,MEDIUM,52,66,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,stroll,Lance Stroll,3,SOFT,67,,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,tsunoda,Yuki Tsunoda,1,HARD,1,56,,https://www.formuradar.com
+2025,10,Canadian Grand Prix,tsunoda,Yuki Tsunoda,2,MEDIUM,57,,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,albon,Alexander Albon,1,MEDIUM,1,,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,alonso,Fernando Alonso,1,MEDIUM,1,33,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,alonso,Fernando Alonso,2,HARD,34,,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,antonelli,Andrea Kimi Antonelli,1,MEDIUM,1,,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,bearman,Oliver Bearman,1,SOFT,1,11,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,bearman,Oliver Bearman,2,HARD,12,39,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,bearman,Oliver Bearman,3,MEDIUM,40,,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,bortoleto,Gabriel Bortoleto,1,MEDIUM,1,49,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,bortoleto,Gabriel Bortoleto,2,HARD,50,,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,colapinto,Franco Colapinto,1,SOFT,1,13,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,colapinto,Franco Colapinto,2,MEDIUM,14,39,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,colapinto,Franco Colapinto,3,HARD,40,,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,gasly,Pierre Gasly,1,SOFT,1,12,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,gasly,Pierre Gasly,2,HARD,13,38,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,gasly,Pierre Gasly,3,MEDIUM,39,,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,hadjar,Isack Hadjar,1,SOFT,1,2,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,hadjar,Isack Hadjar,2,MEDIUM,3,28,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,hadjar,Isack Hadjar,3,HARD,29,,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,hamilton,Lewis Hamilton,1,MEDIUM,1,26,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,hamilton,Lewis Hamilton,2,HARD,27,50,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,hamilton,Lewis Hamilton,3,MEDIUM,51,,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,hulkenberg,Nico Hülkenberg,1,SOFT,1,12,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,hulkenberg,Nico Hülkenberg,2,MEDIUM,13,,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,lawson,Liam Lawson,1,MEDIUM,1,32,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,lawson,Liam Lawson,2,HARD,33,,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,leclerc,Charles Leclerc,1,MEDIUM,1,25,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,leclerc,Charles Leclerc,2,HARD,26,49,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,leclerc,Charles Leclerc,3,MEDIUM,50,,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,max_verstappen,Max Verstappen,1,MEDIUM,1,,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,norris,Lando Norris,1,MEDIUM,1,20,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,norris,Lando Norris,2,HARD,21,52,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,norris,Lando Norris,3,MEDIUM,53,,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,ocon,Esteban Ocon,1,MEDIUM,1,19,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,ocon,Esteban Ocon,2,HARD,20,,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,piastri,Oscar Piastri,1,MEDIUM,1,24,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,piastri,Oscar Piastri,2,HARD,25,53,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,piastri,Oscar Piastri,3,MEDIUM,54,,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,russell,George Russell,1,MEDIUM,1,45,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,russell,George Russell,2,HARD,46,,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,stroll,Lance Stroll,1,MEDIUM,1,26,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,stroll,Lance Stroll,2,HARD,27,53,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,stroll,Lance Stroll,3,SOFT,54,,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,tsunoda,Yuki Tsunoda,1,MEDIUM,1,18,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,tsunoda,Yuki Tsunoda,2,HARD,19,30,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,tsunoda,Yuki Tsunoda,3,MEDIUM,31,60,,https://www.formuradar.com
+2025,11,Austrian Grand Prix,tsunoda,Yuki Tsunoda,4,SOFT,61,,,https://www.formuradar.com
+2025,12,British Grand Prix,albon,Alexander Albon,1,INTERMEDIATE,1,42,,https://www.formuradar.com
+2025,12,British Grand Prix,albon,Alexander Albon,2,MEDIUM,43,,,https://www.formuradar.com
+2025,12,British Grand Prix,alonso,Fernando Alonso,1,INTERMEDIATE,1,37,,https://www.formuradar.com
+2025,12,British Grand Prix,alonso,Fernando Alonso,2,MEDIUM,38,,,https://www.formuradar.com
+2025,12,British Grand Prix,antonelli,Andrea Kimi Antonelli,1,INTERMEDIATE,1,2,,https://www.formuradar.com
+2025,12,British Grand Prix,antonelli,Andrea Kimi Antonelli,2,HARD,3,9,,https://www.formuradar.com
+2025,12,British Grand Prix,antonelli,Andrea Kimi Antonelli,3,INTERMEDIATE,10,,,https://www.formuradar.com
+2025,12,British Grand Prix,bearman,Oliver Bearman,1,HARD,1,10,,https://www.formuradar.com
+2025,12,British Grand Prix,bearman,Oliver Bearman,2,INTERMEDIATE,11,41,,https://www.formuradar.com
+2025,12,British Grand Prix,bearman,Oliver Bearman,3,MEDIUM,42,,,https://www.formuradar.com
+2025,12,British Grand Prix,bortoleto,Gabriel Bortoleto,1,MEDIUM,1,,,https://www.formuradar.com
+2025,12,British Grand Prix,gasly,Pierre Gasly,1,INTERMEDIATE,1,41,,https://www.formuradar.com
+2025,12,British Grand Prix,gasly,Pierre Gasly,2,MEDIUM,42,,,https://www.formuradar.com
+2025,12,British Grand Prix,hadjar,Isack Hadjar,1,MEDIUM,1,10,,https://www.formuradar.com
+2025,12,British Grand Prix,hadjar,Isack Hadjar,2,INTERMEDIATE,11,,,https://www.formuradar.com
+2025,12,British Grand Prix,hamilton,Lewis Hamilton,1,INTERMEDIATE,1,41,,https://www.formuradar.com
+2025,12,British Grand Prix,hamilton,Lewis Hamilton,2,SOFT,42,,,https://www.formuradar.com
+2025,12,British Grand Prix,hulkenberg,Nico Hülkenberg,1,INTERMEDIATE,1,42,,https://www.formuradar.com
+2025,12,British Grand Prix,hulkenberg,Nico Hülkenberg,2,MEDIUM,43,,,https://www.formuradar.com
+2025,12,British Grand Prix,lawson,Liam Lawson,1,INTERMEDIATE,1,,,https://www.formuradar.com
+2025,12,British Grand Prix,leclerc,Charles Leclerc,1,MEDIUM,1,10,,https://www.formuradar.com
+2025,12,British Grand Prix,leclerc,Charles Leclerc,2,INTERMEDIATE,11,42,,https://www.formuradar.com
+2025,12,British Grand Prix,leclerc,Charles Leclerc,3,SOFT,43,,,https://www.formuradar.com
+2025,12,British Grand Prix,max_verstappen,Max Verstappen,1,INTERMEDIATE,1,41,,https://www.formuradar.com
+2025,12,British Grand Prix,max_verstappen,Max Verstappen,2,MEDIUM,42,,,https://www.formuradar.com
+2025,12,British Grand Prix,norris,Lando Norris,1,INTERMEDIATE,1,44,,https://www.formuradar.com
+2025,12,British Grand Prix,norris,Lando Norris,2,MEDIUM,45,,,https://www.formuradar.com
+2025,12,British Grand Prix,ocon,Esteban Ocon,1,INTERMEDIATE,1,42,,https://www.formuradar.com
+2025,12,British Grand Prix,ocon,Esteban Ocon,2,MEDIUM,43,,,https://www.formuradar.com
+2025,12,British Grand Prix,piastri,Oscar Piastri,1,INTERMEDIATE,1,43,,https://www.formuradar.com
+2025,12,British Grand Prix,piastri,Oscar Piastri,2,MEDIUM,44,,,https://www.formuradar.com
+2025,12,British Grand Prix,russell,George Russell,1,HARD,1,10,,https://www.formuradar.com
+2025,12,British Grand Prix,russell,George Russell,2,INTERMEDIATE,11,38,,https://www.formuradar.com
+2025,12,British Grand Prix,russell,George Russell,3,HARD,39,,,https://www.formuradar.com
+2025,12,British Grand Prix,sainz,Carlos Sainz,1,INTERMEDIATE,1,41,,https://www.formuradar.com
+2025,12,British Grand Prix,sainz,Carlos Sainz,2,MEDIUM,42,,,https://www.formuradar.com
+2025,12,British Grand Prix,stroll,Lance Stroll,1,INTERMEDIATE,1,6,,https://www.formuradar.com
+2025,12,British Grand Prix,stroll,Lance Stroll,2,SOFT,7,10,,https://www.formuradar.com
+2025,12,British Grand Prix,stroll,Lance Stroll,3,INTERMEDIATE,11,41,,https://www.formuradar.com
+2025,12,British Grand Prix,stroll,Lance Stroll,4,SOFT,42,,,https://www.formuradar.com
+2025,12,British Grand Prix,tsunoda,Yuki Tsunoda,1,INTERMEDIATE,1,41,,https://www.formuradar.com
+2025,12,British Grand Prix,tsunoda,Yuki Tsunoda,2,MEDIUM,42,,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,albon,Alexander Albon,1,INTERMEDIATE,1,12,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,albon,Alexander Albon,2,MEDIUM,13,,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,alonso,Fernando Alonso,1,INTERMEDIATE,1,11,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,alonso,Fernando Alonso,2,MEDIUM,12,29,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,alonso,Fernando Alonso,3,None,30,,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,antonelli,Andrea Kimi Antonelli,1,INTERMEDIATE,1,12,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,antonelli,Andrea Kimi Antonelli,2,MEDIUM,13,30,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,antonelli,Andrea Kimi Antonelli,3,None,31,,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,bearman,Oliver Bearman,1,INTERMEDIATE,1,12,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,bearman,Oliver Bearman,2,MEDIUM,13,,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,bortoleto,Gabriel Bortoleto,1,INTERMEDIATE,1,12,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,bortoleto,Gabriel Bortoleto,2,MEDIUM,13,,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,colapinto,Franco Colapinto,1,INTERMEDIATE,1,12,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,colapinto,Franco Colapinto,2,MEDIUM,13,28,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,colapinto,Franco Colapinto,3,None,29,,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,gasly,Pierre Gasly,1,INTERMEDIATE,1,11,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,gasly,Pierre Gasly,2,MEDIUM,12,,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,hadjar,Isack Hadjar,1,INTERMEDIATE,1,13,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,hadjar,Isack Hadjar,2,MEDIUM,14,20,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,hadjar,Isack Hadjar,3,HARD,21,,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,hamilton,Lewis Hamilton,1,INTERMEDIATE,1,11,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,hamilton,Lewis Hamilton,2,MEDIUM,12,,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,hulkenberg,Nico Hülkenberg,1,INTERMEDIATE,1,11,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,hulkenberg,Nico Hülkenberg,2,MEDIUM,12,32,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,hulkenberg,Nico Hülkenberg,3,None,33,,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,lawson,Liam Lawson,1,INTERMEDIATE,1,12,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,lawson,Liam Lawson,2,MEDIUM,13,,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,leclerc,Charles Leclerc,1,INTERMEDIATE,1,12,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,leclerc,Charles Leclerc,2,MEDIUM,13,,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,max_verstappen,Max Verstappen,1,INTERMEDIATE,1,12,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,max_verstappen,Max Verstappen,2,MEDIUM,13,,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,norris,Lando Norris,1,INTERMEDIATE,1,13,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,norris,Lando Norris,2,HARD,14,,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,ocon,Esteban Ocon,1,INTERMEDIATE,1,13,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,ocon,Esteban Ocon,2,MEDIUM,14,,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,piastri,Oscar Piastri,1,INTERMEDIATE,1,12,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,piastri,Oscar Piastri,2,MEDIUM,13,,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,russell,George Russell,1,INTERMEDIATE,1,12,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,russell,George Russell,2,MEDIUM,13,,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,sainz,Carlos Sainz,1,INTERMEDIATE,1,12,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,sainz,Carlos Sainz,2,MEDIUM,13,26,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,sainz,Carlos Sainz,3,HARD,27,,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,stroll,Lance Stroll,1,INTERMEDIATE,1,12,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,stroll,Lance Stroll,2,MEDIUM,13,,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,tsunoda,Yuki Tsunoda,1,INTERMEDIATE,1,13,,https://www.formuradar.com
+2025,13,Belgian Grand Prix,tsunoda,Yuki Tsunoda,2,MEDIUM,14,,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,albon,Alexander Albon,1,SOFT,1,14,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,albon,Alexander Albon,2,MEDIUM,15,38,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,albon,Alexander Albon,3,HARD,39,,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,alonso,Fernando Alonso,1,MEDIUM,1,39,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,alonso,Fernando Alonso,2,HARD,40,,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,antonelli,Andrea Kimi Antonelli,1,MEDIUM,1,21,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,antonelli,Andrea Kimi Antonelli,2,HARD,22,,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,bearman,Oliver Bearman,1,MEDIUM,1,30,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,bearman,Oliver Bearman,2,HARD,31,,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,bortoleto,Gabriel Bortoleto,1,MEDIUM,1,40,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,bortoleto,Gabriel Bortoleto,2,HARD,41,,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,colapinto,Franco Colapinto,1,MEDIUM,1,13,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,colapinto,Franco Colapinto,2,HARD,14,,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,gasly,Pierre Gasly,1,HARD,1,32,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,gasly,Pierre Gasly,2,MEDIUM,33,,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,hadjar,Isack Hadjar,1,MEDIUM,1,33,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,hadjar,Isack Hadjar,2,HARD,34,,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,hamilton,Lewis Hamilton,1,HARD,1,42,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,hamilton,Lewis Hamilton,2,MEDIUM,43,,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,hulkenberg,Nico Hülkenberg,1,SOFT,1,5,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,hulkenberg,Nico Hülkenberg,2,MEDIUM,6,,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,lawson,Liam Lawson,1,MEDIUM,1,40,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,lawson,Liam Lawson,2,HARD,41,,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,leclerc,Charles Leclerc,1,MEDIUM,1,19,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,leclerc,Charles Leclerc,2,HARD,20,,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,max_verstappen,Max Verstappen,1,MEDIUM,1,17,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,max_verstappen,Max Verstappen,2,HARD,18,,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,norris,Lando Norris,1,MEDIUM,1,31,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,norris,Lando Norris,2,HARD,32,,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,ocon,Esteban Ocon,1,MEDIUM,1,14,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,ocon,Esteban Ocon,2,HARD,15,,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,piastri,Oscar Piastri,1,MEDIUM,1,18,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,piastri,Oscar Piastri,2,HARD,19,,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,russell,George Russell,1,MEDIUM,1,19,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,russell,George Russell,2,HARD,20,,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,sainz,Carlos Sainz,1,SOFT,1,15,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,sainz,Carlos Sainz,2,HARD,16,51,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,sainz,Carlos Sainz,3,MEDIUM,52,,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,stroll,Lance Stroll,1,MEDIUM,1,36,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,stroll,Lance Stroll,2,HARD,37,,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,tsunoda,Yuki Tsunoda,1,MEDIUM,1,20,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,tsunoda,Yuki Tsunoda,2,SOFT,21,37,,https://www.formuradar.com
+2025,14,Hungarian Grand Prix,tsunoda,Yuki Tsunoda,3,HARD,38,,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,albon,Alexander Albon,1,MEDIUM,1,23,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,albon,Alexander Albon,2,HARD,24,53,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,albon,Alexander Albon,3,SOFT,54,,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,alonso,Fernando Alonso,1,MEDIUM,1,18,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,alonso,Fernando Alonso,2,HARD,19,,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,antonelli,Andrea Kimi Antonelli,1,MEDIUM,1,23,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,antonelli,Andrea Kimi Antonelli,2,HARD,24,51,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,antonelli,Andrea Kimi Antonelli,3,SOFT,52,,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,bearman,Oliver Bearman,1,HARD,1,53,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,bearman,Oliver Bearman,2,MEDIUM,54,,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,bortoleto,Gabriel Bortoleto,1,MEDIUM,1,22,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,bortoleto,Gabriel Bortoleto,2,HARD,23,60,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,bortoleto,Gabriel Bortoleto,3,SOFT,61,,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,colapinto,Franco Colapinto,1,SOFT,1,19,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,colapinto,Franco Colapinto,2,HARD,20,53,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,colapinto,Franco Colapinto,3,MEDIUM,54,65,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,colapinto,Franco Colapinto,4,SOFT,66,,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,gasly,Pierre Gasly,1,MEDIUM,1,23,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,gasly,Pierre Gasly,2,HARD,24,,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,hadjar,Isack Hadjar,1,MEDIUM,1,23,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,hadjar,Isack Hadjar,2,HARD,24,53,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,hadjar,Isack Hadjar,3,SOFT,54,,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,hamilton,Lewis Hamilton,1,MEDIUM,1,,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,hulkenberg,Nico Hülkenberg,1,SOFT,1,19,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,hulkenberg,Nico Hülkenberg,2,HARD,20,53,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,hulkenberg,Nico Hülkenberg,3,MEDIUM,54,,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,lawson,Liam Lawson,1,MEDIUM,1,23,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,lawson,Liam Lawson,2,HARD,24,27,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,lawson,Liam Lawson,3,SOFT,28,,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,leclerc,Charles Leclerc,1,MEDIUM,1,22,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,leclerc,Charles Leclerc,2,HARD,23,,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,max_verstappen,Max Verstappen,1,SOFT,1,23,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,max_verstappen,Max Verstappen,2,MEDIUM,24,53,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,max_verstappen,Max Verstappen,3,SOFT,54,,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,norris,Lando Norris,1,MEDIUM,1,23,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,norris,Lando Norris,2,HARD,24,,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,ocon,Esteban Ocon,1,HARD,1,52,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,ocon,Esteban Ocon,2,MEDIUM,53,,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,piastri,Oscar Piastri,1,MEDIUM,1,23,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,piastri,Oscar Piastri,2,HARD,24,,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,russell,George Russell,1,MEDIUM,1,23,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,russell,George Russell,2,HARD,24,53,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,russell,George Russell,3,SOFT,54,,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,sainz,Carlos Sainz,1,MEDIUM,1,23,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,sainz,Carlos Sainz,2,HARD,24,27,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,sainz,Carlos Sainz,3,SOFT,28,,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,stroll,Lance Stroll,1,MEDIUM,1,8,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,stroll,Lance Stroll,2,HARD,9,,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,tsunoda,Yuki Tsunoda,1,SOFT,1,19,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,tsunoda,Yuki Tsunoda,2,HARD,20,53,,https://www.formuradar.com
+2025,15,Dutch Grand Prix,tsunoda,Yuki Tsunoda,3,SOFT,54,,,https://www.formuradar.com
+2025,16,Italian Grand Prix,albon,Alexander Albon,1,HARD,1,41,,https://www.formuradar.com
+2025,16,Italian Grand Prix,albon,Alexander Albon,2,MEDIUM,42,,,https://www.formuradar.com
+2025,16,Italian Grand Prix,alonso,Fernando Alonso,1,MEDIUM,1,20,,https://www.formuradar.com
+2025,16,Italian Grand Prix,alonso,Fernando Alonso,2,HARD,21,,,https://www.formuradar.com
+2025,16,Italian Grand Prix,antonelli,Andrea Kimi Antonelli,1,MEDIUM,1,28,,https://www.formuradar.com
+2025,16,Italian Grand Prix,antonelli,Andrea Kimi Antonelli,2,HARD,29,,,https://www.formuradar.com
+2025,16,Italian Grand Prix,bearman,Oliver Bearman,1,MEDIUM,1,18,,https://www.formuradar.com
+2025,16,Italian Grand Prix,bearman,Oliver Bearman,2,HARD,19,,,https://www.formuradar.com
+2025,16,Italian Grand Prix,bortoleto,Gabriel Bortoleto,1,MEDIUM,1,20,,https://www.formuradar.com
+2025,16,Italian Grand Prix,bortoleto,Gabriel Bortoleto,2,HARD,21,,,https://www.formuradar.com
+2025,16,Italian Grand Prix,colapinto,Franco Colapinto,1,MEDIUM,1,33,,https://www.formuradar.com
+2025,16,Italian Grand Prix,colapinto,Franco Colapinto,2,HARD,34,,,https://www.formuradar.com
+2025,16,Italian Grand Prix,gasly,Pierre Gasly,1,HARD,1,49,,https://www.formuradar.com
+2025,16,Italian Grand Prix,gasly,Pierre Gasly,2,SOFT,50,,,https://www.formuradar.com
+2025,16,Italian Grand Prix,hadjar,Isack Hadjar,1,HARD,1,32,,https://www.formuradar.com
+2025,16,Italian Grand Prix,hadjar,Isack Hadjar,2,MEDIUM,33,,,https://www.formuradar.com
+2025,16,Italian Grand Prix,hamilton,Lewis Hamilton,1,MEDIUM,1,38,,https://www.formuradar.com
+2025,16,Italian Grand Prix,hamilton,Lewis Hamilton,2,HARD,39,,,https://www.formuradar.com
+2025,16,Italian Grand Prix,lawson,Liam Lawson,1,SOFT,1,9,,https://www.formuradar.com
+2025,16,Italian Grand Prix,lawson,Liam Lawson,2,HARD,10,,,https://www.formuradar.com
+2025,16,Italian Grand Prix,leclerc,Charles Leclerc,1,MEDIUM,1,33,,https://www.formuradar.com
+2025,16,Italian Grand Prix,leclerc,Charles Leclerc,2,HARD,34,,,https://www.formuradar.com
+2025,16,Italian Grand Prix,max_verstappen,Max Verstappen,1,MEDIUM,1,37,,https://www.formuradar.com
+2025,16,Italian Grand Prix,max_verstappen,Max Verstappen,2,HARD,38,,,https://www.formuradar.com
+2025,16,Italian Grand Prix,norris,Lando Norris,1,MEDIUM,1,46,,https://www.formuradar.com
+2025,16,Italian Grand Prix,norris,Lando Norris,2,SOFT,47,,,https://www.formuradar.com
+2025,16,Italian Grand Prix,ocon,Esteban Ocon,1,HARD,1,51,,https://www.formuradar.com
+2025,16,Italian Grand Prix,ocon,Esteban Ocon,2,SOFT,52,,,https://www.formuradar.com
+2025,16,Italian Grand Prix,piastri,Oscar Piastri,1,MEDIUM,1,45,,https://www.formuradar.com
+2025,16,Italian Grand Prix,piastri,Oscar Piastri,2,SOFT,46,,,https://www.formuradar.com
+2025,16,Italian Grand Prix,russell,George Russell,1,MEDIUM,1,27,,https://www.formuradar.com
+2025,16,Italian Grand Prix,russell,George Russell,2,HARD,28,,,https://www.formuradar.com
+2025,16,Italian Grand Prix,sainz,Carlos Sainz,1,MEDIUM,1,30,,https://www.formuradar.com
+2025,16,Italian Grand Prix,sainz,Carlos Sainz,2,HARD,31,,,https://www.formuradar.com
+2025,16,Italian Grand Prix,stroll,Lance Stroll,1,HARD,1,49,,https://www.formuradar.com
+2025,16,Italian Grand Prix,stroll,Lance Stroll,2,SOFT,50,,,https://www.formuradar.com
+2025,16,Italian Grand Prix,tsunoda,Yuki Tsunoda,1,MEDIUM,1,19,,https://www.formuradar.com
+2025,16,Italian Grand Prix,tsunoda,Yuki Tsunoda,2,HARD,20,,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,albon,Alexander Albon,1,MEDIUM,1,15,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,albon,Alexander Albon,2,HARD,16,,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,alonso,Fernando Alonso,1,MEDIUM,1,21,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,alonso,Fernando Alonso,2,HARD,22,,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,antonelli,Andrea Kimi Antonelli,1,MEDIUM,1,18,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,antonelli,Andrea Kimi Antonelli,2,HARD,19,,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,bearman,Oliver Bearman,1,HARD,1,28,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,bearman,Oliver Bearman,2,MEDIUM,29,,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,bortoleto,Gabriel Bortoleto,1,HARD,1,26,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,bortoleto,Gabriel Bortoleto,2,MEDIUM,27,,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,colapinto,Franco Colapinto,1,MEDIUM,1,16,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,colapinto,Franco Colapinto,2,HARD,17,,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,gasly,Pierre Gasly,1,HARD,1,35,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,gasly,Pierre Gasly,2,MEDIUM,36,,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,hadjar,Isack Hadjar,1,MEDIUM,1,29,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,hadjar,Isack Hadjar,2,HARD,30,,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,hamilton,Lewis Hamilton,1,HARD,1,36,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,hamilton,Lewis Hamilton,2,MEDIUM,37,,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,hulkenberg,Nico Hülkenberg,1,HARD,1,36,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,hulkenberg,Nico Hülkenberg,2,MEDIUM,37,,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,lawson,Liam Lawson,1,MEDIUM,1,20,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,lawson,Liam Lawson,2,HARD,21,,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,leclerc,Charles Leclerc,1,MEDIUM,1,19,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,leclerc,Charles Leclerc,2,HARD,20,,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,max_verstappen,Max Verstappen,1,HARD,1,40,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,max_verstappen,Max Verstappen,2,MEDIUM,41,,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,norris,Lando Norris,1,MEDIUM,1,37,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,norris,Lando Norris,2,HARD,38,,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,ocon,Esteban Ocon,1,HARD,1,1,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,ocon,Esteban Ocon,2,MEDIUM,2,2,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,ocon,Esteban Ocon,3,HARD,3,,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,piastri,Oscar Piastri,1,MEDIUM,1,,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,russell,George Russell,1,HARD,1,39,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,russell,George Russell,2,MEDIUM,40,,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,sainz,Carlos Sainz,1,MEDIUM,1,27,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,sainz,Carlos Sainz,2,HARD,28,,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,stroll,Lance Stroll,1,MEDIUM,1,37,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,stroll,Lance Stroll,2,HARD,38,,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,tsunoda,Yuki Tsunoda,1,HARD,1,38,,https://www.formuradar.com
+2025,17,Azerbaijan Grand Prix,tsunoda,Yuki Tsunoda,2,MEDIUM,39,,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,albon,Alexander Albon,1,MEDIUM,1,42,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,albon,Alexander Albon,2,SOFT,43,,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,alonso,Fernando Alonso,1,SOFT,1,27,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,alonso,Fernando Alonso,2,MEDIUM,28,,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,antonelli,Andrea Kimi Antonelli,1,MEDIUM,1,25,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,antonelli,Andrea Kimi Antonelli,2,HARD,26,,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,bearman,Oliver Bearman,1,MEDIUM,1,23,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,bearman,Oliver Bearman,2,HARD,24,,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,bortoleto,Gabriel Bortoleto,1,MEDIUM,1,13,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,bortoleto,Gabriel Bortoleto,2,HARD,14,,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,colapinto,Franco Colapinto,1,SOFT,1,14,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,colapinto,Franco Colapinto,2,MEDIUM,15,,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,gasly,Pierre Gasly,1,MEDIUM,1,24,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,gasly,Pierre Gasly,2,HARD,25,51,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,gasly,Pierre Gasly,3,SOFT,52,,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,hadjar,Isack Hadjar,1,SOFT,1,20,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,hadjar,Isack Hadjar,2,HARD,21,,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,hamilton,Lewis Hamilton,1,MEDIUM,1,24,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,hamilton,Lewis Hamilton,2,HARD,25,46,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,hamilton,Lewis Hamilton,3,SOFT,47,,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,hulkenberg,Nico Hülkenberg,1,MEDIUM,1,25,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,hulkenberg,Nico Hülkenberg,2,HARD,26,44,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,hulkenberg,Nico Hülkenberg,3,SOFT,45,,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,lawson,Liam Lawson,1,MEDIUM,1,48,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,lawson,Liam Lawson,2,SOFT,49,,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,leclerc,Charles Leclerc,1,MEDIUM,1,21,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,leclerc,Charles Leclerc,2,HARD,22,,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,max_verstappen,Max Verstappen,1,SOFT,1,19,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,max_verstappen,Max Verstappen,2,HARD,20,,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,norris,Lando Norris,1,MEDIUM,1,26,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,norris,Lando Norris,2,HARD,27,,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,ocon,Esteban Ocon,1,MEDIUM,1,30,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,ocon,Esteban Ocon,2,HARD,31,,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,piastri,Oscar Piastri,1,MEDIUM,1,27,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,piastri,Oscar Piastri,2,HARD,28,,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,russell,George Russell,1,MEDIUM,1,25,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,russell,George Russell,2,HARD,26,,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,sainz,Carlos Sainz,1,MEDIUM,1,50,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,sainz,Carlos Sainz,2,SOFT,51,,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,stroll,Lance Stroll,1,SOFT,1,38,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,stroll,Lance Stroll,2,MEDIUM,39,,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,tsunoda,Yuki Tsunoda,1,SOFT,1,13,,https://www.formuradar.com
+2025,18,Singapore Grand Prix,tsunoda,Yuki Tsunoda,2,HARD,14,,,https://www.formuradar.com
+2025,19,United States Grand Prix,albon,Alexander Albon,1,HARD,1,7,,https://www.formuradar.com
+2025,19,United States Grand Prix,albon,Alexander Albon,2,MEDIUM,8,36,,https://www.formuradar.com
+2025,19,United States Grand Prix,albon,Alexander Albon,3,SOFT,37,,,https://www.formuradar.com
+2025,19,United States Grand Prix,alonso,Fernando Alonso,1,MEDIUM,1,30,,https://www.formuradar.com
+2025,19,United States Grand Prix,alonso,Fernando Alonso,2,SOFT,31,,,https://www.formuradar.com
+2025,19,United States Grand Prix,antonelli,Andrea Kimi Antonelli,1,MEDIUM,1,31,,https://www.formuradar.com
+2025,19,United States Grand Prix,antonelli,Andrea Kimi Antonelli,2,SOFT,32,,,https://www.formuradar.com
+2025,19,United States Grand Prix,bearman,Oliver Bearman,1,MEDIUM,1,30,,https://www.formuradar.com
+2025,19,United States Grand Prix,bearman,Oliver Bearman,2,SOFT,31,,,https://www.formuradar.com
+2025,19,United States Grand Prix,bortoleto,Gabriel Bortoleto,1,SOFT,1,14,,https://www.formuradar.com
+2025,19,United States Grand Prix,bortoleto,Gabriel Bortoleto,2,MEDIUM,15,36,,https://www.formuradar.com
+2025,19,United States Grand Prix,bortoleto,Gabriel Bortoleto,3,SOFT,37,,,https://www.formuradar.com
+2025,19,United States Grand Prix,colapinto,Franco Colapinto,1,MEDIUM,1,32,,https://www.formuradar.com
+2025,19,United States Grand Prix,colapinto,Franco Colapinto,2,SOFT,33,,,https://www.formuradar.com
+2025,19,United States Grand Prix,gasly,Pierre Gasly,1,MEDIUM,1,27,,https://www.formuradar.com
+2025,19,United States Grand Prix,gasly,Pierre Gasly,2,SOFT,28,,,https://www.formuradar.com
+2025,19,United States Grand Prix,hadjar,Isack Hadjar,1,HARD,1,28,,https://www.formuradar.com
+2025,19,United States Grand Prix,hadjar,Isack Hadjar,2,SOFT,29,,,https://www.formuradar.com
+2025,19,United States Grand Prix,hamilton,Lewis Hamilton,1,MEDIUM,1,31,,https://www.formuradar.com
+2025,19,United States Grand Prix,hamilton,Lewis Hamilton,2,SOFT,32,,,https://www.formuradar.com
+2025,19,United States Grand Prix,hulkenberg,Nico Hülkenberg,1,MEDIUM,1,33,,https://www.formuradar.com
+2025,19,United States Grand Prix,hulkenberg,Nico Hülkenberg,2,SOFT,34,,,https://www.formuradar.com
+2025,19,United States Grand Prix,lawson,Liam Lawson,1,MEDIUM,1,30,,https://www.formuradar.com
+2025,19,United States Grand Prix,lawson,Liam Lawson,2,SOFT,31,,,https://www.formuradar.com
+2025,19,United States Grand Prix,leclerc,Charles Leclerc,1,SOFT,1,22,,https://www.formuradar.com
+2025,19,United States Grand Prix,leclerc,Charles Leclerc,2,MEDIUM,23,,,https://www.formuradar.com
+2025,19,United States Grand Prix,max_verstappen,Max Verstappen,1,MEDIUM,1,33,,https://www.formuradar.com
+2025,19,United States Grand Prix,max_verstappen,Max Verstappen,2,SOFT,34,,,https://www.formuradar.com
+2025,19,United States Grand Prix,norris,Lando Norris,1,MEDIUM,1,32,,https://www.formuradar.com
+2025,19,United States Grand Prix,norris,Lando Norris,2,SOFT,33,,,https://www.formuradar.com
+2025,19,United States Grand Prix,ocon,Esteban Ocon,1,HARD,1,24,,https://www.formuradar.com
+2025,19,United States Grand Prix,ocon,Esteban Ocon,2,MEDIUM,25,,,https://www.formuradar.com
+2025,19,United States Grand Prix,piastri,Oscar Piastri,1,MEDIUM,1,30,,https://www.formuradar.com
+2025,19,United States Grand Prix,piastri,Oscar Piastri,2,SOFT,31,,,https://www.formuradar.com
+2025,19,United States Grand Prix,russell,George Russell,1,MEDIUM,1,33,,https://www.formuradar.com
+2025,19,United States Grand Prix,russell,George Russell,2,SOFT,34,,,https://www.formuradar.com
+2025,19,United States Grand Prix,sainz,Carlos Sainz,1,MEDIUM,1,,,https://www.formuradar.com
+2025,19,United States Grand Prix,stroll,Lance Stroll,1,SOFT,1,28,,https://www.formuradar.com
+2025,19,United States Grand Prix,stroll,Lance Stroll,2,MEDIUM,29,,,https://www.formuradar.com
+2025,19,United States Grand Prix,tsunoda,Yuki Tsunoda,1,MEDIUM,1,29,,https://www.formuradar.com
+2025,19,United States Grand Prix,tsunoda,Yuki Tsunoda,2,SOFT,30,,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,albon,Alexander Albon,1,HARD,1,41,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,albon,Alexander Albon,2,SOFT,42,,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,alonso,Fernando Alonso,1,SOFT,1,20,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,alonso,Fernando Alonso,2,MEDIUM,21,,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,antonelli,Andrea Kimi Antonelli,1,SOFT,1,22,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,antonelli,Andrea Kimi Antonelli,2,MEDIUM,23,47,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,antonelli,Andrea Kimi Antonelli,3,SOFT,48,,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,bearman,Oliver Bearman,1,SOFT,1,24,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,bearman,Oliver Bearman,2,MEDIUM,25,48,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,bearman,Oliver Bearman,3,SOFT,49,,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,bortoleto,Gabriel Bortoleto,1,MEDIUM,1,37,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,bortoleto,Gabriel Bortoleto,2,SOFT,38,,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,colapinto,Franco Colapinto,1,HARD,1,48,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,colapinto,Franco Colapinto,2,SOFT,49,,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,gasly,Pierre Gasly,1,MEDIUM,1,33,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,gasly,Pierre Gasly,2,SOFT,34,,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,hadjar,Isack Hadjar,1,MEDIUM,1,34,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,hadjar,Isack Hadjar,2,SOFT,35,,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,hamilton,Lewis Hamilton,1,SOFT,1,23,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,hamilton,Lewis Hamilton,2,MEDIUM,24,47,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,hamilton,Lewis Hamilton,3,SOFT,48,,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,hulkenberg,Nico Hülkenberg,1,SOFT,1,,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,lawson,Liam Lawson,1,SOFT,1,2,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,lawson,Liam Lawson,2,HARD,3,,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,leclerc,Charles Leclerc,1,SOFT,1,31,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,leclerc,Charles Leclerc,2,MEDIUM,32,,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,max_verstappen,Max Verstappen,1,MEDIUM,1,37,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,max_verstappen,Max Verstappen,2,SOFT,38,,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,norris,Lando Norris,1,SOFT,1,34,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,norris,Lando Norris,2,MEDIUM,35,,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,ocon,Esteban Ocon,1,SOFT,1,27,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,ocon,Esteban Ocon,2,MEDIUM,28,,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,piastri,Oscar Piastri,1,SOFT,1,24,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,piastri,Oscar Piastri,2,MEDIUM,25,47,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,piastri,Oscar Piastri,3,SOFT,48,,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,russell,George Russell,1,SOFT,1,25,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,russell,George Russell,2,MEDIUM,26,48,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,russell,George Russell,3,SOFT,49,,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,sainz,Carlos Sainz,1,MEDIUM,1,17,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,sainz,Carlos Sainz,2,SOFT,18,,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,stroll,Lance Stroll,1,SOFT,1,26,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,stroll,Lance Stroll,2,MEDIUM,27,43,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,stroll,Lance Stroll,3,SOFT,44,,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,tsunoda,Yuki Tsunoda,1,MEDIUM,1,36,,https://www.formuradar.com
+2025,20,Mexico City Grand Prix,tsunoda,Yuki Tsunoda,2,SOFT,37,,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,albon,Alexander Albon,1,MEDIUM,1,35,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,albon,Alexander Albon,2,SOFT,36,55,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,albon,Alexander Albon,3,MEDIUM,56,,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,alonso,Fernando Alonso,1,HARD,1,28,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,alonso,Fernando Alonso,2,MEDIUM,29,,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,antonelli,Andrea Kimi Antonelli,1,SOFT,1,21,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,antonelli,Andrea Kimi Antonelli,2,MEDIUM,22,,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,bearman,Oliver Bearman,1,SOFT,1,17,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,bearman,Oliver Bearman,2,MEDIUM,18,,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,bortoleto,Gabriel Bortoleto,1,SOFT,1,,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,colapinto,Franco Colapinto,1,MEDIUM,1,29,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,colapinto,Franco Colapinto,2,SOFT,30,43,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,colapinto,Franco Colapinto,3,MEDIUM,44,,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,gasly,Pierre Gasly,1,SOFT,1,18,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,gasly,Pierre Gasly,2,MEDIUM,19,,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,hadjar,Isack Hadjar,1,SOFT,1,18,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,hadjar,Isack Hadjar,2,MEDIUM,19,,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,hamilton,Lewis Hamilton,1,SOFT,1,2,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,hamilton,Lewis Hamilton,2,HARD,3,14,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,hamilton,Lewis Hamilton,3,MEDIUM,15,,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,hulkenberg,Nico Hülkenberg,1,MEDIUM,1,36,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,hulkenberg,Nico Hülkenberg,2,SOFT,37,,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,lawson,Liam Lawson,1,SOFT,1,19,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,lawson,Liam Lawson,2,MEDIUM,20,,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,leclerc,Charles Leclerc,1,MEDIUM,1,,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,max_verstappen,Max Verstappen,1,HARD,1,7,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,max_verstappen,Max Verstappen,2,MEDIUM,8,54,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,max_verstappen,Max Verstappen,3,SOFT,55,,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,norris,Lando Norris,1,MEDIUM,1,30,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,norris,Lando Norris,2,SOFT,31,50,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,norris,Lando Norris,3,MEDIUM,51,,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,ocon,Esteban Ocon,1,HARD,1,8,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,ocon,Esteban Ocon,2,MEDIUM,9,,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,piastri,Oscar Piastri,1,MEDIUM,1,38,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,piastri,Oscar Piastri,2,SOFT,39,51,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,piastri,Oscar Piastri,3,MEDIUM,52,,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,russell,George Russell,1,MEDIUM,1,34,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,russell,George Russell,2,SOFT,35,48,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,russell,George Russell,3,MEDIUM,49,,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,sainz,Carlos Sainz,1,SOFT,1,17,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,sainz,Carlos Sainz,2,MEDIUM,18,,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,stroll,Lance Stroll,1,HARD,1,29,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,stroll,Lance Stroll,2,MEDIUM,30,,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,tsunoda,Yuki Tsunoda,1,HARD,1,2,,https://www.formuradar.com
+2025,21,São Paulo Grand Prix,tsunoda,Yuki Tsunoda,2,MEDIUM,3,,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,albon,Alexander Albon,1,HARD,1,13,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,albon,Alexander Albon,2,MEDIUM,14,14,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,albon,Alexander Albon,3,HARD,15,34,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,albon,Alexander Albon,4,MEDIUM,35,,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,alonso,Fernando Alonso,1,MEDIUM,1,16,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,alonso,Fernando Alonso,2,HARD,17,,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,antonelli,Andrea Kimi Antonelli,1,SOFT,1,2,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,antonelli,Andrea Kimi Antonelli,2,HARD,3,,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,bearman,Oliver Bearman,1,MEDIUM,1,17,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,bearman,Oliver Bearman,2,HARD,18,,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,bortoleto,Gabriel Bortoleto,1,HARD,1,1,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,bortoleto,Gabriel Bortoleto,2,MEDIUM,2,,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,colapinto,Franco Colapinto,1,HARD,1,25,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,colapinto,Franco Colapinto,2,MEDIUM,26,,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,gasly,Pierre Gasly,1,MEDIUM,1,2,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,gasly,Pierre Gasly,2,HARD,3,,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,hadjar,Isack Hadjar,1,MEDIUM,1,20,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,hadjar,Isack Hadjar,2,HARD,21,,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,hamilton,Lewis Hamilton,1,HARD,1,29,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,hamilton,Lewis Hamilton,2,MEDIUM,30,,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,hulkenberg,Nico Hülkenberg,1,HARD,1,30,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,hulkenberg,Nico Hülkenberg,2,MEDIUM,31,,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,lawson,Liam Lawson,1,MEDIUM,1,2,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,lawson,Liam Lawson,2,HARD,3,,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,leclerc,Charles Leclerc,1,MEDIUM,1,24,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,leclerc,Charles Leclerc,2,HARD,25,,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,max_verstappen,Max Verstappen,1,MEDIUM,1,25,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,max_verstappen,Max Verstappen,2,HARD,26,,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,norris,Lando Norris,1,MEDIUM,1,22,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,norris,Lando Norris,2,HARD,23,,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,ocon,Esteban Ocon,1,MEDIUM,1,27,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,ocon,Esteban Ocon,2,HARD,28,,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,piastri,Oscar Piastri,1,MEDIUM,1,21,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,piastri,Oscar Piastri,2,HARD,22,,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,russell,George Russell,1,MEDIUM,1,17,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,russell,George Russell,2,HARD,18,,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,sainz,Carlos Sainz,1,MEDIUM,1,22,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,sainz,Carlos Sainz,2,HARD,23,,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,stroll,Lance Stroll,1,MEDIUM,1,,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,tsunoda,Yuki Tsunoda,1,MEDIUM,1,1,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,tsunoda,Yuki Tsunoda,2,HARD,2,27,,https://www.formuradar.com
+2025,22,Las Vegas Grand Prix,tsunoda,Yuki Tsunoda,3,MEDIUM,28,,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,albon,Alexander Albon,1,HARD,1,7,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,albon,Alexander Albon,2,MEDIUM,8,,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,alonso,Fernando Alonso,1,MEDIUM,1,32,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,alonso,Fernando Alonso,2,HARD,33,,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,antonelli,Andrea Kimi Antonelli,1,MEDIUM,1,32,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,antonelli,Andrea Kimi Antonelli,2,HARD,33,,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,bearman,Oliver Bearman,1,MEDIUM,1,32,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,bearman,Oliver Bearman,2,HARD,33,,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,bortoleto,Gabriel Bortoleto,1,MEDIUM,1,32,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,bortoleto,Gabriel Bortoleto,2,SOFT,33,,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,colapinto,Franco Colapinto,1,HARD,1,7,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,colapinto,Franco Colapinto,2,MEDIUM,8,,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,gasly,Pierre Gasly,1,MEDIUM,1,7,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,gasly,Pierre Gasly,2,HARD,8,32,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,gasly,Pierre Gasly,3,MEDIUM,33,,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,hadjar,Isack Hadjar,1,MEDIUM,1,32,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,hadjar,Isack Hadjar,2,HARD,33,,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,hamilton,Lewis Hamilton,1,SOFT,1,7,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,hamilton,Lewis Hamilton,2,MEDIUM,8,,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,hulkenberg,Nico Hülkenberg,1,SOFT,1,,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,lawson,Liam Lawson,1,MEDIUM,1,32,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,lawson,Liam Lawson,2,HARD,33,,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,leclerc,Charles Leclerc,1,MEDIUM,1,32,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,leclerc,Charles Leclerc,2,HARD,33,,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,max_verstappen,Max Verstappen,1,MEDIUM,1,32,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,max_verstappen,Max Verstappen,2,HARD,33,,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,norris,Lando Norris,1,MEDIUM,1,44,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,norris,Lando Norris,2,HARD,45,,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,ocon,Esteban Ocon,1,MEDIUM,1,8,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,ocon,Esteban Ocon,2,HARD,9,9,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,ocon,Esteban Ocon,3,MEDIUM,10,34,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,ocon,Esteban Ocon,4,HARD,35,,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,piastri,Oscar Piastri,1,MEDIUM,1,42,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,piastri,Oscar Piastri,2,HARD,43,,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,russell,George Russell,1,MEDIUM,1,32,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,russell,George Russell,2,HARD,33,,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,sainz,Carlos Sainz,1,MEDIUM,1,32,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,sainz,Carlos Sainz,2,HARD,33,,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,stroll,Lance Stroll,1,MEDIUM,1,49,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,stroll,Lance Stroll,2,SOFT,50,,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,tsunoda,Yuki Tsunoda,1,MEDIUM,1,32,,https://www.formuradar.com
+2025,23,Qatar Grand Prix,tsunoda,Yuki Tsunoda,2,HARD,33,,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,albon,Alexander Albon,1,SOFT,1,8,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,albon,Alexander Albon,2,HARD,9,33,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,albon,Alexander Albon,3,MEDIUM,34,,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,alonso,Fernando Alonso,1,MEDIUM,1,16,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,alonso,Fernando Alonso,2,HARD,17,,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,antonelli,Andrea Kimi Antonelli,1,HARD,1,32,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,antonelli,Andrea Kimi Antonelli,2,MEDIUM,33,,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,bearman,Oliver Bearman,1,MEDIUM,1,14,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,bearman,Oliver Bearman,2,HARD,15,,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,bortoleto,Gabriel Bortoleto,1,MEDIUM,1,15,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,bortoleto,Gabriel Bortoleto,2,HARD,16,,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,colapinto,Franco Colapinto,1,MEDIUM,1,15,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,colapinto,Franco Colapinto,2,HARD,16,40,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,colapinto,Franco Colapinto,3,MEDIUM,41,,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,gasly,Pierre Gasly,1,MEDIUM,1,13,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,gasly,Pierre Gasly,2,HARD,14,40,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,gasly,Pierre Gasly,3,MEDIUM,41,,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,hadjar,Isack Hadjar,1,MEDIUM,1,14,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,hadjar,Isack Hadjar,2,HARD,15,,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,hamilton,Lewis Hamilton,1,SOFT,1,8,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,hamilton,Lewis Hamilton,2,HARD,9,31,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,hamilton,Lewis Hamilton,3,MEDIUM,32,,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,hulkenberg,Nico Hülkenberg,1,SOFT,1,7,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,hulkenberg,Nico Hülkenberg,2,HARD,8,42,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,hulkenberg,Nico Hülkenberg,3,MEDIUM,43,,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,lawson,Liam Lawson,1,MEDIUM,1,21,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,lawson,Liam Lawson,2,HARD,22,,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,leclerc,Charles Leclerc,1,MEDIUM,1,16,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,leclerc,Charles Leclerc,2,HARD,17,39,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,leclerc,Charles Leclerc,3,MEDIUM,40,,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,max_verstappen,Max Verstappen,1,MEDIUM,1,23,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,max_verstappen,Max Verstappen,2,HARD,24,,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,norris,Lando Norris,1,MEDIUM,1,16,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,norris,Lando Norris,2,HARD,17,,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,ocon,Esteban Ocon,1,MEDIUM,1,19,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,ocon,Esteban Ocon,2,HARD,20,,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,piastri,Oscar Piastri,1,HARD,1,41,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,piastri,Oscar Piastri,2,MEDIUM,42,,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,russell,George Russell,1,MEDIUM,1,14,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,russell,George Russell,2,HARD,15,,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,sainz,Carlos Sainz,1,MEDIUM,1,18,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,sainz,Carlos Sainz,2,HARD,19,,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,stroll,Lance Stroll,1,HARD,1,42,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,stroll,Lance Stroll,2,MEDIUM,43,,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,tsunoda,Yuki Tsunoda,1,HARD,1,32,,https://www.formuradar.com
+2025,24,Abu Dhabi Grand Prix,tsunoda,Yuki Tsunoda,2,MEDIUM,33,,,https://www.formuradar.com

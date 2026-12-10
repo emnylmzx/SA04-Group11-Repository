@@ -1,0 +1,441 @@
+season,round,event,date,driver_id,driver,constructor,grid,position,points,status,time_ms,source
+2023,1,Bahrain Grand Prix,2023-03-05,max_verstappen,Max Verstappen,Red Bull,1,1,25.0,Finished,5636736,https://www.formuradar.com
+2023,1,Bahrain Grand Prix,2023-03-05,perez,Sergio Pérez,Red Bull,2,2,18.0,Finished,5648723,https://www.formuradar.com
+2023,1,Bahrain Grand Prix,2023-03-05,alonso,Fernando Alonso,Aston Martin,5,3,15.0,Finished,5675373,https://www.formuradar.com
+2023,1,Bahrain Grand Prix,2023-03-05,sainz,Carlos Sainz,Ferrari,4,4,12.0,Finished,5684788,https://www.formuradar.com
+2023,1,Bahrain Grand Prix,2023-03-05,hamilton,Lewis Hamilton,Mercedes,7,5,10.0,Finished,5687713,https://www.formuradar.com
+2023,1,Bahrain Grand Prix,2023-03-05,stroll,Lance Stroll,Aston Martin,8,6,8.0,Finished,5691238,https://www.formuradar.com
+2023,1,Bahrain Grand Prix,2023-03-05,russell,George Russell,Mercedes,6,7,6.0,Finished,5692609,https://www.formuradar.com
+2023,1,Bahrain Grand Prix,2023-03-05,bottas,Valtteri Bottas,Alfa Romeo,12,8,4.0,Finished,5709383,https://www.formuradar.com
+2023,1,Bahrain Grand Prix,2023-03-05,gasly,Pierre Gasly,Alpine F1 Team,20,9,2.0,Finished,5710489,https://www.formuradar.com
+2023,1,Bahrain Grand Prix,2023-03-05,albon,Alexander Albon,Williams,15,10,1.0,Finished,5726510,https://www.formuradar.com
+2023,1,Bahrain Grand Prix,2023-03-05,tsunoda,Yuki Tsunoda,AlphaTauri,14,11,0.0,Finished,5727606,https://www.formuradar.com
+2023,1,Bahrain Grand Prix,2023-03-05,sargeant,Logan Sargeant,Williams,16,12,0.0,Lapped,5637872,https://www.formuradar.com
+2023,1,Bahrain Grand Prix,2023-03-05,kevin_magnussen,Kevin Magnussen,Haas F1 Team,17,13,0.0,Lapped,5653493,https://www.formuradar.com
+2023,1,Bahrain Grand Prix,2023-03-05,de_vries,Nyck de Vries,AlphaTauri,19,14,0.0,Lapped,5659259,https://www.formuradar.com
+2023,1,Bahrain Grand Prix,2023-03-05,hulkenberg,Nico Hülkenberg,Haas F1 Team,10,15,0.0,Lapped,5675647,https://www.formuradar.com
+2023,1,Bahrain Grand Prix,2023-03-05,zhou,Guanyu Zhou,Alfa Romeo,13,16,0.0,Lapped,5676385,https://www.formuradar.com
+2023,1,Bahrain Grand Prix,2023-03-05,norris,Lando Norris,McLaren,11,17,0.0,Lapped,5643372,https://www.formuradar.com
+2023,1,Bahrain Grand Prix,2023-03-05,ocon,Esteban Ocon,Alpine F1 Team,9,18,0.0,Retired,,https://www.formuradar.com
+2023,1,Bahrain Grand Prix,2023-03-05,leclerc,Charles Leclerc,Ferrari,3,19,0.0,Retired,,https://www.formuradar.com
+2023,1,Bahrain Grand Prix,2023-03-05,piastri,Oscar Piastri,McLaren,18,20,0.0,Retired,,https://www.formuradar.com
+2023,2,Saudi Arabian Grand Prix,2023-03-19,perez,Sergio Pérez,Red Bull,1,1,25.0,Finished,4874894,https://www.formuradar.com
+2023,2,Saudi Arabian Grand Prix,2023-03-19,max_verstappen,Max Verstappen,Red Bull,15,2,19.0,Finished,4880249,https://www.formuradar.com
+2023,2,Saudi Arabian Grand Prix,2023-03-19,alonso,Fernando Alonso,Aston Martin,2,3,15.0,Finished,4895622,https://www.formuradar.com
+2023,2,Saudi Arabian Grand Prix,2023-03-19,russell,George Russell,Mercedes,3,4,12.0,Finished,4900760,https://www.formuradar.com
+2023,2,Saudi Arabian Grand Prix,2023-03-19,hamilton,Lewis Hamilton,Mercedes,7,5,10.0,Finished,4905959,https://www.formuradar.com
+2023,2,Saudi Arabian Grand Prix,2023-03-19,sainz,Carlos Sainz,Ferrari,4,6,8.0,Finished,4910770,https://www.formuradar.com
+2023,2,Saudi Arabian Grand Prix,2023-03-19,leclerc,Charles Leclerc,Ferrari,12,7,6.0,Finished,4918056,https://www.formuradar.com
+2023,2,Saudi Arabian Grand Prix,2023-03-19,ocon,Esteban Ocon,Alpine F1 Team,6,8,4.0,Finished,4927726,https://www.formuradar.com
+2023,2,Saudi Arabian Grand Prix,2023-03-19,gasly,Pierre Gasly,Alpine F1 Team,9,9,2.0,Finished,4929641,https://www.formuradar.com
+2023,2,Saudi Arabian Grand Prix,2023-03-19,kevin_magnussen,Kevin Magnussen,Haas F1 Team,13,10,1.0,Finished,4939720,https://www.formuradar.com
+2023,2,Saudi Arabian Grand Prix,2023-03-19,tsunoda,Yuki Tsunoda,AlphaTauri,16,11,0.0,Finished,4942388,https://www.formuradar.com
+2023,2,Saudi Arabian Grand Prix,2023-03-19,hulkenberg,Nico Hülkenberg,Haas F1 Team,10,12,0.0,Finished,4945482,https://www.formuradar.com
+2023,2,Saudi Arabian Grand Prix,2023-03-19,zhou,Guanyu Zhou,Alfa Romeo,11,13,0.0,Finished,4950954,https://www.formuradar.com
+2023,2,Saudi Arabian Grand Prix,2023-03-19,de_vries,Nyck de Vries,AlphaTauri,18,14,0.0,Finished,4952372,https://www.formuradar.com
+2023,2,Saudi Arabian Grand Prix,2023-03-19,piastri,Oscar Piastri,McLaren,8,15,0.0,Finished,4959915,https://www.formuradar.com
+2023,2,Saudi Arabian Grand Prix,2023-03-19,sargeant,Logan Sargeant,Williams,20,16,0.0,Finished,4961187,https://www.formuradar.com
+2023,2,Saudi Arabian Grand Prix,2023-03-19,norris,Lando Norris,McLaren,19,17,0.0,Finished,4961339,https://www.formuradar.com
+2023,2,Saudi Arabian Grand Prix,2023-03-19,bottas,Valtteri Bottas,Alfa Romeo,14,18,0.0,Lapped,4904478,https://www.formuradar.com
+2023,2,Saudi Arabian Grand Prix,2023-03-19,albon,Alexander Albon,Williams,17,19,0.0,Retired,,https://www.formuradar.com
+2023,2,Saudi Arabian Grand Prix,2023-03-19,stroll,Lance Stroll,Aston Martin,5,20,0.0,Retired,,https://www.formuradar.com
+2023,3,Australian Grand Prix,2023-04-02,max_verstappen,Max Verstappen,Red Bull,1,1,25.0,Finished,9158371,https://www.formuradar.com
+2023,3,Australian Grand Prix,2023-04-02,hamilton,Lewis Hamilton,Mercedes,3,2,18.0,Finished,9158550,https://www.formuradar.com
+2023,3,Australian Grand Prix,2023-04-02,alonso,Fernando Alonso,Aston Martin,4,3,15.0,Finished,9159140,https://www.formuradar.com
+2023,3,Australian Grand Prix,2023-04-02,stroll,Lance Stroll,Aston Martin,6,4,12.0,Finished,9161453,https://www.formuradar.com
+2023,3,Australian Grand Prix,2023-04-02,perez,Sergio Pérez,Red Bull,20,5,11.0,Finished,9161691,https://www.formuradar.com
+2023,3,Australian Grand Prix,2023-04-02,norris,Lando Norris,McLaren,13,6,8.0,Finished,9162072,https://www.formuradar.com
+2023,3,Australian Grand Prix,2023-04-02,hulkenberg,Nico Hülkenberg,Haas F1 Team,10,7,6.0,Finished,9163310,https://www.formuradar.com
+2023,3,Australian Grand Prix,2023-04-02,piastri,Oscar Piastri,McLaren,16,8,4.0,Finished,9163753,https://www.formuradar.com
+2023,3,Australian Grand Prix,2023-04-02,zhou,Guanyu Zhou,Alfa Romeo,17,9,2.0,Finished,9164084,https://www.formuradar.com
+2023,3,Australian Grand Prix,2023-04-02,tsunoda,Yuki Tsunoda,AlphaTauri,12,10,1.0,Finished,9164423,https://www.formuradar.com
+2023,3,Australian Grand Prix,2023-04-02,bottas,Valtteri Bottas,Alfa Romeo,19,11,0.0,Finished,9164884,https://www.formuradar.com
+2023,3,Australian Grand Prix,2023-04-02,sainz,Carlos Sainz,Ferrari,5,12,0.0,Finished,9164965,https://www.formuradar.com
+2023,3,Australian Grand Prix,2023-04-02,gasly,Pierre Gasly,Alpine F1 Team,9,13,0.0,Retired,7003407,https://www.formuradar.com
+2023,3,Australian Grand Prix,2023-04-02,ocon,Esteban Ocon,Alpine F1 Team,11,14,0.0,Retired,7004780,https://www.formuradar.com
+2023,3,Australian Grand Prix,2023-04-02,de_vries,Nyck de Vries,AlphaTauri,15,15,0.0,Retired,7005713,https://www.formuradar.com
+2023,3,Australian Grand Prix,2023-04-02,sargeant,Logan Sargeant,Williams,18,16,0.0,Retired,7005930,https://www.formuradar.com
+2023,3,Australian Grand Prix,2023-04-02,kevin_magnussen,Kevin Magnussen,Haas F1 Team,14,17,0.0,Retired,5634610,https://www.formuradar.com
+2023,3,Australian Grand Prix,2023-04-02,russell,George Russell,Mercedes,2,18,0.0,Retired,,https://www.formuradar.com
+2023,3,Australian Grand Prix,2023-04-02,albon,Alexander Albon,Williams,8,19,0.0,Retired,,https://www.formuradar.com
+2023,3,Australian Grand Prix,2023-04-02,leclerc,Charles Leclerc,Ferrari,7,20,0.0,Retired,,https://www.formuradar.com
+2023,4,Azerbaijan Grand Prix,2023-04-30,perez,Sergio Pérez,Red Bull,3,1,25.0,Finished,5562436,https://www.formuradar.com
+2023,4,Azerbaijan Grand Prix,2023-04-30,max_verstappen,Max Verstappen,Red Bull,2,2,18.0,Finished,5564573,https://www.formuradar.com
+2023,4,Azerbaijan Grand Prix,2023-04-30,leclerc,Charles Leclerc,Ferrari,1,3,15.0,Finished,5583653,https://www.formuradar.com
+2023,4,Azerbaijan Grand Prix,2023-04-30,alonso,Fernando Alonso,Aston Martin,6,4,12.0,Finished,5584460,https://www.formuradar.com
+2023,4,Azerbaijan Grand Prix,2023-04-30,sainz,Carlos Sainz,Ferrari,4,5,10.0,Finished,5607927,https://www.formuradar.com
+2023,4,Azerbaijan Grand Prix,2023-04-30,hamilton,Lewis Hamilton,Mercedes,5,6,8.0,Finished,5608581,https://www.formuradar.com
+2023,4,Azerbaijan Grand Prix,2023-04-30,stroll,Lance Stroll,Aston Martin,9,7,6.0,Finished,5614053,https://www.formuradar.com
+2023,4,Azerbaijan Grand Prix,2023-04-30,russell,George Russell,Mercedes,11,8,5.0,Finished,5636676,https://www.formuradar.com
+2023,4,Azerbaijan Grand Prix,2023-04-30,norris,Lando Norris,McLaren,7,9,2.0,Finished,5642812,https://www.formuradar.com
+2023,4,Azerbaijan Grand Prix,2023-04-30,tsunoda,Yuki Tsunoda,AlphaTauri,8,10,1.0,Finished,5646298,https://www.formuradar.com
+2023,4,Azerbaijan Grand Prix,2023-04-30,piastri,Oscar Piastri,McLaren,10,11,0.0,Finished,5648937,https://www.formuradar.com
+2023,4,Azerbaijan Grand Prix,2023-04-30,albon,Alexander Albon,Williams,12,12,0.0,Finished,5651059,https://www.formuradar.com
+2023,4,Azerbaijan Grand Prix,2023-04-30,kevin_magnussen,Kevin Magnussen,Haas F1 Team,16,13,0.0,Finished,5652165,https://www.formuradar.com
+2023,4,Azerbaijan Grand Prix,2023-04-30,gasly,Pierre Gasly,Alpine F1 Team,17,14,0.0,Finished,5653768,https://www.formuradar.com
+2023,4,Azerbaijan Grand Prix,2023-04-30,ocon,Esteban Ocon,Alpine F1 Team,19,15,0.0,Finished,5660230,https://www.formuradar.com
+2023,4,Azerbaijan Grand Prix,2023-04-30,sargeant,Logan Sargeant,Williams,14,16,0.0,Finished,5663379,https://www.formuradar.com
+2023,4,Azerbaijan Grand Prix,2023-04-30,hulkenberg,Nico Hülkenberg,Haas F1 Team,20,17,0.0,Lapped,5572373,https://www.formuradar.com
+2023,4,Azerbaijan Grand Prix,2023-04-30,bottas,Valtteri Bottas,Alfa Romeo,13,18,0.0,Lapped,5581534,https://www.formuradar.com
+2023,4,Azerbaijan Grand Prix,2023-04-30,zhou,Guanyu Zhou,Alfa Romeo,15,19,0.0,Retired,,https://www.formuradar.com
+2023,4,Azerbaijan Grand Prix,2023-04-30,de_vries,Nyck de Vries,AlphaTauri,18,20,0.0,Retired,,https://www.formuradar.com
+2023,5,Miami Grand Prix,2023-05-07,max_verstappen,Max Verstappen,Red Bull,9,1,26.0,Finished,5258241,https://www.formuradar.com
+2023,5,Miami Grand Prix,2023-05-07,perez,Sergio Pérez,Red Bull,1,2,18.0,Finished,5263625,https://www.formuradar.com
+2023,5,Miami Grand Prix,2023-05-07,alonso,Fernando Alonso,Aston Martin,2,3,15.0,Finished,5284546,https://www.formuradar.com
+2023,5,Miami Grand Prix,2023-05-07,russell,George Russell,Mercedes,6,4,12.0,Finished,5291470,https://www.formuradar.com
+2023,5,Miami Grand Prix,2023-05-07,sainz,Carlos Sainz,Ferrari,3,5,10.0,Finished,5300752,https://www.formuradar.com
+2023,5,Miami Grand Prix,2023-05-07,hamilton,Lewis Hamilton,Mercedes,13,6,8.0,Finished,5309490,https://www.formuradar.com
+2023,5,Miami Grand Prix,2023-05-07,leclerc,Charles Leclerc,Ferrari,7,7,6.0,Finished,5311229,https://www.formuradar.com
+2023,5,Miami Grand Prix,2023-05-07,gasly,Pierre Gasly,Alpine F1 Team,5,8,4.0,Finished,5313911,https://www.formuradar.com
+2023,5,Miami Grand Prix,2023-05-07,ocon,Esteban Ocon,Alpine F1 Team,8,9,2.0,Finished,5316364,https://www.formuradar.com
+2023,5,Miami Grand Prix,2023-05-07,kevin_magnussen,Kevin Magnussen,Haas F1 Team,4,10,1.0,Finished,5321186,https://www.formuradar.com
+2023,5,Miami Grand Prix,2023-05-07,tsunoda,Yuki Tsunoda,AlphaTauri,17,11,0.0,Finished,5322550,https://www.formuradar.com
+2023,5,Miami Grand Prix,2023-05-07,stroll,Lance Stroll,Aston Martin,18,12,0.0,Finished,5322995,https://www.formuradar.com
+2023,5,Miami Grand Prix,2023-05-07,bottas,Valtteri Bottas,Alfa Romeo,10,13,0.0,Finished,5329878,https://www.formuradar.com
+2023,5,Miami Grand Prix,2023-05-07,albon,Alexander Albon,Williams,11,14,0.0,Finished,5331102,https://www.formuradar.com
+2023,5,Miami Grand Prix,2023-05-07,hulkenberg,Nico Hülkenberg,Haas F1 Team,12,15,0.0,Finished,5333191,https://www.formuradar.com
+2023,5,Miami Grand Prix,2023-05-07,zhou,Guanyu Zhou,Alfa Romeo,14,16,0.0,Finished,5336681,https://www.formuradar.com
+2023,5,Miami Grand Prix,2023-05-07,norris,Lando Norris,McLaren,16,17,0.0,Finished,5345958,https://www.formuradar.com
+2023,5,Miami Grand Prix,2023-05-07,de_vries,Nyck de Vries,AlphaTauri,15,18,0.0,Finished,5347190,https://www.formuradar.com
+2023,5,Miami Grand Prix,2023-05-07,piastri,Oscar Piastri,McLaren,19,19,0.0,Lapped,5278751,https://www.formuradar.com
+2023,5,Miami Grand Prix,2023-05-07,sargeant,Logan Sargeant,Williams,20,20,0.0,Lapped,5292629,https://www.formuradar.com
+2023,6,Monaco Grand Prix,2023-05-28,max_verstappen,Max Verstappen,Red Bull,1,1,25.0,Finished,6531980,https://www.formuradar.com
+2023,6,Monaco Grand Prix,2023-05-28,alonso,Fernando Alonso,Aston Martin,2,2,18.0,Finished,6559901,https://www.formuradar.com
+2023,6,Monaco Grand Prix,2023-05-28,ocon,Esteban Ocon,Alpine F1 Team,3,3,15.0,Finished,6568970,https://www.formuradar.com
+2023,6,Monaco Grand Prix,2023-05-28,hamilton,Lewis Hamilton,Mercedes,5,4,13.0,Finished,6571042,https://www.formuradar.com
+2023,6,Monaco Grand Prix,2023-05-28,russell,George Russell,Mercedes,8,5,10.0,Finished,6588264,https://www.formuradar.com
+2023,6,Monaco Grand Prix,2023-05-28,leclerc,Charles Leclerc,Ferrari,6,6,8.0,Finished,6593870,https://www.formuradar.com
+2023,6,Monaco Grand Prix,2023-05-28,gasly,Pierre Gasly,Alpine F1 Team,7,7,6.0,Finished,6594342,https://www.formuradar.com
+2023,6,Monaco Grand Prix,2023-05-28,sainz,Carlos Sainz,Ferrari,4,8,4.0,Finished,6595371,https://www.formuradar.com
+2023,6,Monaco Grand Prix,2023-05-28,norris,Lando Norris,McLaren,10,9,2.0,Lapped,6536041,https://www.formuradar.com
+2023,6,Monaco Grand Prix,2023-05-28,piastri,Oscar Piastri,McLaren,11,10,1.0,Lapped,6545939,https://www.formuradar.com
+2023,6,Monaco Grand Prix,2023-05-28,bottas,Valtteri Bottas,Alfa Romeo,15,11,0.0,Lapped,6560943,https://www.formuradar.com
+2023,6,Monaco Grand Prix,2023-05-28,de_vries,Nyck de Vries,AlphaTauri,12,12,0.0,Lapped,6589297,https://www.formuradar.com
+2023,6,Monaco Grand Prix,2023-05-28,zhou,Guanyu Zhou,Alfa Romeo,19,13,0.0,Lapped,6603832,https://www.formuradar.com
+2023,6,Monaco Grand Prix,2023-05-28,albon,Alexander Albon,Williams,13,14,0.0,Lapped,6611190,https://www.formuradar.com
+2023,6,Monaco Grand Prix,2023-05-28,tsunoda,Yuki Tsunoda,AlphaTauri,9,15,0.0,Lapped,6539525,https://www.formuradar.com
+2023,6,Monaco Grand Prix,2023-05-28,perez,Sergio Pérez,Red Bull,20,16,0.0,Lapped,6581004,https://www.formuradar.com
+2023,6,Monaco Grand Prix,2023-05-28,hulkenberg,Nico Hülkenberg,Haas F1 Team,18,17,0.0,Lapped,6590486,https://www.formuradar.com
+2023,6,Monaco Grand Prix,2023-05-28,sargeant,Logan Sargeant,Williams,16,18,0.0,Lapped,6609963,https://www.formuradar.com
+2023,6,Monaco Grand Prix,2023-05-28,kevin_magnussen,Kevin Magnussen,Haas F1 Team,17,19,0.0,Retired,6156799,https://www.formuradar.com
+2023,6,Monaco Grand Prix,2023-05-28,stroll,Lance Stroll,Aston Martin,14,20,0.0,Retired,,https://www.formuradar.com
+2023,7,Spanish Grand Prix,2023-06-04,max_verstappen,Max Verstappen,Red Bull,1,1,26.0,Finished,5277940,https://www.formuradar.com
+2023,7,Spanish Grand Prix,2023-06-04,hamilton,Lewis Hamilton,Mercedes,4,2,18.0,Finished,5302030,https://www.formuradar.com
+2023,7,Spanish Grand Prix,2023-06-04,russell,George Russell,Mercedes,12,3,15.0,Finished,5310329,https://www.formuradar.com
+2023,7,Spanish Grand Prix,2023-06-04,perez,Sergio Pérez,Red Bull,11,4,12.0,Finished,5313752,https://www.formuradar.com
+2023,7,Spanish Grand Prix,2023-06-04,sainz,Carlos Sainz,Ferrari,2,5,10.0,Finished,5323638,https://www.formuradar.com
+2023,7,Spanish Grand Prix,2023-06-04,stroll,Lance Stroll,Aston Martin,5,6,8.0,Finished,5341260,https://www.formuradar.com
+2023,7,Spanish Grand Prix,2023-06-04,alonso,Fernando Alonso,Aston Martin,8,7,6.0,Finished,5342067,https://www.formuradar.com
+2023,7,Spanish Grand Prix,2023-06-04,ocon,Esteban Ocon,Alpine F1 Team,6,8,4.0,Finished,5347182,https://www.formuradar.com
+2023,7,Spanish Grand Prix,2023-06-04,zhou,Guanyu Zhou,Alfa Romeo,13,9,2.0,Finished,5349818,https://www.formuradar.com
+2023,7,Spanish Grand Prix,2023-06-04,gasly,Pierre Gasly,Alpine F1 Team,10,10,1.0,Finished,5351470,https://www.formuradar.com
+2023,7,Spanish Grand Prix,2023-06-04,leclerc,Charles Leclerc,Ferrari,19,11,0.0,Finished,5352359,https://www.formuradar.com
+2023,7,Spanish Grand Prix,2023-06-04,tsunoda,Yuki Tsunoda,AlphaTauri,15,12,0.0,Finished,5353356,https://www.formuradar.com
+2023,7,Spanish Grand Prix,2023-06-04,piastri,Oscar Piastri,McLaren,9,13,0.0,Lapped,5282215,https://www.formuradar.com
+2023,7,Spanish Grand Prix,2023-06-04,de_vries,Nyck de Vries,AlphaTauri,14,14,0.0,Lapped,5283267,https://www.formuradar.com
+2023,7,Spanish Grand Prix,2023-06-04,hulkenberg,Nico Hülkenberg,Haas F1 Team,7,15,0.0,Lapped,5295237,https://www.formuradar.com
+2023,7,Spanish Grand Prix,2023-06-04,albon,Alexander Albon,Williams,18,16,0.0,Lapped,5305648,https://www.formuradar.com
+2023,7,Spanish Grand Prix,2023-06-04,norris,Lando Norris,McLaren,3,17,0.0,Lapped,5308330,https://www.formuradar.com
+2023,7,Spanish Grand Prix,2023-06-04,kevin_magnussen,Kevin Magnussen,Haas F1 Team,17,18,0.0,Lapped,5316020,https://www.formuradar.com
+2023,7,Spanish Grand Prix,2023-06-04,bottas,Valtteri Bottas,Alfa Romeo,16,19,0.0,Lapped,5327883,https://www.formuradar.com
+2023,7,Spanish Grand Prix,2023-06-04,sargeant,Logan Sargeant,Williams,20,20,0.0,Lapped,5329617,https://www.formuradar.com
+2023,8,Canadian Grand Prix,2023-06-18,max_verstappen,Max Verstappen,Red Bull,1,1,25.0,Finished,5638348,https://www.formuradar.com
+2023,8,Canadian Grand Prix,2023-06-18,alonso,Fernando Alonso,Aston Martin,2,2,18.0,Finished,5647918,https://www.formuradar.com
+2023,8,Canadian Grand Prix,2023-06-18,hamilton,Lewis Hamilton,Mercedes,3,3,15.0,Finished,5652516,https://www.formuradar.com
+2023,8,Canadian Grand Prix,2023-06-18,leclerc,Charles Leclerc,Ferrari,10,4,12.0,Finished,5656996,https://www.formuradar.com
+2023,8,Canadian Grand Prix,2023-06-18,sainz,Carlos Sainz,Ferrari,11,5,10.0,Finished,5659888,https://www.formuradar.com
+2023,8,Canadian Grand Prix,2023-06-18,perez,Sergio Pérez,Red Bull,12,6,9.0,Finished,5689376,https://www.formuradar.com
+2023,8,Canadian Grand Prix,2023-06-18,albon,Alexander Albon,Williams,9,7,6.0,Finished,5699161,https://www.formuradar.com
+2023,8,Canadian Grand Prix,2023-06-18,ocon,Esteban Ocon,Alpine F1 Team,6,8,4.0,Finished,5700040,https://www.formuradar.com
+2023,8,Canadian Grand Prix,2023-06-18,stroll,Lance Stroll,Aston Martin,16,9,2.0,Finished,5702750,https://www.formuradar.com
+2023,8,Canadian Grand Prix,2023-06-18,bottas,Valtteri Bottas,Alfa Romeo,14,10,1.0,Finished,5702780,https://www.formuradar.com
+2023,8,Canadian Grand Prix,2023-06-18,piastri,Oscar Piastri,McLaren,8,11,0.0,Finished,5703449,https://www.formuradar.com
+2023,8,Canadian Grand Prix,2023-06-18,gasly,Pierre Gasly,Alpine F1 Team,15,12,0.0,Finished,5703597,https://www.formuradar.com
+2023,8,Canadian Grand Prix,2023-06-18,norris,Lando Norris,McLaren,7,13,0.0,Finished,5706711,https://www.formuradar.com
+2023,8,Canadian Grand Prix,2023-06-18,tsunoda,Yuki Tsunoda,AlphaTauri,19,14,0.0,Finished,5711771,https://www.formuradar.com
+2023,8,Canadian Grand Prix,2023-06-18,hulkenberg,Nico Hülkenberg,Haas F1 Team,5,15,0.0,Lapped,5655291,https://www.formuradar.com
+2023,8,Canadian Grand Prix,2023-06-18,zhou,Guanyu Zhou,Alfa Romeo,20,16,0.0,Lapped,5655725,https://www.formuradar.com
+2023,8,Canadian Grand Prix,2023-06-18,kevin_magnussen,Kevin Magnussen,Haas F1 Team,13,17,0.0,Lapped,5708607,https://www.formuradar.com
+2023,8,Canadian Grand Prix,2023-06-18,de_vries,Nyck de Vries,AlphaTauri,17,18,0.0,Lapped,5713315,https://www.formuradar.com
+2023,8,Canadian Grand Prix,2023-06-18,russell,George Russell,Mercedes,4,19,0.0,Retired,,https://www.formuradar.com
+2023,8,Canadian Grand Prix,2023-06-18,sargeant,Logan Sargeant,Williams,18,20,0.0,Retired,,https://www.formuradar.com
+2023,9,Austrian Grand Prix,2023-07-02,max_verstappen,Max Verstappen,Red Bull,1,1,26.0,Finished,5133607,https://www.formuradar.com
+2023,9,Austrian Grand Prix,2023-07-02,leclerc,Charles Leclerc,Ferrari,2,2,18.0,Finished,5138762,https://www.formuradar.com
+2023,9,Austrian Grand Prix,2023-07-02,perez,Sergio Pérez,Red Bull,15,3,15.0,Finished,5150795,https://www.formuradar.com
+2023,9,Austrian Grand Prix,2023-07-02,norris,Lando Norris,McLaren,4,4,12.0,Finished,5159934,https://www.formuradar.com
+2023,9,Austrian Grand Prix,2023-07-02,alonso,Fernando Alonso,Aston Martin,7,5,10.0,Finished,5163924,https://www.formuradar.com
+2023,9,Austrian Grand Prix,2023-07-02,sainz,Carlos Sainz,Ferrari,3,6,8.0,Finished,5164984,https://www.formuradar.com
+2023,9,Austrian Grand Prix,2023-07-02,russell,George Russell,Mercedes,11,7,6.0,Finished,5182010,https://www.formuradar.com
+2023,9,Austrian Grand Prix,2023-07-02,hamilton,Lewis Hamilton,Mercedes,5,8,4.0,Finished,5182803,https://www.formuradar.com
+2023,9,Austrian Grand Prix,2023-07-02,stroll,Lance Stroll,Aston Martin,6,9,2.0,Finished,5192650,https://www.formuradar.com
+2023,9,Austrian Grand Prix,2023-07-02,gasly,Pierre Gasly,Alpine F1 Team,9,10,1.0,Finished,5201274,https://www.formuradar.com
+2023,9,Austrian Grand Prix,2023-07-02,albon,Alexander Albon,Williams,10,11,0.0,Finished,5213374,https://www.formuradar.com
+2023,9,Austrian Grand Prix,2023-07-02,zhou,Guanyu Zhou,Alfa Romeo,17,12,0.0,Lapped,5158240,https://www.formuradar.com
+2023,9,Austrian Grand Prix,2023-07-02,sargeant,Logan Sargeant,Williams,18,13,0.0,Lapped,5164991,https://www.formuradar.com
+2023,9,Austrian Grand Prix,2023-07-02,ocon,Esteban Ocon,Alpine F1 Team,12,14,0.0,Lapped,5175747,https://www.formuradar.com
+2023,9,Austrian Grand Prix,2023-07-02,bottas,Valtteri Bottas,Alfa Romeo,14,15,0.0,Lapped,5176384,https://www.formuradar.com
+2023,9,Austrian Grand Prix,2023-07-02,piastri,Oscar Piastri,McLaren,13,16,0.0,Lapped,5180176,https://www.formuradar.com
+2023,9,Austrian Grand Prix,2023-07-02,de_vries,Nyck de Vries,AlphaTauri,20,17,0.0,Lapped,5183310,https://www.formuradar.com
+2023,9,Austrian Grand Prix,2023-07-02,kevin_magnussen,Kevin Magnussen,Haas F1 Team,19,18,0.0,Lapped,5190260,https://www.formuradar.com
+2023,9,Austrian Grand Prix,2023-07-02,tsunoda,Yuki Tsunoda,AlphaTauri,16,19,0.0,Lapped,5193480,https://www.formuradar.com
+2023,9,Austrian Grand Prix,2023-07-02,hulkenberg,Nico Hülkenberg,Haas F1 Team,8,20,0.0,Retired,,https://www.formuradar.com
+2023,10,British Grand Prix,2023-07-09,max_verstappen,Max Verstappen,Red Bull,1,1,26.0,Finished,5116938,https://www.formuradar.com
+2023,10,British Grand Prix,2023-07-09,norris,Lando Norris,McLaren,2,2,18.0,Finished,5120736,https://www.formuradar.com
+2023,10,British Grand Prix,2023-07-09,hamilton,Lewis Hamilton,Mercedes,7,3,15.0,Finished,5123721,https://www.formuradar.com
+2023,10,British Grand Prix,2023-07-09,piastri,Oscar Piastri,McLaren,3,4,12.0,Finished,5124714,https://www.formuradar.com
+2023,10,British Grand Prix,2023-07-09,russell,George Russell,Mercedes,6,5,10.0,Finished,5128144,https://www.formuradar.com
+2023,10,British Grand Prix,2023-07-09,perez,Sergio Pérez,Red Bull,15,6,8.0,Finished,5129820,https://www.formuradar.com
+2023,10,British Grand Prix,2023-07-09,alonso,Fernando Alonso,Aston Martin,9,7,6.0,Finished,5134131,https://www.formuradar.com
+2023,10,British Grand Prix,2023-07-09,albon,Alexander Albon,Williams,8,8,4.0,Finished,5134816,https://www.formuradar.com
+2023,10,British Grand Prix,2023-07-09,leclerc,Charles Leclerc,Ferrari,4,9,2.0,Finished,5135627,https://www.formuradar.com
+2023,10,British Grand Prix,2023-07-09,sainz,Carlos Sainz,Ferrari,5,10,1.0,Finished,5136386,https://www.formuradar.com
+2023,10,British Grand Prix,2023-07-09,sargeant,Logan Sargeant,Williams,14,11,0.0,Finished,5140570,https://www.formuradar.com
+2023,10,British Grand Prix,2023-07-09,bottas,Valtteri Bottas,Alfa Romeo,20,12,0.0,Finished,5142768,https://www.formuradar.com
+2023,10,British Grand Prix,2023-07-09,hulkenberg,Nico Hülkenberg,Haas F1 Team,11,13,0.0,Finished,5143601,https://www.formuradar.com
+2023,10,British Grand Prix,2023-07-09,stroll,Lance Stroll,Aston Martin,12,14,0.0,Finished,5144421,https://www.formuradar.com
+2023,10,British Grand Prix,2023-07-09,zhou,Guanyu Zhou,Alfa Romeo,17,15,0.0,Finished,5146758,https://www.formuradar.com
+2023,10,British Grand Prix,2023-07-09,tsunoda,Yuki Tsunoda,AlphaTauri,16,16,0.0,Finished,5148163,https://www.formuradar.com
+2023,10,British Grand Prix,2023-07-09,de_vries,Nyck de Vries,AlphaTauri,18,17,0.0,Finished,5150066,https://www.formuradar.com
+2023,10,British Grand Prix,2023-07-09,gasly,Pierre Gasly,Alpine F1 Team,10,18,0.0,Retired,4655589,https://www.formuradar.com
+2023,10,British Grand Prix,2023-07-09,kevin_magnussen,Kevin Magnussen,Haas F1 Team,19,19,0.0,Retired,,https://www.formuradar.com
+2023,10,British Grand Prix,2023-07-09,ocon,Esteban Ocon,Alpine F1 Team,13,20,0.0,Retired,,https://www.formuradar.com
+2023,11,Hungarian Grand Prix,2023-07-23,max_verstappen,Max Verstappen,Red Bull,2,1,26.0,Finished,5888634,https://www.formuradar.com
+2023,11,Hungarian Grand Prix,2023-07-23,norris,Lando Norris,McLaren,3,2,18.0,Finished,5922365,https://www.formuradar.com
+2023,11,Hungarian Grand Prix,2023-07-23,perez,Sergio Pérez,Red Bull,9,3,15.0,Finished,5926237,https://www.formuradar.com
+2023,11,Hungarian Grand Prix,2023-07-23,hamilton,Lewis Hamilton,Mercedes,1,4,12.0,Finished,5927768,https://www.formuradar.com
+2023,11,Hungarian Grand Prix,2023-07-23,piastri,Oscar Piastri,McLaren,4,5,10.0,Finished,5951206,https://www.formuradar.com
+2023,11,Hungarian Grand Prix,2023-07-23,russell,George Russell,Mercedes,18,6,8.0,Finished,5954459,https://www.formuradar.com
+2023,11,Hungarian Grand Prix,2023-07-23,leclerc,Charles Leclerc,Ferrari,6,7,6.0,Finished,5958951,https://www.formuradar.com
+2023,11,Hungarian Grand Prix,2023-07-23,sainz,Carlos Sainz,Ferrari,11,8,4.0,Finished,5959707,https://www.formuradar.com
+2023,11,Hungarian Grand Prix,2023-07-23,alonso,Fernando Alonso,Aston Martin,8,9,2.0,Finished,5964343,https://www.formuradar.com
+2023,11,Hungarian Grand Prix,2023-07-23,stroll,Lance Stroll,Aston Martin,14,10,1.0,Lapped,5903249,https://www.formuradar.com
+2023,11,Hungarian Grand Prix,2023-07-23,albon,Alexander Albon,Williams,16,11,0.0,Lapped,5917721,https://www.formuradar.com
+2023,11,Hungarian Grand Prix,2023-07-23,bottas,Valtteri Bottas,Alfa Romeo,7,12,0.0,Lapped,5918713,https://www.formuradar.com
+2023,11,Hungarian Grand Prix,2023-07-23,ricciardo,Daniel Ricciardo,AlphaTauri,13,13,0.0,Lapped,5924891,https://www.formuradar.com
+2023,11,Hungarian Grand Prix,2023-07-23,hulkenberg,Nico Hülkenberg,Haas F1 Team,10,14,0.0,Lapped,5939932,https://www.formuradar.com
+2023,11,Hungarian Grand Prix,2023-07-23,tsunoda,Yuki Tsunoda,AlphaTauri,17,15,0.0,Lapped,5940177,https://www.formuradar.com
+2023,11,Hungarian Grand Prix,2023-07-23,zhou,Guanyu Zhou,Alfa Romeo,5,16,0.0,Lapped,5949125,https://www.formuradar.com
+2023,11,Hungarian Grand Prix,2023-07-23,kevin_magnussen,Kevin Magnussen,Haas F1 Team,19,17,0.0,Lapped,5970985,https://www.formuradar.com
+2023,11,Hungarian Grand Prix,2023-07-23,sargeant,Logan Sargeant,Williams,20,18,0.0,Retired,5789224,https://www.formuradar.com
+2023,11,Hungarian Grand Prix,2023-07-23,ocon,Esteban Ocon,Alpine F1 Team,12,19,0.0,Retired,,https://www.formuradar.com
+2023,11,Hungarian Grand Prix,2023-07-23,gasly,Pierre Gasly,Alpine F1 Team,15,20,0.0,Retired,,https://www.formuradar.com
+2023,12,Belgian Grand Prix,2023-07-30,max_verstappen,Max Verstappen,Red Bull,6,1,25.0,Finished,4950450,https://www.formuradar.com
+2023,12,Belgian Grand Prix,2023-07-30,perez,Sergio Pérez,Red Bull,2,2,18.0,Finished,4972755,https://www.formuradar.com
+2023,12,Belgian Grand Prix,2023-07-30,leclerc,Charles Leclerc,Ferrari,1,3,15.0,Finished,4982709,https://www.formuradar.com
+2023,12,Belgian Grand Prix,2023-07-30,hamilton,Lewis Hamilton,Mercedes,3,4,13.0,Finished,5000121,https://www.formuradar.com
+2023,12,Belgian Grand Prix,2023-07-30,alonso,Fernando Alonso,Aston Martin,9,5,10.0,Finished,5006634,https://www.formuradar.com
+2023,12,Belgian Grand Prix,2023-07-30,russell,George Russell,Mercedes,8,6,8.0,Finished,5013551,https://www.formuradar.com
+2023,12,Belgian Grand Prix,2023-07-30,norris,Lando Norris,McLaren,7,7,6.0,Finished,5024169,https://www.formuradar.com
+2023,12,Belgian Grand Prix,2023-07-30,ocon,Esteban Ocon,Alpine F1 Team,14,8,4.0,Finished,5025169,https://www.formuradar.com
+2023,12,Belgian Grand Prix,2023-07-30,stroll,Lance Stroll,Aston Martin,10,9,2.0,Finished,5029790,https://www.formuradar.com
+2023,12,Belgian Grand Prix,2023-07-30,tsunoda,Yuki Tsunoda,AlphaTauri,11,10,1.0,Finished,5030671,https://www.formuradar.com
+2023,12,Belgian Grand Prix,2023-07-30,gasly,Pierre Gasly,Alpine F1 Team,12,11,0.0,Finished,5033534,https://www.formuradar.com
+2023,12,Belgian Grand Prix,2023-07-30,bottas,Valtteri Bottas,Alfa Romeo,13,12,0.0,Finished,5035641,https://www.formuradar.com
+2023,12,Belgian Grand Prix,2023-07-30,zhou,Guanyu Zhou,Alfa Romeo,17,13,0.0,Finished,5045891,https://www.formuradar.com
+2023,12,Belgian Grand Prix,2023-07-30,albon,Alexander Albon,Williams,15,14,0.0,Finished,5046634,https://www.formuradar.com
+2023,12,Belgian Grand Prix,2023-07-30,kevin_magnussen,Kevin Magnussen,Haas F1 Team,16,15,0.0,Finished,5052204,https://www.formuradar.com
+2023,12,Belgian Grand Prix,2023-07-30,ricciardo,Daniel Ricciardo,AlphaTauri,19,16,0.0,Finished,5053521,https://www.formuradar.com
+2023,12,Belgian Grand Prix,2023-07-30,sargeant,Logan Sargeant,Williams,18,17,0.0,Finished,5054926,https://www.formuradar.com
+2023,12,Belgian Grand Prix,2023-07-30,hulkenberg,Nico Hülkenberg,Haas F1 Team,20,18,0.0,Finished,5060900,https://www.formuradar.com
+2023,12,Belgian Grand Prix,2023-07-30,sainz,Carlos Sainz,Ferrari,4,19,0.0,Retired,,https://www.formuradar.com
+2023,12,Belgian Grand Prix,2023-07-30,piastri,Oscar Piastri,McLaren,5,20,0.0,Retired,,https://www.formuradar.com
+2023,13,Dutch Grand Prix,2023-08-27,max_verstappen,Max Verstappen,Red Bull,1,1,25.0,Finished,8644411,https://www.formuradar.com
+2023,13,Dutch Grand Prix,2023-08-27,alonso,Fernando Alonso,Aston Martin,5,2,19.0,Finished,8648155,https://www.formuradar.com
+2023,13,Dutch Grand Prix,2023-08-27,gasly,Pierre Gasly,Alpine F1 Team,12,3,15.0,Finished,8651469,https://www.formuradar.com
+2023,13,Dutch Grand Prix,2023-08-27,perez,Sergio Pérez,Red Bull,7,4,12.0,Finished,8654479,https://www.formuradar.com
+2023,13,Dutch Grand Prix,2023-08-27,sainz,Carlos Sainz,Ferrari,6,5,10.0,Finished,8656952,https://www.formuradar.com
+2023,13,Dutch Grand Prix,2023-08-27,hamilton,Lewis Hamilton,Mercedes,13,6,8.0,Finished,8657620,https://www.formuradar.com
+2023,13,Dutch Grand Prix,2023-08-27,norris,Lando Norris,McLaren,2,7,6.0,Finished,8657643,https://www.formuradar.com
+2023,13,Dutch Grand Prix,2023-08-27,albon,Alexander Albon,Williams,4,8,4.0,Finished,8659566,https://www.formuradar.com
+2023,13,Dutch Grand Prix,2023-08-27,piastri,Oscar Piastri,McLaren,8,9,2.0,Finished,8660991,https://www.formuradar.com
+2023,13,Dutch Grand Prix,2023-08-27,ocon,Esteban Ocon,Alpine F1 Team,16,10,1.0,Finished,8662757,https://www.formuradar.com
+2023,13,Dutch Grand Prix,2023-08-27,stroll,Lance Stroll,Aston Martin,11,11,0.0,Finished,8664498,https://www.formuradar.com
+2023,13,Dutch Grand Prix,2023-08-27,hulkenberg,Nico Hülkenberg,Haas F1 Team,14,12,0.0,Finished,8665251,https://www.formuradar.com
+2023,13,Dutch Grand Prix,2023-08-27,lawson,Liam Lawson,AlphaTauri,19,13,0.0,Finished,8670558,https://www.formuradar.com
+2023,13,Dutch Grand Prix,2023-08-27,bottas,Valtteri Bottas,Alfa Romeo,18,14,0.0,Finished,8671799,https://www.formuradar.com
+2023,13,Dutch Grand Prix,2023-08-27,tsunoda,Yuki Tsunoda,AlphaTauri,17,15,0.0,Finished,8674304,https://www.formuradar.com
+2023,13,Dutch Grand Prix,2023-08-27,kevin_magnussen,Kevin Magnussen,Haas F1 Team,0,16,0.0,Finished,8675821,https://www.formuradar.com
+2023,13,Dutch Grand Prix,2023-08-27,russell,George Russell,Mercedes,3,17,0.0,Finished,8700165,https://www.formuradar.com
+2023,13,Dutch Grand Prix,2023-08-27,zhou,Guanyu Zhou,Alfa Romeo,15,18,0.0,Accident,,https://www.formuradar.com
+2023,13,Dutch Grand Prix,2023-08-27,leclerc,Charles Leclerc,Ferrari,9,19,0.0,Undertray,,https://www.formuradar.com
+2023,13,Dutch Grand Prix,2023-08-27,sargeant,Logan Sargeant,Williams,10,20,0.0,Accident,,https://www.formuradar.com
+2023,14,Italian Grand Prix,2023-09-03,max_verstappen,Max Verstappen,Red Bull,2,1,25.0,Finished,4421143,https://www.formuradar.com
+2023,14,Italian Grand Prix,2023-09-03,perez,Sergio Pérez,Red Bull,5,2,18.0,Finished,4427207,https://www.formuradar.com
+2023,14,Italian Grand Prix,2023-09-03,sainz,Carlos Sainz,Ferrari,1,3,15.0,Finished,4432336,https://www.formuradar.com
+2023,14,Italian Grand Prix,2023-09-03,leclerc,Charles Leclerc,Ferrari,3,4,12.0,Finished,4432520,https://www.formuradar.com
+2023,14,Italian Grand Prix,2023-09-03,russell,George Russell,Mercedes,4,5,10.0,Finished,4444171,https://www.formuradar.com
+2023,14,Italian Grand Prix,2023-09-03,hamilton,Lewis Hamilton,Mercedes,8,6,8.0,Finished,4463822,https://www.formuradar.com
+2023,14,Italian Grand Prix,2023-09-03,albon,Alexander Albon,Williams,6,7,6.0,Finished,4466249,https://www.formuradar.com
+2023,14,Italian Grand Prix,2023-09-03,norris,Lando Norris,McLaren,9,8,4.0,Finished,4466592,https://www.formuradar.com
+2023,14,Italian Grand Prix,2023-09-03,alonso,Fernando Alonso,Aston Martin,10,9,2.0,Finished,4467437,https://www.formuradar.com
+2023,14,Italian Grand Prix,2023-09-03,bottas,Valtteri Bottas,Alfa Romeo,14,10,1.0,Finished,4485199,https://www.formuradar.com
+2023,14,Italian Grand Prix,2023-09-03,lawson,Liam Lawson,AlphaTauri,12,11,0.0,Finished,4491781,https://www.formuradar.com
+2023,14,Italian Grand Prix,2023-09-03,piastri,Oscar Piastri,McLaren,7,12,0.0,Finished,4494217,https://www.formuradar.com
+2023,14,Italian Grand Prix,2023-09-03,sargeant,Logan Sargeant,Williams,15,13,0.0,Finished,4499700,https://www.formuradar.com
+2023,14,Italian Grand Prix,2023-09-03,zhou,Guanyu Zhou,Alfa Romeo,16,14,0.0,Finished,4501307,https://www.formuradar.com
+2023,14,Italian Grand Prix,2023-09-03,gasly,Pierre Gasly,Alpine F1 Team,17,15,0.0,Finished,4503653,https://www.formuradar.com
+2023,14,Italian Grand Prix,2023-09-03,stroll,Lance Stroll,Aston Martin,20,16,0.0,Finished,4508409,https://www.formuradar.com
+2023,14,Italian Grand Prix,2023-09-03,hulkenberg,Nico Hülkenberg,Haas F1 Team,13,17,0.0,Lapped,4423236,https://www.formuradar.com
+2023,14,Italian Grand Prix,2023-09-03,kevin_magnussen,Kevin Magnussen,Haas F1 Team,19,18,0.0,Lapped,4433767,https://www.formuradar.com
+2023,14,Italian Grand Prix,2023-09-03,ocon,Esteban Ocon,Alpine F1 Team,18,19,0.0,Retired,,https://www.formuradar.com
+2023,14,Italian Grand Prix,2023-09-03,tsunoda,Yuki Tsunoda,AlphaTauri,11,20,0.0,Did not start,,https://www.formuradar.com
+2023,15,Singapore Grand Prix,2023-09-17,sainz,Carlos Sainz,Ferrari,1,1,25.0,Finished,6397418,https://www.formuradar.com
+2023,15,Singapore Grand Prix,2023-09-17,norris,Lando Norris,McLaren,4,2,18.0,Finished,6398230,https://www.formuradar.com
+2023,15,Singapore Grand Prix,2023-09-17,hamilton,Lewis Hamilton,Mercedes,5,3,16.0,Finished,6398687,https://www.formuradar.com
+2023,15,Singapore Grand Prix,2023-09-17,leclerc,Charles Leclerc,Ferrari,3,4,12.0,Finished,6418595,https://www.formuradar.com
+2023,15,Singapore Grand Prix,2023-09-17,max_verstappen,Max Verstappen,Red Bull,11,5,10.0,Finished,6418859,https://www.formuradar.com
+2023,15,Singapore Grand Prix,2023-09-17,gasly,Pierre Gasly,Alpine F1 Team,12,6,8.0,Finished,6435859,https://www.formuradar.com
+2023,15,Singapore Grand Prix,2023-09-17,piastri,Oscar Piastri,McLaren,17,7,6.0,Finished,6438897,https://www.formuradar.com
+2023,15,Singapore Grand Prix,2023-09-17,perez,Sergio Pérez,Red Bull,13,8,4.0,Finished,6456952,https://www.formuradar.com
+2023,15,Singapore Grand Prix,2023-09-17,lawson,Liam Lawson,AlphaTauri,10,9,2.0,Finished,6463336,https://www.formuradar.com
+2023,15,Singapore Grand Prix,2023-09-17,kevin_magnussen,Kevin Magnussen,Haas F1 Team,6,10,1.0,Finished,6469534,https://www.formuradar.com
+2023,15,Singapore Grand Prix,2023-09-17,albon,Alexander Albon,Williams,14,11,0.0,Finished,6470835,https://www.formuradar.com
+2023,15,Singapore Grand Prix,2023-09-17,zhou,Guanyu Zhou,Alfa Romeo,19,12,0.0,Finished,6481067,https://www.formuradar.com
+2023,15,Singapore Grand Prix,2023-09-17,hulkenberg,Nico Hülkenberg,Haas F1 Team,9,13,0.0,Finished,6483619,https://www.formuradar.com
+2023,15,Singapore Grand Prix,2023-09-17,sargeant,Logan Sargeant,Williams,18,14,0.0,Finished,6484307,https://www.formuradar.com
+2023,15,Singapore Grand Prix,2023-09-17,alonso,Fernando Alonso,Aston Martin,7,15,0.0,Finished,6485021,https://www.formuradar.com
+2023,15,Singapore Grand Prix,2023-09-17,russell,George Russell,Mercedes,2,16,0.0,Retired,6298932,https://www.formuradar.com
+2023,15,Singapore Grand Prix,2023-09-17,bottas,Valtteri Bottas,Alfa Romeo,16,17,0.0,Retired,,https://www.formuradar.com
+2023,15,Singapore Grand Prix,2023-09-17,ocon,Esteban Ocon,Alpine F1 Team,8,18,0.0,Retired,,https://www.formuradar.com
+2023,15,Singapore Grand Prix,2023-09-17,tsunoda,Yuki Tsunoda,AlphaTauri,15,19,0.0,Retired,,https://www.formuradar.com
+2023,15,Singapore Grand Prix,2023-09-17,stroll,Lance Stroll,Aston Martin,0,20,0.0,Withdrew,,https://www.formuradar.com
+2023,16,Japanese Grand Prix,2023-09-24,max_verstappen,Max Verstappen,Red Bull,1,1,26.0,Finished,5458421,https://www.formuradar.com
+2023,16,Japanese Grand Prix,2023-09-24,norris,Lando Norris,McLaren,3,2,18.0,Finished,5477808,https://www.formuradar.com
+2023,16,Japanese Grand Prix,2023-09-24,piastri,Oscar Piastri,McLaren,2,3,15.0,Finished,5494915,https://www.formuradar.com
+2023,16,Japanese Grand Prix,2023-09-24,leclerc,Charles Leclerc,Ferrari,4,4,12.0,Finished,5502419,https://www.formuradar.com
+2023,16,Japanese Grand Prix,2023-09-24,hamilton,Lewis Hamilton,Mercedes,7,5,10.0,Finished,5507797,https://www.formuradar.com
+2023,16,Japanese Grand Prix,2023-09-24,sainz,Carlos Sainz,Ferrari,6,6,8.0,Finished,5508642,https://www.formuradar.com
+2023,16,Japanese Grand Prix,2023-09-24,russell,George Russell,Mercedes,8,7,6.0,Finished,5516080,https://www.formuradar.com
+2023,16,Japanese Grand Prix,2023-09-24,alonso,Fernando Alonso,Aston Martin,10,8,4.0,Finished,5533146,https://www.formuradar.com
+2023,16,Japanese Grand Prix,2023-09-24,ocon,Esteban Ocon,Alpine F1 Team,14,9,2.0,Finished,5538099,https://www.formuradar.com
+2023,16,Japanese Grand Prix,2023-09-24,gasly,Pierre Gasly,Alpine F1 Team,12,10,1.0,Finished,5541576,https://www.formuradar.com
+2023,16,Japanese Grand Prix,2023-09-24,lawson,Liam Lawson,AlphaTauri,11,11,0.0,Lapped,5461510,https://www.formuradar.com
+2023,16,Japanese Grand Prix,2023-09-24,tsunoda,Yuki Tsunoda,AlphaTauri,9,12,0.0,Lapped,5462395,https://www.formuradar.com
+2023,16,Japanese Grand Prix,2023-09-24,zhou,Guanyu Zhou,Alfa Romeo,19,13,0.0,Lapped,5464761,https://www.formuradar.com
+2023,16,Japanese Grand Prix,2023-09-24,hulkenberg,Nico Hülkenberg,Haas F1 Team,18,14,0.0,Lapped,5468019,https://www.formuradar.com
+2023,16,Japanese Grand Prix,2023-09-24,kevin_magnussen,Kevin Magnussen,Haas F1 Team,15,15,0.0,Lapped,5487991,https://www.formuradar.com
+2023,16,Japanese Grand Prix,2023-09-24,albon,Alexander Albon,Williams,13,16,0.0,Retired,,https://www.formuradar.com
+2023,16,Japanese Grand Prix,2023-09-24,sargeant,Logan Sargeant,Williams,20,17,0.0,Retired,,https://www.formuradar.com
+2023,16,Japanese Grand Prix,2023-09-24,stroll,Lance Stroll,Aston Martin,17,18,0.0,Retired,,https://www.formuradar.com
+2023,16,Japanese Grand Prix,2023-09-24,perez,Sergio Pérez,Red Bull,5,19,0.0,Retired,,https://www.formuradar.com
+2023,16,Japanese Grand Prix,2023-09-24,bottas,Valtteri Bottas,Alfa Romeo,16,20,0.0,Retired,,https://www.formuradar.com
+2023,17,Qatar Grand Prix,2023-10-08,max_verstappen,Max Verstappen,Red Bull,1,1,26.0,Finished,5259168,https://www.formuradar.com
+2023,17,Qatar Grand Prix,2023-10-08,piastri,Oscar Piastri,McLaren,6,2,18.0,Finished,5264001,https://www.formuradar.com
+2023,17,Qatar Grand Prix,2023-10-08,norris,Lando Norris,McLaren,10,3,15.0,Finished,5265137,https://www.formuradar.com
+2023,17,Qatar Grand Prix,2023-10-08,russell,George Russell,Mercedes,2,4,12.0,Finished,5293287,https://www.formuradar.com
+2023,17,Qatar Grand Prix,2023-10-08,leclerc,Charles Leclerc,Ferrari,5,5,10.0,Finished,5298144,https://www.formuradar.com
+2023,17,Qatar Grand Prix,2023-10-08,alonso,Fernando Alonso,Aston Martin,4,6,8.0,Finished,5308200,https://www.formuradar.com
+2023,17,Qatar Grand Prix,2023-10-08,ocon,Esteban Ocon,Alpine F1 Team,8,7,6.0,Finished,5321558,https://www.formuradar.com
+2023,17,Qatar Grand Prix,2023-10-08,bottas,Valtteri Bottas,Alfa Romeo,9,8,4.0,Finished,5325731,https://www.formuradar.com
+2023,17,Qatar Grand Prix,2023-10-08,zhou,Guanyu Zhou,Alfa Romeo,19,9,2.0,Finished,5335295,https://www.formuradar.com
+2023,17,Qatar Grand Prix,2023-10-08,perez,Sergio Pérez,Red Bull,20,10,1.0,Finished,5339349,https://www.formuradar.com
+2023,17,Qatar Grand Prix,2023-10-08,stroll,Lance Stroll,Aston Martin,16,11,0.0,Finished,5340820,https://www.formuradar.com
+2023,17,Qatar Grand Prix,2023-10-08,gasly,Pierre Gasly,Alpine F1 Team,7,12,0.0,Finished,5341468,https://www.formuradar.com
+2023,17,Qatar Grand Prix,2023-10-08,albon,Alexander Albon,Williams,13,13,0.0,Finished,5350182,https://www.formuradar.com
+2023,17,Qatar Grand Prix,2023-10-08,kevin_magnussen,Kevin Magnussen,Haas F1 Team,18,14,0.0,Lapped,5260414,https://www.formuradar.com
+2023,17,Qatar Grand Prix,2023-10-08,tsunoda,Yuki Tsunoda,AlphaTauri,11,15,0.0,Lapped,5268126,https://www.formuradar.com
+2023,17,Qatar Grand Prix,2023-10-08,hulkenberg,Nico Hülkenberg,Haas F1 Team,14,16,0.0,Lapped,5274253,https://www.formuradar.com
+2023,17,Qatar Grand Prix,2023-10-08,lawson,Liam Lawson,AlphaTauri,17,17,0.0,Lapped,5286276,https://www.formuradar.com
+2023,17,Qatar Grand Prix,2023-10-08,sargeant,Logan Sargeant,Williams,15,18,0.0,Retired,,https://www.formuradar.com
+2023,17,Qatar Grand Prix,2023-10-08,hamilton,Lewis Hamilton,Mercedes,3,19,0.0,Retired,,https://www.formuradar.com
+2023,17,Qatar Grand Prix,2023-10-08,sainz,Carlos Sainz,Ferrari,12,20,0.0,Did not start,,https://www.formuradar.com
+2023,18,United States Grand Prix,2023-10-22,max_verstappen,Max Verstappen,Red Bull,6,1,25.0,Finished,5721362,https://www.formuradar.com
+2023,18,United States Grand Prix,2023-10-22,norris,Lando Norris,McLaren,2,2,18.0,Finished,5732092,https://www.formuradar.com
+2023,18,United States Grand Prix,2023-10-22,sainz,Carlos Sainz,Ferrari,4,3,15.0,Finished,5736496,https://www.formuradar.com
+2023,18,United States Grand Prix,2023-10-22,perez,Sergio Pérez,Red Bull,9,4,12.0,Finished,5739822,https://www.formuradar.com
+2023,18,United States Grand Prix,2023-10-22,russell,George Russell,Mercedes,5,5,10.0,Finished,5746361,https://www.formuradar.com
+2023,18,United States Grand Prix,2023-10-22,gasly,Pierre Gasly,Alpine F1 Team,7,6,8.0,Finished,5769358,https://www.formuradar.com
+2023,18,United States Grand Prix,2023-10-22,stroll,Lance Stroll,Aston Martin,20,7,6.0,Finished,5770058,https://www.formuradar.com
+2023,18,United States Grand Prix,2023-10-22,tsunoda,Yuki Tsunoda,AlphaTauri,11,8,5.0,Finished,5795747,https://www.formuradar.com
+2023,18,United States Grand Prix,2023-10-22,albon,Alexander Albon,Williams,15,9,2.0,Finished,5808076,https://www.formuradar.com
+2023,18,United States Grand Prix,2023-10-22,sargeant,Logan Sargeant,Williams,16,10,1.0,Finished,5809360,https://www.formuradar.com
+2023,18,United States Grand Prix,2023-10-22,hulkenberg,Nico Hülkenberg,Haas F1 Team,18,11,0.0,Finished,5811266,https://www.formuradar.com
+2023,18,United States Grand Prix,2023-10-22,bottas,Valtteri Bottas,Alfa Romeo,13,12,0.0,Finished,5819963,https://www.formuradar.com
+2023,18,United States Grand Prix,2023-10-22,zhou,Guanyu Zhou,Alfa Romeo,12,13,0.0,Lapped,5724938,https://www.formuradar.com
+2023,18,United States Grand Prix,2023-10-22,kevin_magnussen,Kevin Magnussen,Haas F1 Team,17,14,0.0,Lapped,5729434,https://www.formuradar.com
+2023,18,United States Grand Prix,2023-10-22,ricciardo,Daniel Ricciardo,AlphaTauri,14,15,0.0,Lapped,5730214,https://www.formuradar.com
+2023,18,United States Grand Prix,2023-10-22,alonso,Fernando Alonso,Aston Martin,19,16,0.0,Retired,,https://www.formuradar.com
+2023,18,United States Grand Prix,2023-10-22,piastri,Oscar Piastri,McLaren,10,17,0.0,Retired,,https://www.formuradar.com
+2023,18,United States Grand Prix,2023-10-22,ocon,Esteban Ocon,Alpine F1 Team,8,18,0.0,Retired,,https://www.formuradar.com
+2023,18,United States Grand Prix,2023-10-22,hamilton,Lewis Hamilton,Mercedes,3,19,0.0,Disqualified,5723587,https://www.formuradar.com
+2023,18,United States Grand Prix,2023-10-22,leclerc,Charles Leclerc,Ferrari,1,20,0.0,Disqualified,5746024,https://www.formuradar.com
+2023,19,Mexico City Grand Prix,2023-10-29,max_verstappen,Max Verstappen,Red Bull,3,1,25.0,Finished,7350814,https://www.formuradar.com
+2023,19,Mexico City Grand Prix,2023-10-29,hamilton,Lewis Hamilton,Mercedes,6,2,19.0,Finished,7364689,https://www.formuradar.com
+2023,19,Mexico City Grand Prix,2023-10-29,leclerc,Charles Leclerc,Ferrari,1,3,15.0,Finished,7373938,https://www.formuradar.com
+2023,19,Mexico City Grand Prix,2023-10-29,sainz,Carlos Sainz,Ferrari,2,4,12.0,Finished,7377968,https://www.formuradar.com
+2023,19,Mexico City Grand Prix,2023-10-29,norris,Lando Norris,McLaren,17,5,10.0,Finished,7384080,https://www.formuradar.com
+2023,19,Mexico City Grand Prix,2023-10-29,russell,George Russell,Mercedes,8,6,8.0,Finished,7391834,https://www.formuradar.com
+2023,19,Mexico City Grand Prix,2023-10-29,ricciardo,Daniel Ricciardo,AlphaTauri,4,7,6.0,Finished,7392384,https://www.formuradar.com
+2023,19,Mexico City Grand Prix,2023-10-29,piastri,Oscar Piastri,McLaren,7,8,4.0,Finished,7393918,https://www.formuradar.com
+2023,19,Mexico City Grand Prix,2023-10-29,albon,Alexander Albon,Williams,14,9,2.0,Finished,7399387,https://www.formuradar.com
+2023,19,Mexico City Grand Prix,2023-10-29,ocon,Esteban Ocon,Alpine F1 Team,15,10,1.0,Finished,7413693,https://www.formuradar.com
+2023,19,Mexico City Grand Prix,2023-10-29,gasly,Pierre Gasly,Alpine F1 Team,11,11,0.0,Finished,7417022,https://www.formuradar.com
+2023,19,Mexico City Grand Prix,2023-10-29,tsunoda,Yuki Tsunoda,AlphaTauri,18,12,0.0,Finished,7429796,https://www.formuradar.com
+2023,19,Mexico City Grand Prix,2023-10-29,hulkenberg,Nico Hülkenberg,Haas F1 Team,12,13,0.0,Finished,7431123,https://www.formuradar.com
+2023,19,Mexico City Grand Prix,2023-10-29,zhou,Guanyu Zhou,Alfa Romeo,10,14,0.0,Finished,7432490,https://www.formuradar.com
+2023,19,Mexico City Grand Prix,2023-10-29,bottas,Valtteri Bottas,Alfa Romeo,9,15,0.0,Finished,7436411,https://www.formuradar.com
+2023,19,Mexico City Grand Prix,2023-10-29,sargeant,Logan Sargeant,Williams,19,16,0.0,Retired,,https://www.formuradar.com
+2023,19,Mexico City Grand Prix,2023-10-29,stroll,Lance Stroll,Aston Martin,0,17,0.0,Collision damage,,https://www.formuradar.com
+2023,19,Mexico City Grand Prix,2023-10-29,alonso,Fernando Alonso,Aston Martin,13,18,0.0,Withdrew,,https://www.formuradar.com
+2023,19,Mexico City Grand Prix,2023-10-29,kevin_magnussen,Kevin Magnussen,Haas F1 Team,16,19,0.0,Accident,,https://www.formuradar.com
+2023,19,Mexico City Grand Prix,2023-10-29,perez,Sergio Pérez,Red Bull,5,20,0.0,Collision damage,,https://www.formuradar.com
+2023,20,São Paulo Grand Prix,2023-11-05,max_verstappen,Max Verstappen,Red Bull,1,1,25.0,Finished,7008894,https://www.formuradar.com
+2023,20,São Paulo Grand Prix,2023-11-05,norris,Lando Norris,McLaren,6,2,19.0,Finished,7017171,https://www.formuradar.com
+2023,20,São Paulo Grand Prix,2023-11-05,alonso,Fernando Alonso,Aston Martin,4,3,15.0,Finished,7043049,https://www.formuradar.com
+2023,20,São Paulo Grand Prix,2023-11-05,perez,Sergio Pérez,Red Bull,9,4,12.0,Finished,7043102,https://www.formuradar.com
+2023,20,São Paulo Grand Prix,2023-11-05,stroll,Lance Stroll,Aston Martin,3,5,10.0,Finished,7049739,https://www.formuradar.com
+2023,20,São Paulo Grand Prix,2023-11-05,sainz,Carlos Sainz,Ferrari,7,6,8.0,Finished,7059082,https://www.formuradar.com
+2023,20,São Paulo Grand Prix,2023-11-05,gasly,Pierre Gasly,Alpine F1 Team,15,7,6.0,Finished,7064987,https://www.formuradar.com
+2023,20,São Paulo Grand Prix,2023-11-05,hamilton,Lewis Hamilton,Mercedes,5,8,4.0,Finished,7071753,https://www.formuradar.com
+2023,20,São Paulo Grand Prix,2023-11-05,tsunoda,Yuki Tsunoda,AlphaTauri,16,9,2.0,Finished,7078774,https://www.formuradar.com
+2023,20,São Paulo Grand Prix,2023-11-05,ocon,Esteban Ocon,Alpine F1 Team,14,10,1.0,Lapped,7018735,https://www.formuradar.com
+2023,20,São Paulo Grand Prix,2023-11-05,sargeant,Logan Sargeant,Williams,19,11,0.0,Lapped,7035102,https://www.formuradar.com
+2023,20,São Paulo Grand Prix,2023-11-05,hulkenberg,Nico Hülkenberg,Haas F1 Team,11,12,0.0,Lapped,7038854,https://www.formuradar.com
+2023,20,São Paulo Grand Prix,2023-11-05,ricciardo,Daniel Ricciardo,AlphaTauri,17,13,0.0,Lapped,7078855,https://www.formuradar.com
+2023,20,São Paulo Grand Prix,2023-11-05,piastri,Oscar Piastri,McLaren,10,14,0.0,Lapped,7012530,https://www.formuradar.com
+2023,20,São Paulo Grand Prix,2023-11-05,russell,George Russell,Mercedes,8,15,0.0,Retired,,https://www.formuradar.com
+2023,20,São Paulo Grand Prix,2023-11-05,bottas,Valtteri Bottas,Alfa Romeo,18,16,0.0,Retired,,https://www.formuradar.com
+2023,20,São Paulo Grand Prix,2023-11-05,zhou,Guanyu Zhou,Alfa Romeo,20,17,0.0,Retired,,https://www.formuradar.com
+2023,20,São Paulo Grand Prix,2023-11-05,kevin_magnussen,Kevin Magnussen,Haas F1 Team,12,18,0.0,Retired,,https://www.formuradar.com
+2023,20,São Paulo Grand Prix,2023-11-05,albon,Alexander Albon,Williams,13,19,0.0,Retired,,https://www.formuradar.com
+2023,20,São Paulo Grand Prix,2023-11-05,leclerc,Charles Leclerc,Ferrari,2,20,0.0,Did not start,,https://www.formuradar.com
+2023,21,Las Vegas Grand Prix,2023-11-19,max_verstappen,Max Verstappen,Red Bull,2,1,25.0,Finished,5348289,https://www.formuradar.com
+2023,21,Las Vegas Grand Prix,2023-11-19,leclerc,Charles Leclerc,Ferrari,1,2,18.0,Finished,5350359,https://www.formuradar.com
+2023,21,Las Vegas Grand Prix,2023-11-19,perez,Sergio Pérez,Red Bull,11,3,15.0,Finished,5350530,https://www.formuradar.com
+2023,21,Las Vegas Grand Prix,2023-11-19,ocon,Esteban Ocon,Alpine F1 Team,16,4,12.0,Finished,5366954,https://www.formuradar.com
+2023,21,Las Vegas Grand Prix,2023-11-19,stroll,Lance Stroll,Aston Martin,19,5,10.0,Finished,5368356,https://www.formuradar.com
+2023,21,Las Vegas Grand Prix,2023-11-19,sainz,Carlos Sainz,Ferrari,12,6,8.0,Finished,5369123,https://www.formuradar.com
+2023,21,Las Vegas Grand Prix,2023-11-19,hamilton,Lewis Hamilton,Mercedes,10,7,6.0,Finished,5370044,https://www.formuradar.com
+2023,21,Las Vegas Grand Prix,2023-11-19,russell,George Russell,Mercedes,3,8,4.0,Finished,5371380,https://www.formuradar.com
+2023,21,Las Vegas Grand Prix,2023-11-19,alonso,Fernando Alonso,Aston Martin,9,9,2.0,Finished,5374253,https://www.formuradar.com
+2023,21,Las Vegas Grand Prix,2023-11-19,piastri,Oscar Piastri,McLaren,18,10,2.0,Finished,5377785,https://www.formuradar.com
+2023,21,Las Vegas Grand Prix,2023-11-19,gasly,Pierre Gasly,Alpine F1 Team,4,11,0.0,Finished,5382559,https://www.formuradar.com
+2023,21,Las Vegas Grand Prix,2023-11-19,albon,Alexander Albon,Williams,5,12,0.0,Finished,5391687,https://www.formuradar.com
+2023,21,Las Vegas Grand Prix,2023-11-19,kevin_magnussen,Kevin Magnussen,Haas F1 Team,8,13,0.0,Finished,5393114,https://www.formuradar.com
+2023,21,Las Vegas Grand Prix,2023-11-19,ricciardo,Daniel Ricciardo,AlphaTauri,14,14,0.0,Finished,5396814,https://www.formuradar.com
+2023,21,Las Vegas Grand Prix,2023-11-19,zhou,Guanyu Zhou,Alfa Romeo,17,15,0.0,Finished,5398451,https://www.formuradar.com
+2023,21,Las Vegas Grand Prix,2023-11-19,sargeant,Logan Sargeant,Williams,6,16,0.0,Finished,5399171,https://www.formuradar.com
+2023,21,Las Vegas Grand Prix,2023-11-19,bottas,Valtteri Bottas,Alfa Romeo,7,17,0.0,Finished,5433639,https://www.formuradar.com
+2023,21,Las Vegas Grand Prix,2023-11-19,tsunoda,Yuki Tsunoda,AlphaTauri,20,18,0.0,Retired,5018931,https://www.formuradar.com
+2023,21,Las Vegas Grand Prix,2023-11-19,hulkenberg,Nico Hülkenberg,Haas F1 Team,13,19,0.0,Retired,4903790,https://www.formuradar.com
+2023,21,Las Vegas Grand Prix,2023-11-19,norris,Lando Norris,McLaren,15,20,0.0,Retired,,https://www.formuradar.com
+2023,22,Abu Dhabi Grand Prix,2023-11-26,max_verstappen,Max Verstappen,Red Bull,1,1,26.0,Finished,5222624,https://www.formuradar.com
+2023,22,Abu Dhabi Grand Prix,2023-11-26,leclerc,Charles Leclerc,Ferrari,2,2,18.0,Finished,5240617,https://www.formuradar.com
+2023,22,Abu Dhabi Grand Prix,2023-11-26,russell,George Russell,Mercedes,4,3,15.0,Finished,5242952,https://www.formuradar.com
+2023,22,Abu Dhabi Grand Prix,2023-11-26,perez,Sergio Pérez,Red Bull,9,4,12.0,Finished,5244077,https://www.formuradar.com
+2023,22,Abu Dhabi Grand Prix,2023-11-26,norris,Lando Norris,McLaren,5,5,10.0,Finished,5246908,https://www.formuradar.com
+2023,22,Abu Dhabi Grand Prix,2023-11-26,piastri,Oscar Piastri,McLaren,3,6,8.0,Finished,5254111,https://www.formuradar.com
+2023,22,Abu Dhabi Grand Prix,2023-11-26,alonso,Fernando Alonso,Aston Martin,7,7,6.0,Finished,5262136,https://www.formuradar.com
+2023,22,Abu Dhabi Grand Prix,2023-11-26,tsunoda,Yuki Tsunoda,AlphaTauri,6,8,4.0,Finished,5265712,https://www.formuradar.com
+2023,22,Abu Dhabi Grand Prix,2023-11-26,hamilton,Lewis Hamilton,Mercedes,11,9,2.0,Finished,5267048,https://www.formuradar.com
+2023,22,Abu Dhabi Grand Prix,2023-11-26,stroll,Lance Stroll,Aston Martin,13,10,1.0,Finished,5278256,https://www.formuradar.com
+2023,22,Abu Dhabi Grand Prix,2023-11-26,ricciardo,Daniel Ricciardo,AlphaTauri,15,11,0.0,Finished,5278853,https://www.formuradar.com
+2023,22,Abu Dhabi Grand Prix,2023-11-26,ocon,Esteban Ocon,Alpine F1 Team,12,12,0.0,Finished,5288997,https://www.formuradar.com
+2023,22,Abu Dhabi Grand Prix,2023-11-26,gasly,Pierre Gasly,Alpine F1 Team,10,13,0.0,Finished,5292984,https://www.formuradar.com
+2023,22,Abu Dhabi Grand Prix,2023-11-26,albon,Alexander Albon,Williams,14,14,0.0,Finished,5295808,https://www.formuradar.com
+2023,22,Abu Dhabi Grand Prix,2023-11-26,hulkenberg,Nico Hülkenberg,Haas F1 Team,8,15,0.0,Finished,5306320,https://www.formuradar.com
+2023,22,Abu Dhabi Grand Prix,2023-11-26,sargeant,Logan Sargeant,Williams,20,16,0.0,Finished,5310415,https://www.formuradar.com
+2023,22,Abu Dhabi Grand Prix,2023-11-26,zhou,Guanyu Zhou,Alfa Romeo,19,17,0.0,Finished,5312046,https://www.formuradar.com
+2023,22,Abu Dhabi Grand Prix,2023-11-26,sainz,Carlos Sainz,Ferrari,16,18,0.0,Retired,5210923,https://www.formuradar.com
+2023,22,Abu Dhabi Grand Prix,2023-11-26,bottas,Valtteri Bottas,Alfa Romeo,18,19,0.0,Lapped,5235035,https://www.formuradar.com
+2023,22,Abu Dhabi Grand Prix,2023-11-26,kevin_magnussen,Kevin Magnussen,Haas F1 Team,17,20,0.0,Lapped,5237500,https://www.formuradar.com

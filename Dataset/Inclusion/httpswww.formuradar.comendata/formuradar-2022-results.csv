@@ -1,0 +1,441 @@
+season,round,event,date,driver_id,driver,constructor,grid,position,points,status,time_ms,source
+2022,1,Bahrain Grand Prix,2022-03-20,leclerc,Charles Leclerc,Ferrari,1,1,26.0,Finished,5853584,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,2022-03-20,sainz,Carlos Sainz,Ferrari,3,2,18.0,Finished,5859182,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,2022-03-20,hamilton,Lewis Hamilton,Mercedes,5,3,15.0,Finished,5863259,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,2022-03-20,russell,George Russell,Mercedes,9,4,12.0,Finished,5864795,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,2022-03-20,kevin_magnussen,Kevin Magnussen,Haas F1 Team,7,5,10.0,Finished,5868338,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,2022-03-20,bottas,Valtteri Bottas,Alfa Romeo,6,6,8.0,Finished,5869703,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,2022-03-20,ocon,Esteban Ocon,Alpine F1 Team,11,7,6.0,Finished,5873007,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,2022-03-20,tsunoda,Yuki Tsunoda,AlphaTauri,16,8,4.0,Finished,5873970,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,2022-03-20,alonso,Fernando Alonso,Alpine F1 Team,8,9,2.0,Finished,5875974,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,2022-03-20,zhou,Guanyu Zhou,Alfa Romeo,15,10,1.0,Finished,5876648,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,2022-03-20,mick_schumacher,Mick Schumacher,Haas F1 Team,12,11,0.0,Finished,5886158,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,2022-03-20,stroll,Lance Stroll,Aston Martin,19,12,0.0,Finished,5899457,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,2022-03-20,albon,Alexander Albon,Williams,14,13,0.0,Finished,5907516,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,2022-03-20,ricciardo,Daniel Ricciardo,McLaren,18,14,0.0,Finished,5908559,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,2022-03-20,norris,Lando Norris,McLaren,13,15,0.0,Finished,5909919,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,2022-03-20,latifi,Nicholas Latifi,Williams,20,16,0.0,Finished,5915379,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,2022-03-20,hulkenberg,Nico Hülkenberg,Aston Martin,17,17,0.0,Finished,5917413,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,2022-03-20,perez,Sergio Pérez,Red Bull,4,18,0.0,Fuel pressure,,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,2022-03-20,max_verstappen,Max Verstappen,Red Bull,2,19,0.0,Fuel pressure,,https://www.formuradar.com
+2022,1,Bahrain Grand Prix,2022-03-20,gasly,Pierre Gasly,AlphaTauri,10,20,0.0,Power Unit,,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,2022-03-27,max_verstappen,Max Verstappen,Red Bull,4,1,25.0,Finished,5059293,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,2022-03-27,leclerc,Charles Leclerc,Ferrari,2,2,19.0,Finished,5059842,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,2022-03-27,sainz,Carlos Sainz,Ferrari,3,3,15.0,Finished,5067390,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,2022-03-27,perez,Sergio Pérez,Red Bull,1,4,12.0,Finished,5070093,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,2022-03-27,russell,George Russell,Mercedes,6,5,10.0,Finished,5092025,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,2022-03-27,ocon,Esteban Ocon,Alpine F1 Team,5,6,8.0,Finished,5115310,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,2022-03-27,norris,Lando Norris,McLaren,11,7,6.0,Finished,5115417,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,2022-03-27,gasly,Pierre Gasly,AlphaTauri,9,8,4.0,Finished,5122239,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,2022-03-27,kevin_magnussen,Kevin Magnussen,Haas F1 Team,10,9,2.0,Finished,5123601,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,2022-03-27,hamilton,Lewis Hamilton,Mercedes,15,10,1.0,Finished,5133241,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,2022-03-27,zhou,Guanyu Zhou,Alfa Romeo,12,11,0.0,Finished,5141508,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,2022-03-27,hulkenberg,Nico Hülkenberg,Aston Martin,17,12,0.0,Finished,5151035,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,2022-03-27,stroll,Lance Stroll,Aston Martin,13,13,0.0,+1 Lap,,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,2022-03-27,albon,Alexander Albon,Williams,16,14,0.0,Collision damage,,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,2022-03-27,bottas,Valtteri Bottas,Alfa Romeo,8,15,0.0,Cooling system,,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,2022-03-27,alonso,Fernando Alonso,Alpine F1 Team,7,16,0.0,Water pump,,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,2022-03-27,ricciardo,Daniel Ricciardo,McLaren,14,17,0.0,Gearbox,,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,2022-03-27,latifi,Nicholas Latifi,Williams,18,18,0.0,Accident,,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,2022-03-27,tsunoda,Yuki Tsunoda,AlphaTauri,19,19,0.0,Power Unit,,https://www.formuradar.com
+2022,2,Saudi Arabian Grand Prix,2022-03-27,mick_schumacher,Mick Schumacher,Haas F1 Team,0,20,0.0,Withdrew,,https://www.formuradar.com
+2022,3,Australian Grand Prix,2022-04-10,leclerc,Charles Leclerc,Ferrari,1,1,26.0,Finished,5266548,https://www.formuradar.com
+2022,3,Australian Grand Prix,2022-04-10,perez,Sergio Pérez,Red Bull,3,2,18.0,Finished,5287072,https://www.formuradar.com
+2022,3,Australian Grand Prix,2022-04-10,russell,George Russell,Mercedes,6,3,15.0,Finished,5292141,https://www.formuradar.com
+2022,3,Australian Grand Prix,2022-04-10,hamilton,Lewis Hamilton,Mercedes,5,4,12.0,Finished,5295091,https://www.formuradar.com
+2022,3,Australian Grand Prix,2022-04-10,norris,Lando Norris,McLaren,4,5,10.0,Finished,5319851,https://www.formuradar.com
+2022,3,Australian Grand Prix,2022-04-10,ricciardo,Daniel Ricciardo,McLaren,7,6,8.0,Finished,5320285,https://www.formuradar.com
+2022,3,Australian Grand Prix,2022-04-10,ocon,Esteban Ocon,Alpine F1 Team,8,7,6.0,Finished,5328231,https://www.formuradar.com
+2022,3,Australian Grand Prix,2022-04-10,bottas,Valtteri Bottas,Alfa Romeo,12,8,4.0,Finished,5334987,https://www.formuradar.com
+2022,3,Australian Grand Prix,2022-04-10,gasly,Pierre Gasly,AlphaTauri,11,9,2.0,Finished,5342769,https://www.formuradar.com
+2022,3,Australian Grand Prix,2022-04-10,albon,Alexander Albon,Williams,20,10,1.0,Finished,5345930,https://www.formuradar.com
+2022,3,Australian Grand Prix,2022-04-10,zhou,Guanyu Zhou,Alfa Romeo,14,11,0.0,Finished,5348243,https://www.formuradar.com
+2022,3,Australian Grand Prix,2022-04-10,stroll,Lance Stroll,Aston Martin,19,12,0.0,Finished,5355146,https://www.formuradar.com
+2022,3,Australian Grand Prix,2022-04-10,mick_schumacher,Mick Schumacher,Haas F1 Team,15,13,0.0,+1 Lap,,https://www.formuradar.com
+2022,3,Australian Grand Prix,2022-04-10,kevin_magnussen,Kevin Magnussen,Haas F1 Team,16,14,0.0,+1 Lap,,https://www.formuradar.com
+2022,3,Australian Grand Prix,2022-04-10,tsunoda,Yuki Tsunoda,AlphaTauri,13,15,0.0,+1 Lap,,https://www.formuradar.com
+2022,3,Australian Grand Prix,2022-04-10,latifi,Nicholas Latifi,Williams,18,16,0.0,+1 Lap,,https://www.formuradar.com
+2022,3,Australian Grand Prix,2022-04-10,alonso,Fernando Alonso,Alpine F1 Team,10,17,0.0,+1 Lap,,https://www.formuradar.com
+2022,3,Australian Grand Prix,2022-04-10,max_verstappen,Max Verstappen,Red Bull,2,18,0.0,Fuel leak,,https://www.formuradar.com
+2022,3,Australian Grand Prix,2022-04-10,vettel,Sebastian Vettel,Aston Martin,17,19,0.0,Accident,,https://www.formuradar.com
+2022,3,Australian Grand Prix,2022-04-10,sainz,Carlos Sainz,Ferrari,9,20,0.0,Spun off,,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,2022-04-24,max_verstappen,Max Verstappen,Red Bull,1,1,26.0,Finished,5527986,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,2022-04-24,perez,Sergio Pérez,Red Bull,3,2,18.0,Finished,5544513,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,2022-04-24,norris,Lando Norris,McLaren,5,3,15.0,Finished,5562820,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,2022-04-24,russell,George Russell,Mercedes,11,4,12.0,Finished,5570492,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,2022-04-24,bottas,Valtteri Bottas,Alfa Romeo,7,5,10.0,Finished,5571167,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,2022-04-24,leclerc,Charles Leclerc,Ferrari,2,6,8.0,Finished,5584058,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,2022-04-24,tsunoda,Yuki Tsunoda,AlphaTauri,12,7,6.0,Finished,5589096,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,2022-04-24,vettel,Sebastian Vettel,Aston Martin,13,8,4.0,Finished,5598878,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,2022-04-24,kevin_magnussen,Kevin Magnussen,Haas F1 Team,8,9,2.0,Finished,5603246,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,2022-04-24,stroll,Lance Stroll,Aston Martin,15,10,1.0,+1 Lap,,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,2022-04-24,albon,Alexander Albon,Williams,18,11,0.0,+1 Lap,,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,2022-04-24,gasly,Pierre Gasly,AlphaTauri,17,12,0.0,+1 Lap,,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,2022-04-24,hamilton,Lewis Hamilton,Mercedes,14,13,0.0,+1 Lap,,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,2022-04-24,ocon,Esteban Ocon,Alpine F1 Team,16,14,0.0,+1 Lap,,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,2022-04-24,zhou,Guanyu Zhou,Alfa Romeo,0,15,0.0,+1 Lap,,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,2022-04-24,latifi,Nicholas Latifi,Williams,19,16,0.0,+1 Lap,,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,2022-04-24,mick_schumacher,Mick Schumacher,Haas F1 Team,10,17,0.0,+1 Lap,,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,2022-04-24,ricciardo,Daniel Ricciardo,McLaren,6,18,0.0,+1 Lap,,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,2022-04-24,alonso,Fernando Alonso,Alpine F1 Team,9,19,0.0,Collision damage,,https://www.formuradar.com
+2022,4,Emilia Romagna Grand Prix,2022-04-24,sainz,Carlos Sainz,Ferrari,4,20,0.0,Collision,,https://www.formuradar.com
+2022,5,Miami Grand Prix,2022-05-08,max_verstappen,Max Verstappen,Red Bull,3,1,26.0,Finished,5664258,https://www.formuradar.com
+2022,5,Miami Grand Prix,2022-05-08,leclerc,Charles Leclerc,Ferrari,1,2,18.0,Finished,5668044,https://www.formuradar.com
+2022,5,Miami Grand Prix,2022-05-08,sainz,Carlos Sainz,Ferrari,2,3,15.0,Finished,5672487,https://www.formuradar.com
+2022,5,Miami Grand Prix,2022-05-08,perez,Sergio Pérez,Red Bull,4,4,12.0,Finished,5674896,https://www.formuradar.com
+2022,5,Miami Grand Prix,2022-05-08,russell,George Russell,Mercedes,12,5,10.0,Finished,5682840,https://www.formuradar.com
+2022,5,Miami Grand Prix,2022-05-08,hamilton,Lewis Hamilton,Mercedes,6,6,8.0,Finished,5685626,https://www.formuradar.com
+2022,5,Miami Grand Prix,2022-05-08,bottas,Valtteri Bottas,Alfa Romeo,5,7,6.0,Finished,5689331,https://www.formuradar.com
+2022,5,Miami Grand Prix,2022-05-08,ocon,Esteban Ocon,Alpine F1 Team,20,8,4.0,Finished,5692644,https://www.formuradar.com
+2022,5,Miami Grand Prix,2022-05-08,albon,Alexander Albon,Williams,18,9,2.0,Finished,5696623,https://www.formuradar.com
+2022,5,Miami Grand Prix,2022-05-08,stroll,Lance Stroll,Aston Martin,0,10,1.0,Finished,5701284,https://www.formuradar.com
+2022,5,Miami Grand Prix,2022-05-08,alonso,Fernando Alonso,Alpine F1 Team,11,11,0.0,Finished,5701386,https://www.formuradar.com
+2022,5,Miami Grand Prix,2022-05-08,tsunoda,Yuki Tsunoda,AlphaTauri,9,12,0.0,Finished,5704404,https://www.formuradar.com
+2022,5,Miami Grand Prix,2022-05-08,ricciardo,Daniel Ricciardo,McLaren,14,13,0.0,Finished,5705160,https://www.formuradar.com
+2022,5,Miami Grand Prix,2022-05-08,latifi,Nicholas Latifi,Williams,19,14,0.0,Finished,5714194,https://www.formuradar.com
+2022,5,Miami Grand Prix,2022-05-08,mick_schumacher,Mick Schumacher,Haas F1 Team,15,15,0.0,Finished,5737563,https://www.formuradar.com
+2022,5,Miami Grand Prix,2022-05-08,kevin_magnussen,Kevin Magnussen,Haas F1 Team,16,16,0.0,Front wing,,https://www.formuradar.com
+2022,5,Miami Grand Prix,2022-05-08,vettel,Sebastian Vettel,Aston Martin,0,17,0.0,Collision,,https://www.formuradar.com
+2022,5,Miami Grand Prix,2022-05-08,gasly,Pierre Gasly,AlphaTauri,7,18,0.0,Suspension,,https://www.formuradar.com
+2022,5,Miami Grand Prix,2022-05-08,norris,Lando Norris,McLaren,8,19,0.0,Collision,,https://www.formuradar.com
+2022,5,Miami Grand Prix,2022-05-08,zhou,Guanyu Zhou,Alfa Romeo,17,20,0.0,Water leak,,https://www.formuradar.com
+2022,6,Spanish Grand Prix,2022-05-22,max_verstappen,Max Verstappen,Red Bull,2,1,25.0,Finished,5840475,https://www.formuradar.com
+2022,6,Spanish Grand Prix,2022-05-22,perez,Sergio Pérez,Red Bull,5,2,19.0,Finished,5853547,https://www.formuradar.com
+2022,6,Spanish Grand Prix,2022-05-22,russell,George Russell,Mercedes,4,3,15.0,Finished,5873402,https://www.formuradar.com
+2022,6,Spanish Grand Prix,2022-05-22,sainz,Carlos Sainz,Ferrari,3,4,12.0,Finished,5885683,https://www.formuradar.com
+2022,6,Spanish Grand Prix,2022-05-22,hamilton,Lewis Hamilton,Mercedes,6,5,10.0,Finished,5895009,https://www.formuradar.com
+2022,6,Spanish Grand Prix,2022-05-22,bottas,Valtteri Bottas,Alfa Romeo,7,6,8.0,Finished,5900451,https://www.formuradar.com
+2022,6,Spanish Grand Prix,2022-05-22,ocon,Esteban Ocon,Alpine F1 Team,12,7,6.0,Finished,5915872,https://www.formuradar.com
+2022,6,Spanish Grand Prix,2022-05-22,norris,Lando Norris,McLaren,11,8,4.0,Finished,5923710,https://www.formuradar.com
+2022,6,Spanish Grand Prix,2022-05-22,alonso,Fernando Alonso,Alpine F1 Team,20,9,2.0,+1 Lap,,https://www.formuradar.com
+2022,6,Spanish Grand Prix,2022-05-22,tsunoda,Yuki Tsunoda,AlphaTauri,13,10,1.0,+1 Lap,,https://www.formuradar.com
+2022,6,Spanish Grand Prix,2022-05-22,vettel,Sebastian Vettel,Aston Martin,16,11,0.0,+1 Lap,,https://www.formuradar.com
+2022,6,Spanish Grand Prix,2022-05-22,ricciardo,Daniel Ricciardo,McLaren,9,12,0.0,+1 Lap,,https://www.formuradar.com
+2022,6,Spanish Grand Prix,2022-05-22,gasly,Pierre Gasly,AlphaTauri,14,13,0.0,+1 Lap,,https://www.formuradar.com
+2022,6,Spanish Grand Prix,2022-05-22,mick_schumacher,Mick Schumacher,Haas F1 Team,10,14,0.0,+1 Lap,,https://www.formuradar.com
+2022,6,Spanish Grand Prix,2022-05-22,stroll,Lance Stroll,Aston Martin,17,15,0.0,+1 Lap,,https://www.formuradar.com
+2022,6,Spanish Grand Prix,2022-05-22,latifi,Nicholas Latifi,Williams,19,16,0.0,+2 Laps,,https://www.formuradar.com
+2022,6,Spanish Grand Prix,2022-05-22,kevin_magnussen,Kevin Magnussen,Haas F1 Team,8,17,0.0,+2 Laps,,https://www.formuradar.com
+2022,6,Spanish Grand Prix,2022-05-22,albon,Alexander Albon,Williams,18,18,0.0,+2 Laps,,https://www.formuradar.com
+2022,6,Spanish Grand Prix,2022-05-22,zhou,Guanyu Zhou,Alfa Romeo,15,19,0.0,Power loss,,https://www.formuradar.com
+2022,6,Spanish Grand Prix,2022-05-22,leclerc,Charles Leclerc,Ferrari,1,20,0.0,Turbo,,https://www.formuradar.com
+2022,7,Monaco Grand Prix,2022-05-29,perez,Sergio Pérez,Red Bull,3,1,25.0,Finished,6990265,https://www.formuradar.com
+2022,7,Monaco Grand Prix,2022-05-29,sainz,Carlos Sainz,Ferrari,2,2,18.0,Finished,6991419,https://www.formuradar.com
+2022,7,Monaco Grand Prix,2022-05-29,max_verstappen,Max Verstappen,Red Bull,4,3,15.0,Finished,6991756,https://www.formuradar.com
+2022,7,Monaco Grand Prix,2022-05-29,leclerc,Charles Leclerc,Ferrari,1,4,12.0,Finished,6993187,https://www.formuradar.com
+2022,7,Monaco Grand Prix,2022-05-29,russell,George Russell,Mercedes,6,5,10.0,Finished,7002233,https://www.formuradar.com
+2022,7,Monaco Grand Prix,2022-05-29,norris,Lando Norris,McLaren,5,6,9.0,Finished,7002496,https://www.formuradar.com
+2022,7,Monaco Grand Prix,2022-05-29,alonso,Fernando Alonso,Alpine F1 Team,7,7,6.0,Finished,7036623,https://www.formuradar.com
+2022,7,Monaco Grand Prix,2022-05-29,hamilton,Lewis Hamilton,Mercedes,8,8,4.0,Finished,7040653,https://www.formuradar.com
+2022,7,Monaco Grand Prix,2022-05-29,bottas,Valtteri Bottas,Alfa Romeo,12,9,2.0,Finished,7042790,https://www.formuradar.com
+2022,7,Monaco Grand Prix,2022-05-29,vettel,Sebastian Vettel,Aston Martin,9,10,1.0,Finished,7043801,https://www.formuradar.com
+2022,7,Monaco Grand Prix,2022-05-29,gasly,Pierre Gasly,AlphaTauri,17,11,0.0,Finished,7044554,https://www.formuradar.com
+2022,7,Monaco Grand Prix,2022-05-29,ocon,Esteban Ocon,Alpine F1 Team,10,12,0.0,Finished,7045909,https://www.formuradar.com
+2022,7,Monaco Grand Prix,2022-05-29,ricciardo,Daniel Ricciardo,McLaren,14,13,0.0,Finished,7047900,https://www.formuradar.com
+2022,7,Monaco Grand Prix,2022-05-29,stroll,Lance Stroll,Aston Martin,18,14,0.0,Finished,7051067,https://www.formuradar.com
+2022,7,Monaco Grand Prix,2022-05-29,latifi,Nicholas Latifi,Williams,19,15,0.0,+1 Lap,,https://www.formuradar.com
+2022,7,Monaco Grand Prix,2022-05-29,zhou,Guanyu Zhou,Alfa Romeo,20,16,0.0,+1 Lap,,https://www.formuradar.com
+2022,7,Monaco Grand Prix,2022-05-29,tsunoda,Yuki Tsunoda,AlphaTauri,11,17,0.0,+1 Lap,,https://www.formuradar.com
+2022,7,Monaco Grand Prix,2022-05-29,albon,Alexander Albon,Williams,16,18,0.0,Mechanical,,https://www.formuradar.com
+2022,7,Monaco Grand Prix,2022-05-29,mick_schumacher,Mick Schumacher,Haas F1 Team,15,19,0.0,Accident,,https://www.formuradar.com
+2022,7,Monaco Grand Prix,2022-05-29,kevin_magnussen,Kevin Magnussen,Haas F1 Team,13,20,0.0,Water pressure,,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,2022-06-12,max_verstappen,Max Verstappen,Red Bull,3,1,25.0,Finished,5645941,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,2022-06-12,perez,Sergio Pérez,Red Bull,2,2,19.0,Finished,5666764,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,2022-06-12,russell,George Russell,Mercedes,5,3,15.0,Finished,5691936,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,2022-06-12,hamilton,Lewis Hamilton,Mercedes,7,4,12.0,Finished,5717620,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,2022-06-12,gasly,Pierre Gasly,AlphaTauri,6,5,10.0,Finished,5723240,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,2022-06-12,vettel,Sebastian Vettel,Aston Martin,9,6,8.0,Finished,5730040,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,2022-06-12,alonso,Fernando Alonso,Alpine F1 Team,10,7,6.0,Finished,5734537,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,2022-06-12,ricciardo,Daniel Ricciardo,McLaren,12,8,4.0,Finished,5738148,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,2022-06-12,norris,Lando Norris,McLaren,11,9,2.0,Finished,5738497,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,2022-06-12,ocon,Esteban Ocon,Alpine F1 Team,13,10,1.0,Finished,5754125,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,2022-06-12,bottas,Valtteri Bottas,Alfa Romeo,15,11,0.0,+1 Lap,,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,2022-06-12,albon,Alexander Albon,Williams,17,12,0.0,+1 Lap,,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,2022-06-12,tsunoda,Yuki Tsunoda,AlphaTauri,8,13,0.0,+1 Lap,,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,2022-06-12,mick_schumacher,Mick Schumacher,Haas F1 Team,20,14,0.0,+1 Lap,,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,2022-06-12,latifi,Nicholas Latifi,Williams,18,15,0.0,+1 Lap,,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,2022-06-12,stroll,Lance Stroll,Aston Martin,19,16,0.0,Vibrations,,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,2022-06-12,kevin_magnussen,Kevin Magnussen,Haas F1 Team,16,17,0.0,Power Unit,,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,2022-06-12,zhou,Guanyu Zhou,Alfa Romeo,14,18,0.0,Hydraulics,,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,2022-06-12,leclerc,Charles Leclerc,Ferrari,1,19,0.0,Power Unit,,https://www.formuradar.com
+2022,8,Azerbaijan Grand Prix,2022-06-12,sainz,Carlos Sainz,Ferrari,4,20,0.0,Hydraulics,,https://www.formuradar.com
+2022,9,Canadian Grand Prix,2022-06-19,max_verstappen,Max Verstappen,Red Bull,1,1,25.0,Finished,5781757,https://www.formuradar.com
+2022,9,Canadian Grand Prix,2022-06-19,sainz,Carlos Sainz,Ferrari,3,2,19.0,Finished,5782750,https://www.formuradar.com
+2022,9,Canadian Grand Prix,2022-06-19,hamilton,Lewis Hamilton,Mercedes,4,3,15.0,Finished,5788763,https://www.formuradar.com
+2022,9,Canadian Grand Prix,2022-06-19,russell,George Russell,Mercedes,8,4,12.0,Finished,5794070,https://www.formuradar.com
+2022,9,Canadian Grand Prix,2022-06-19,leclerc,Charles Leclerc,Ferrari,19,5,10.0,Finished,5796925,https://www.formuradar.com
+2022,9,Canadian Grand Prix,2022-06-19,ocon,Esteban Ocon,Alpine F1 Team,7,6,8.0,Finished,5805647,https://www.formuradar.com
+2022,9,Canadian Grand Prix,2022-06-19,bottas,Valtteri Bottas,Alfa Romeo,11,7,6.0,Finished,5807004,https://www.formuradar.com
+2022,9,Canadian Grand Prix,2022-06-19,zhou,Guanyu Zhou,Alfa Romeo,10,8,4.0,Finished,5808709,https://www.formuradar.com
+2022,9,Canadian Grand Prix,2022-06-19,alonso,Fernando Alonso,Alpine F1 Team,2,9,2.0,Finished,5811702,https://www.formuradar.com
+2022,9,Canadian Grand Prix,2022-06-19,stroll,Lance Stroll,Aston Martin,17,10,1.0,Finished,5819979,https://www.formuradar.com
+2022,9,Canadian Grand Prix,2022-06-19,ricciardo,Daniel Ricciardo,McLaren,9,11,0.0,Finished,5824804,https://www.formuradar.com
+2022,9,Canadian Grand Prix,2022-06-19,vettel,Sebastian Vettel,Aston Martin,16,12,0.0,Finished,5826002,https://www.formuradar.com
+2022,9,Canadian Grand Prix,2022-06-19,albon,Alexander Albon,Williams,12,13,0.0,Finished,5826650,https://www.formuradar.com
+2022,9,Canadian Grand Prix,2022-06-19,gasly,Pierre Gasly,AlphaTauri,15,14,0.0,Finished,5826940,https://www.formuradar.com
+2022,9,Canadian Grand Prix,2022-06-19,norris,Lando Norris,McLaren,14,15,0.0,Finished,5833902,https://www.formuradar.com
+2022,9,Canadian Grand Prix,2022-06-19,latifi,Nicholas Latifi,Williams,18,16,0.0,Finished,5841735,https://www.formuradar.com
+2022,9,Canadian Grand Prix,2022-06-19,kevin_magnussen,Kevin Magnussen,Haas F1 Team,5,17,0.0,Finished,5849937,https://www.formuradar.com
+2022,9,Canadian Grand Prix,2022-06-19,tsunoda,Yuki Tsunoda,AlphaTauri,20,18,0.0,Accident,,https://www.formuradar.com
+2022,9,Canadian Grand Prix,2022-06-19,mick_schumacher,Mick Schumacher,Haas F1 Team,6,19,0.0,Engine,,https://www.formuradar.com
+2022,9,Canadian Grand Prix,2022-06-19,perez,Sergio Pérez,Red Bull,13,20,0.0,Gearbox,,https://www.formuradar.com
+2022,10,British Grand Prix,2022-07-03,sainz,Carlos Sainz,Ferrari,1,1,25.0,Finished,8270311,https://www.formuradar.com
+2022,10,British Grand Prix,2022-07-03,perez,Sergio Pérez,Red Bull,4,2,18.0,Finished,8274090,https://www.formuradar.com
+2022,10,British Grand Prix,2022-07-03,hamilton,Lewis Hamilton,Mercedes,5,3,16.0,Finished,8276536,https://www.formuradar.com
+2022,10,British Grand Prix,2022-07-03,leclerc,Charles Leclerc,Ferrari,3,4,12.0,Finished,8278857,https://www.formuradar.com
+2022,10,British Grand Prix,2022-07-03,alonso,Fernando Alonso,Alpine F1 Team,7,5,10.0,Finished,8279882,https://www.formuradar.com
+2022,10,British Grand Prix,2022-07-03,norris,Lando Norris,McLaren,6,6,8.0,Finished,8282254,https://www.formuradar.com
+2022,10,British Grand Prix,2022-07-03,max_verstappen,Max Verstappen,Red Bull,2,7,6.0,Finished,8289088,https://www.formuradar.com
+2022,10,British Grand Prix,2022-07-03,mick_schumacher,Mick Schumacher,Haas F1 Team,19,8,4.0,Finished,8289306,https://www.formuradar.com
+2022,10,British Grand Prix,2022-07-03,vettel,Sebastian Vettel,Aston Martin,18,9,2.0,Finished,8292666,https://www.formuradar.com
+2022,10,British Grand Prix,2022-07-03,kevin_magnussen,Kevin Magnussen,Haas F1 Team,17,10,1.0,Finished,8294901,https://www.formuradar.com
+2022,10,British Grand Prix,2022-07-03,stroll,Lance Stroll,Aston Martin,20,11,0.0,Finished,8296458,https://www.formuradar.com
+2022,10,British Grand Prix,2022-07-03,latifi,Nicholas Latifi,Williams,10,12,0.0,Finished,8302822,https://www.formuradar.com
+2022,10,British Grand Prix,2022-07-03,ricciardo,Daniel Ricciardo,McLaren,14,13,0.0,Finished,8303128,https://www.formuradar.com
+2022,10,British Grand Prix,2022-07-03,tsunoda,Yuki Tsunoda,AlphaTauri,13,14,0.0,Finished,8311221,https://www.formuradar.com
+2022,10,British Grand Prix,2022-07-03,ocon,Esteban Ocon,Alpine F1 Team,15,15,0.0,Fuel pump,,https://www.formuradar.com
+2022,10,British Grand Prix,2022-07-03,gasly,Pierre Gasly,AlphaTauri,11,16,0.0,Collision damage,,https://www.formuradar.com
+2022,10,British Grand Prix,2022-07-03,bottas,Valtteri Bottas,Alfa Romeo,12,17,0.0,Gearbox,,https://www.formuradar.com
+2022,10,British Grand Prix,2022-07-03,russell,George Russell,Mercedes,8,18,0.0,Collision,,https://www.formuradar.com
+2022,10,British Grand Prix,2022-07-03,zhou,Guanyu Zhou,Alfa Romeo,9,19,0.0,Collision,,https://www.formuradar.com
+2022,10,British Grand Prix,2022-07-03,albon,Alexander Albon,Williams,16,20,0.0,Collision,,https://www.formuradar.com
+2022,11,Austrian Grand Prix,2022-07-10,leclerc,Charles Leclerc,Ferrari,2,1,25.0,Finished,5064312,https://www.formuradar.com
+2022,11,Austrian Grand Prix,2022-07-10,max_verstappen,Max Verstappen,Red Bull,1,2,19.0,Finished,5065844,https://www.formuradar.com
+2022,11,Austrian Grand Prix,2022-07-10,hamilton,Lewis Hamilton,Mercedes,8,3,15.0,Finished,5105529,https://www.formuradar.com
+2022,11,Austrian Grand Prix,2022-07-10,russell,George Russell,Mercedes,4,4,12.0,Finished,5123284,https://www.formuradar.com
+2022,11,Austrian Grand Prix,2022-07-10,ocon,Esteban Ocon,Alpine F1 Team,6,5,10.0,Finished,5132748,https://www.formuradar.com
+2022,11,Austrian Grand Prix,2022-07-10,mick_schumacher,Mick Schumacher,Haas F1 Team,9,6,8.0,+1 Lap,,https://www.formuradar.com
+2022,11,Austrian Grand Prix,2022-07-10,norris,Lando Norris,McLaren,10,7,6.0,+1 Lap,,https://www.formuradar.com
+2022,11,Austrian Grand Prix,2022-07-10,kevin_magnussen,Kevin Magnussen,Haas F1 Team,7,8,4.0,+1 Lap,,https://www.formuradar.com
+2022,11,Austrian Grand Prix,2022-07-10,ricciardo,Daniel Ricciardo,McLaren,11,9,2.0,+1 Lap,,https://www.formuradar.com
+2022,11,Austrian Grand Prix,2022-07-10,alonso,Fernando Alonso,Alpine F1 Team,19,10,1.0,+1 Lap,,https://www.formuradar.com
+2022,11,Austrian Grand Prix,2022-07-10,bottas,Valtteri Bottas,Alfa Romeo,0,11,0.0,+1 Lap,,https://www.formuradar.com
+2022,11,Austrian Grand Prix,2022-07-10,albon,Alexander Albon,Williams,15,12,0.0,+1 Lap,,https://www.formuradar.com
+2022,11,Austrian Grand Prix,2022-07-10,stroll,Lance Stroll,Aston Martin,12,13,0.0,+1 Lap,,https://www.formuradar.com
+2022,11,Austrian Grand Prix,2022-07-10,zhou,Guanyu Zhou,Alfa Romeo,13,14,0.0,+1 Lap,,https://www.formuradar.com
+2022,11,Austrian Grand Prix,2022-07-10,gasly,Pierre Gasly,AlphaTauri,14,15,0.0,+1 Lap,,https://www.formuradar.com
+2022,11,Austrian Grand Prix,2022-07-10,tsunoda,Yuki Tsunoda,AlphaTauri,16,16,0.0,+1 Lap,,https://www.formuradar.com
+2022,11,Austrian Grand Prix,2022-07-10,vettel,Sebastian Vettel,Aston Martin,18,17,0.0,+1 Lap,,https://www.formuradar.com
+2022,11,Austrian Grand Prix,2022-07-10,sainz,Carlos Sainz,Ferrari,3,18,0.0,Power Unit,,https://www.formuradar.com
+2022,11,Austrian Grand Prix,2022-07-10,latifi,Nicholas Latifi,Williams,17,19,0.0,Undertray,,https://www.formuradar.com
+2022,11,Austrian Grand Prix,2022-07-10,perez,Sergio Pérez,Red Bull,5,20,0.0,Collision damage,,https://www.formuradar.com
+2022,12,French Grand Prix,2022-07-24,max_verstappen,Max Verstappen,Red Bull,2,1,25.0,Finished,5402112,https://www.formuradar.com
+2022,12,French Grand Prix,2022-07-24,hamilton,Lewis Hamilton,Mercedes,4,2,18.0,Finished,5412699,https://www.formuradar.com
+2022,12,French Grand Prix,2022-07-24,russell,George Russell,Mercedes,6,3,15.0,Finished,5418607,https://www.formuradar.com
+2022,12,French Grand Prix,2022-07-24,perez,Sergio Pérez,Red Bull,3,4,12.0,Finished,5419422,https://www.formuradar.com
+2022,12,French Grand Prix,2022-07-24,sainz,Carlos Sainz,Ferrari,19,5,11.0,Finished,5430984,https://www.formuradar.com
+2022,12,French Grand Prix,2022-07-24,alonso,Fernando Alonso,Alpine F1 Team,7,6,8.0,Finished,5444991,https://www.formuradar.com
+2022,12,French Grand Prix,2022-07-24,norris,Lando Norris,McLaren,5,7,6.0,Finished,5454138,https://www.formuradar.com
+2022,12,French Grand Prix,2022-07-24,ocon,Esteban Ocon,Alpine F1 Team,10,8,4.0,Finished,5459071,https://www.formuradar.com
+2022,12,French Grand Prix,2022-07-24,ricciardo,Daniel Ricciardo,McLaren,9,9,2.0,Finished,5462484,https://www.formuradar.com
+2022,12,French Grand Prix,2022-07-24,stroll,Lance Stroll,Aston Martin,15,10,1.0,Finished,5464661,https://www.formuradar.com
+2022,12,French Grand Prix,2022-07-24,vettel,Sebastian Vettel,Aston Martin,12,11,0.0,Finished,5466606,https://www.formuradar.com
+2022,12,French Grand Prix,2022-07-24,gasly,Pierre Gasly,AlphaTauri,14,12,0.0,Finished,5467560,https://www.formuradar.com
+2022,12,French Grand Prix,2022-07-24,albon,Alexander Albon,Williams,13,13,0.0,Finished,5470677,https://www.formuradar.com
+2022,12,French Grand Prix,2022-07-24,bottas,Valtteri Bottas,Alfa Romeo,11,14,0.0,Finished,5478778,https://www.formuradar.com
+2022,12,French Grand Prix,2022-07-24,mick_schumacher,Mick Schumacher,Haas F1 Team,17,15,0.0,Finished,5482506,https://www.formuradar.com
+2022,12,French Grand Prix,2022-07-24,zhou,Guanyu Zhou,Alfa Romeo,16,16,0.0,+6 Laps,,https://www.formuradar.com
+2022,12,French Grand Prix,2022-07-24,latifi,Nicholas Latifi,Williams,18,17,0.0,Collision damage,,https://www.formuradar.com
+2022,12,French Grand Prix,2022-07-24,kevin_magnussen,Kevin Magnussen,Haas F1 Team,20,18,0.0,Collision damage,,https://www.formuradar.com
+2022,12,French Grand Prix,2022-07-24,leclerc,Charles Leclerc,Ferrari,1,19,0.0,Accident,,https://www.formuradar.com
+2022,12,French Grand Prix,2022-07-24,tsunoda,Yuki Tsunoda,AlphaTauri,8,20,0.0,Undertray,,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,2022-07-31,max_verstappen,Max Verstappen,Red Bull,10,1,25.0,Finished,5975912,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,2022-07-31,hamilton,Lewis Hamilton,Mercedes,7,2,19.0,Finished,5983746,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,2022-07-31,russell,George Russell,Mercedes,1,3,15.0,Finished,5988249,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,2022-07-31,sainz,Carlos Sainz,Ferrari,2,4,12.0,Finished,5990491,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,2022-07-31,perez,Sergio Pérez,Red Bull,11,5,10.0,Finished,5991600,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,2022-07-31,leclerc,Charles Leclerc,Ferrari,3,6,8.0,Finished,5991959,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,2022-07-31,norris,Lando Norris,McLaren,4,7,6.0,Finished,6054212,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,2022-07-31,alonso,Fernando Alonso,Alpine F1 Team,6,8,4.0,+1 Lap,,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,2022-07-31,ocon,Esteban Ocon,Alpine F1 Team,5,9,2.0,+1 Lap,,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,2022-07-31,vettel,Sebastian Vettel,Aston Martin,18,10,1.0,+1 Lap,,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,2022-07-31,stroll,Lance Stroll,Aston Martin,14,11,0.0,+1 Lap,,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,2022-07-31,gasly,Pierre Gasly,AlphaTauri,0,12,0.0,+1 Lap,,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,2022-07-31,zhou,Guanyu Zhou,Alfa Romeo,12,13,0.0,+1 Lap,,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,2022-07-31,mick_schumacher,Mick Schumacher,Haas F1 Team,15,14,0.0,+1 Lap,,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,2022-07-31,ricciardo,Daniel Ricciardo,McLaren,9,15,0.0,+1 Lap,,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,2022-07-31,kevin_magnussen,Kevin Magnussen,Haas F1 Team,13,16,0.0,+1 Lap,,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,2022-07-31,albon,Alexander Albon,Williams,17,17,0.0,+1 Lap,,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,2022-07-31,latifi,Nicholas Latifi,Williams,19,18,0.0,+1 Lap,,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,2022-07-31,tsunoda,Yuki Tsunoda,AlphaTauri,16,19,0.0,+2 Laps,,https://www.formuradar.com
+2022,13,Hungarian Grand Prix,2022-07-31,bottas,Valtteri Bottas,Alfa Romeo,8,20,0.0,Power Unit,,https://www.formuradar.com
+2022,14,Belgian Grand Prix,2022-08-28,max_verstappen,Max Verstappen,Red Bull,14,1,26.0,Finished,5152894,https://www.formuradar.com
+2022,14,Belgian Grand Prix,2022-08-28,perez,Sergio Pérez,Red Bull,2,2,18.0,Finished,5170735,https://www.formuradar.com
+2022,14,Belgian Grand Prix,2022-08-28,sainz,Carlos Sainz,Ferrari,1,3,15.0,Finished,5179780,https://www.formuradar.com
+2022,14,Belgian Grand Prix,2022-08-28,russell,George Russell,Mercedes,5,4,12.0,Finished,5182034,https://www.formuradar.com
+2022,14,Belgian Grand Prix,2022-08-28,alonso,Fernando Alonso,Alpine F1 Team,3,5,10.0,Finished,5226150,https://www.formuradar.com
+2022,14,Belgian Grand Prix,2022-08-28,leclerc,Charles Leclerc,Ferrari,15,6,8.0,Finished,5227830,https://www.formuradar.com
+2022,14,Belgian Grand Prix,2022-08-28,ocon,Esteban Ocon,Alpine F1 Team,16,7,6.0,Finished,5228534,https://www.formuradar.com
+2022,14,Belgian Grand Prix,2022-08-28,vettel,Sebastian Vettel,Aston Martin,10,8,4.0,Finished,5231001,https://www.formuradar.com
+2022,14,Belgian Grand Prix,2022-08-28,gasly,Pierre Gasly,AlphaTauri,0,9,2.0,Finished,5245075,https://www.formuradar.com
+2022,14,Belgian Grand Prix,2022-08-28,albon,Alexander Albon,Williams,6,10,1.0,Finished,5254794,https://www.formuradar.com
+2022,14,Belgian Grand Prix,2022-08-28,stroll,Lance Stroll,Aston Martin,9,11,0.0,Finished,5255972,https://www.formuradar.com
+2022,14,Belgian Grand Prix,2022-08-28,norris,Lando Norris,McLaren,17,12,0.0,Finished,5257633,https://www.formuradar.com
+2022,14,Belgian Grand Prix,2022-08-28,tsunoda,Yuki Tsunoda,AlphaTauri,0,13,0.0,Finished,5258111,https://www.formuradar.com
+2022,14,Belgian Grand Prix,2022-08-28,zhou,Guanyu Zhou,Alfa Romeo,18,14,0.0,Finished,5259146,https://www.formuradar.com
+2022,14,Belgian Grand Prix,2022-08-28,ricciardo,Daniel Ricciardo,McLaren,7,15,0.0,Finished,5260057,https://www.formuradar.com
+2022,14,Belgian Grand Prix,2022-08-28,kevin_magnussen,Kevin Magnussen,Haas F1 Team,12,16,0.0,+1 Lap,,https://www.formuradar.com
+2022,14,Belgian Grand Prix,2022-08-28,mick_schumacher,Mick Schumacher,Haas F1 Team,19,17,0.0,+1 Lap,,https://www.formuradar.com
+2022,14,Belgian Grand Prix,2022-08-28,latifi,Nicholas Latifi,Williams,11,18,0.0,+1 Lap,,https://www.formuradar.com
+2022,14,Belgian Grand Prix,2022-08-28,bottas,Valtteri Bottas,Alfa Romeo,13,19,0.0,Accident,,https://www.formuradar.com
+2022,14,Belgian Grand Prix,2022-08-28,hamilton,Lewis Hamilton,Mercedes,4,20,0.0,Collision damage,,https://www.formuradar.com
+2022,15,Dutch Grand Prix,2022-09-04,max_verstappen,Max Verstappen,Red Bull,1,1,26.0,Finished,5802773,https://www.formuradar.com
+2022,15,Dutch Grand Prix,2022-09-04,russell,George Russell,Mercedes,6,2,18.0,Finished,5806844,https://www.formuradar.com
+2022,15,Dutch Grand Prix,2022-09-04,leclerc,Charles Leclerc,Ferrari,2,3,15.0,Finished,5813702,https://www.formuradar.com
+2022,15,Dutch Grand Prix,2022-09-04,hamilton,Lewis Hamilton,Mercedes,4,4,12.0,Finished,5815789,https://www.formuradar.com
+2022,15,Dutch Grand Prix,2022-09-04,perez,Sergio Pérez,Red Bull,5,5,10.0,Finished,5820941,https://www.formuradar.com
+2022,15,Dutch Grand Prix,2022-09-04,alonso,Fernando Alonso,Alpine F1 Team,13,6,8.0,Finished,5821527,https://www.formuradar.com
+2022,15,Dutch Grand Prix,2022-09-04,norris,Lando Norris,McLaren,7,7,6.0,Finished,5822079,https://www.formuradar.com
+2022,15,Dutch Grand Prix,2022-09-04,sainz,Carlos Sainz,Ferrari,3,8,4.0,Finished,5823689,https://www.formuradar.com
+2022,15,Dutch Grand Prix,2022-09-04,ocon,Esteban Ocon,Alpine F1 Team,12,9,2.0,Finished,5823890,https://www.formuradar.com
+2022,15,Dutch Grand Prix,2022-09-04,stroll,Lance Stroll,Aston Martin,10,10,1.0,Finished,5825232,https://www.formuradar.com
+2022,15,Dutch Grand Prix,2022-09-04,gasly,Pierre Gasly,AlphaTauri,11,11,0.0,Finished,5829782,https://www.formuradar.com
+2022,15,Dutch Grand Prix,2022-09-04,albon,Alexander Albon,Williams,15,12,0.0,Finished,5833163,https://www.formuradar.com
+2022,15,Dutch Grand Prix,2022-09-04,mick_schumacher,Mick Schumacher,Haas F1 Team,8,13,0.0,Finished,5835768,https://www.formuradar.com
+2022,15,Dutch Grand Prix,2022-09-04,vettel,Sebastian Vettel,Aston Martin,19,14,0.0,Finished,5838780,https://www.formuradar.com
+2022,15,Dutch Grand Prix,2022-09-04,kevin_magnussen,Kevin Magnussen,Haas F1 Team,18,15,0.0,Finished,5839642,https://www.formuradar.com
+2022,15,Dutch Grand Prix,2022-09-04,zhou,Guanyu Zhou,Alfa Romeo,14,16,0.0,Finished,5840093,https://www.formuradar.com
+2022,15,Dutch Grand Prix,2022-09-04,ricciardo,Daniel Ricciardo,McLaren,17,17,0.0,Finished,5840537,https://www.formuradar.com
+2022,15,Dutch Grand Prix,2022-09-04,latifi,Nicholas Latifi,Williams,20,18,0.0,+1 Lap,,https://www.formuradar.com
+2022,15,Dutch Grand Prix,2022-09-04,bottas,Valtteri Bottas,Alfa Romeo,16,19,0.0,Engine,,https://www.formuradar.com
+2022,15,Dutch Grand Prix,2022-09-04,tsunoda,Yuki Tsunoda,AlphaTauri,9,20,0.0,Differential,,https://www.formuradar.com
+2022,16,Italian Grand Prix,2022-09-11,max_verstappen,Max Verstappen,Red Bull,7,1,25.0,Finished,4827511,https://www.formuradar.com
+2022,16,Italian Grand Prix,2022-09-11,leclerc,Charles Leclerc,Ferrari,1,2,18.0,Finished,4829957,https://www.formuradar.com
+2022,16,Italian Grand Prix,2022-09-11,russell,George Russell,Mercedes,2,3,15.0,Finished,4830916,https://www.formuradar.com
+2022,16,Italian Grand Prix,2022-09-11,sainz,Carlos Sainz,Ferrari,18,4,12.0,Finished,4832572,https://www.formuradar.com
+2022,16,Italian Grand Prix,2022-09-11,hamilton,Lewis Hamilton,Mercedes,19,5,10.0,Finished,4832891,https://www.formuradar.com
+2022,16,Italian Grand Prix,2022-09-11,perez,Sergio Pérez,Red Bull,13,6,9.0,Finished,4833602,https://www.formuradar.com
+2022,16,Italian Grand Prix,2022-09-11,norris,Lando Norris,McLaren,3,7,6.0,Finished,4833718,https://www.formuradar.com
+2022,16,Italian Grand Prix,2022-09-11,gasly,Pierre Gasly,AlphaTauri,5,8,4.0,Finished,4833907,https://www.formuradar.com
+2022,16,Italian Grand Prix,2022-09-11,de_vries,Nyck de Vries,Williams,8,9,2.0,Finished,4834633,https://www.formuradar.com
+2022,16,Italian Grand Prix,2022-09-11,zhou,Guanyu Zhou,Alfa Romeo,9,10,1.0,Finished,4835421,https://www.formuradar.com
+2022,16,Italian Grand Prix,2022-09-11,ocon,Esteban Ocon,Alpine F1 Team,14,11,0.0,Finished,4835834,https://www.formuradar.com
+2022,16,Italian Grand Prix,2022-09-11,mick_schumacher,Mick Schumacher,Haas F1 Team,17,12,0.0,Finished,4836060,https://www.formuradar.com
+2022,16,Italian Grand Prix,2022-09-11,bottas,Valtteri Bottas,Alfa Romeo,15,13,0.0,+1 Lap,,https://www.formuradar.com
+2022,16,Italian Grand Prix,2022-09-11,tsunoda,Yuki Tsunoda,AlphaTauri,20,14,0.0,+1 Lap,,https://www.formuradar.com
+2022,16,Italian Grand Prix,2022-09-11,latifi,Nicholas Latifi,Williams,10,15,0.0,+1 Lap,,https://www.formuradar.com
+2022,16,Italian Grand Prix,2022-09-11,kevin_magnussen,Kevin Magnussen,Haas F1 Team,16,16,0.0,+1 Lap,,https://www.formuradar.com
+2022,16,Italian Grand Prix,2022-09-11,ricciardo,Daniel Ricciardo,McLaren,4,17,0.0,Oil leak,,https://www.formuradar.com
+2022,16,Italian Grand Prix,2022-09-11,stroll,Lance Stroll,Aston Martin,12,18,0.0,Engine,,https://www.formuradar.com
+2022,16,Italian Grand Prix,2022-09-11,alonso,Fernando Alonso,Alpine F1 Team,6,19,0.0,Water pressure,,https://www.formuradar.com
+2022,16,Italian Grand Prix,2022-09-11,vettel,Sebastian Vettel,Aston Martin,11,20,0.0,Engine,,https://www.formuradar.com
+2022,17,Singapore Grand Prix,2022-10-02,perez,Sergio Pérez,Red Bull,2,1,25.0,Finished,7340238,https://www.formuradar.com
+2022,17,Singapore Grand Prix,2022-10-02,leclerc,Charles Leclerc,Ferrari,1,2,18.0,Finished,7342833,https://www.formuradar.com
+2022,17,Singapore Grand Prix,2022-10-02,sainz,Carlos Sainz,Ferrari,4,3,15.0,Finished,7350543,https://www.formuradar.com
+2022,17,Singapore Grand Prix,2022-10-02,norris,Lando Norris,McLaren,6,4,12.0,Finished,7361371,https://www.formuradar.com
+2022,17,Singapore Grand Prix,2022-10-02,ricciardo,Daniel Ricciardo,McLaren,16,5,10.0,Finished,7393520,https://www.formuradar.com
+2022,17,Singapore Grand Prix,2022-10-02,stroll,Lance Stroll,Aston Martin,11,6,8.0,Finished,7396568,https://www.formuradar.com
+2022,17,Singapore Grand Prix,2022-10-02,max_verstappen,Max Verstappen,Red Bull,8,7,6.0,Finished,7399063,https://www.formuradar.com
+2022,17,Singapore Grand Prix,2022-10-02,vettel,Sebastian Vettel,Aston Martin,13,8,4.0,Finished,7400270,https://www.formuradar.com
+2022,17,Singapore Grand Prix,2022-10-02,hamilton,Lewis Hamilton,Mercedes,3,9,2.0,Finished,7401753,https://www.formuradar.com
+2022,17,Singapore Grand Prix,2022-10-02,gasly,Pierre Gasly,AlphaTauri,7,10,1.0,Finished,7409814,https://www.formuradar.com
+2022,17,Singapore Grand Prix,2022-10-02,bottas,Valtteri Bottas,Alfa Romeo,15,11,0.0,Finished,7429082,https://www.formuradar.com
+2022,17,Singapore Grand Prix,2022-10-02,kevin_magnussen,Kevin Magnussen,Haas F1 Team,9,12,0.0,Finished,7432848,https://www.formuradar.com
+2022,17,Singapore Grand Prix,2022-10-02,mick_schumacher,Mick Schumacher,Haas F1 Team,12,13,0.0,+1 Lap,,https://www.formuradar.com
+2022,17,Singapore Grand Prix,2022-10-02,russell,George Russell,Mercedes,0,14,0.0,+2 Laps,,https://www.formuradar.com
+2022,17,Singapore Grand Prix,2022-10-02,tsunoda,Yuki Tsunoda,AlphaTauri,10,15,0.0,Accident,,https://www.formuradar.com
+2022,17,Singapore Grand Prix,2022-10-02,ocon,Esteban Ocon,Alpine F1 Team,17,16,0.0,Engine,,https://www.formuradar.com
+2022,17,Singapore Grand Prix,2022-10-02,albon,Alexander Albon,Williams,18,17,0.0,Collision damage,,https://www.formuradar.com
+2022,17,Singapore Grand Prix,2022-10-02,alonso,Fernando Alonso,Alpine F1 Team,5,18,0.0,Engine,,https://www.formuradar.com
+2022,17,Singapore Grand Prix,2022-10-02,latifi,Nicholas Latifi,Williams,19,19,0.0,Collision damage,,https://www.formuradar.com
+2022,17,Singapore Grand Prix,2022-10-02,zhou,Guanyu Zhou,Alfa Romeo,14,20,0.0,Collision,,https://www.formuradar.com
+2022,18,Japanese Grand Prix,2022-10-09,max_verstappen,Max Verstappen,Red Bull,1,1,25.0,Finished,10904004,https://www.formuradar.com
+2022,18,Japanese Grand Prix,2022-10-09,perez,Sergio Pérez,Red Bull,4,2,18.0,Finished,10931070,https://www.formuradar.com
+2022,18,Japanese Grand Prix,2022-10-09,leclerc,Charles Leclerc,Ferrari,2,3,15.0,Finished,10935767,https://www.formuradar.com
+2022,18,Japanese Grand Prix,2022-10-09,ocon,Esteban Ocon,Alpine F1 Team,5,4,12.0,Finished,10943689,https://www.formuradar.com
+2022,18,Japanese Grand Prix,2022-10-09,hamilton,Lewis Hamilton,Mercedes,6,5,10.0,Finished,10944330,https://www.formuradar.com
+2022,18,Japanese Grand Prix,2022-10-09,vettel,Sebastian Vettel,Aston Martin,9,6,8.0,Finished,10950362,https://www.formuradar.com
+2022,18,Japanese Grand Prix,2022-10-09,alonso,Fernando Alonso,Alpine F1 Team,7,7,6.0,Finished,10950373,https://www.formuradar.com
+2022,18,Japanese Grand Prix,2022-10-09,russell,George Russell,Mercedes,8,8,4.0,Finished,10951665,https://www.formuradar.com
+2022,18,Japanese Grand Prix,2022-10-09,latifi,Nicholas Latifi,Williams,20,9,2.0,Finished,10974147,https://www.formuradar.com
+2022,18,Japanese Grand Prix,2022-10-09,norris,Lando Norris,McLaren,10,10,1.0,Finished,10974786,https://www.formuradar.com
+2022,18,Japanese Grand Prix,2022-10-09,ricciardo,Daniel Ricciardo,McLaren,11,11,0.0,Finished,10976881,https://www.formuradar.com
+2022,18,Japanese Grand Prix,2022-10-09,stroll,Lance Stroll,Aston Martin,19,12,0.0,Finished,10977908,https://www.formuradar.com
+2022,18,Japanese Grand Prix,2022-10-09,tsunoda,Yuki Tsunoda,AlphaTauri,13,13,0.0,Finished,10979603,https://www.formuradar.com
+2022,18,Japanese Grand Prix,2022-10-09,kevin_magnussen,Kevin Magnussen,Haas F1 Team,18,14,0.0,Finished,10990020,https://www.formuradar.com
+2022,18,Japanese Grand Prix,2022-10-09,bottas,Valtteri Bottas,Alfa Romeo,12,15,0.0,Finished,10990500,https://www.formuradar.com
+2022,18,Japanese Grand Prix,2022-10-09,zhou,Guanyu Zhou,Alfa Romeo,14,16,0.0,Finished,10991047,https://www.formuradar.com
+2022,18,Japanese Grand Prix,2022-10-09,mick_schumacher,Mick Schumacher,Haas F1 Team,15,17,0.0,Finished,10996527,https://www.formuradar.com
+2022,18,Japanese Grand Prix,2022-10-09,gasly,Pierre Gasly,AlphaTauri,17,18,0.0,Finished,11012095,https://www.formuradar.com
+2022,18,Japanese Grand Prix,2022-10-09,sainz,Carlos Sainz,Ferrari,3,19,0.0,Accident,,https://www.formuradar.com
+2022,18,Japanese Grand Prix,2022-10-09,albon,Alexander Albon,Williams,16,20,0.0,Hydraulics,,https://www.formuradar.com
+2022,19,United States Grand Prix,2022-10-23,max_verstappen,Max Verstappen,Red Bull,2,1,25.0,Finished,6131687,https://www.formuradar.com
+2022,19,United States Grand Prix,2022-10-23,hamilton,Lewis Hamilton,Mercedes,3,2,18.0,Finished,6136710,https://www.formuradar.com
+2022,19,United States Grand Prix,2022-10-23,leclerc,Charles Leclerc,Ferrari,12,3,15.0,Finished,6139188,https://www.formuradar.com
+2022,19,United States Grand Prix,2022-10-23,perez,Sergio Pérez,Red Bull,9,4,12.0,Finished,6139980,https://www.formuradar.com
+2022,19,United States Grand Prix,2022-10-23,russell,George Russell,Mercedes,4,5,11.0,Finished,6176502,https://www.formuradar.com
+2022,19,United States Grand Prix,2022-10-23,norris,Lando Norris,McLaren,6,6,8.0,Finished,6185472,https://www.formuradar.com
+2022,19,United States Grand Prix,2022-10-23,alonso,Fernando Alonso,Alpine F1 Team,14,7,6.0,Finished,6186765,https://www.formuradar.com
+2022,19,United States Grand Prix,2022-10-23,vettel,Sebastian Vettel,Aston Martin,10,8,4.0,Finished,6197041,https://www.formuradar.com
+2022,19,United States Grand Prix,2022-10-23,kevin_magnussen,Kevin Magnussen,Haas F1 Team,13,9,2.0,Finished,6197521,https://www.formuradar.com
+2022,19,United States Grand Prix,2022-10-23,tsunoda,Yuki Tsunoda,AlphaTauri,19,10,1.0,Finished,6202606,https://www.formuradar.com
+2022,19,United States Grand Prix,2022-10-23,ocon,Esteban Ocon,Alpine F1 Team,0,11,0.0,Finished,6204562,https://www.formuradar.com
+2022,19,United States Grand Prix,2022-10-23,zhou,Guanyu Zhou,Alfa Romeo,18,12,0.0,Finished,6207851,https://www.formuradar.com
+2022,19,United States Grand Prix,2022-10-23,albon,Alexander Albon,Williams,8,13,0.0,Finished,6211744,https://www.formuradar.com
+2022,19,United States Grand Prix,2022-10-23,gasly,Pierre Gasly,AlphaTauri,11,14,0.0,Finished,6213450,https://www.formuradar.com
+2022,19,United States Grand Prix,2022-10-23,mick_schumacher,Mick Schumacher,Haas F1 Team,16,15,0.0,Finished,6216177,https://www.formuradar.com
+2022,19,United States Grand Prix,2022-10-23,ricciardo,Daniel Ricciardo,McLaren,15,16,0.0,Finished,6222174,https://www.formuradar.com
+2022,19,United States Grand Prix,2022-10-23,latifi,Nicholas Latifi,Williams,17,17,0.0,Finished,6235275,https://www.formuradar.com
+2022,19,United States Grand Prix,2022-10-23,stroll,Lance Stroll,Aston Martin,5,18,0.0,Collision,,https://www.formuradar.com
+2022,19,United States Grand Prix,2022-10-23,bottas,Valtteri Bottas,Alfa Romeo,7,19,0.0,Spun off,,https://www.formuradar.com
+2022,19,United States Grand Prix,2022-10-23,sainz,Carlos Sainz,Ferrari,1,20,0.0,Collision damage,,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,2022-10-30,max_verstappen,Max Verstappen,Red Bull,1,1,25.0,Finished,5916729,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,2022-10-30,hamilton,Lewis Hamilton,Mercedes,3,2,18.0,Finished,5931915,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,2022-10-30,perez,Sergio Pérez,Red Bull,4,3,15.0,Finished,5934826,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,2022-10-30,russell,George Russell,Mercedes,2,4,13.0,Finished,5966160,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,2022-10-30,sainz,Carlos Sainz,Ferrari,5,5,10.0,Finished,5974852,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,2022-10-30,leclerc,Charles Leclerc,Ferrari,7,6,8.0,Finished,5985503,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,2022-10-30,ricciardo,Daniel Ricciardo,McLaren,11,7,6.0,+1 Lap,,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,2022-10-30,ocon,Esteban Ocon,Alpine F1 Team,10,8,4.0,+1 Lap,,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,2022-10-30,norris,Lando Norris,McLaren,8,9,2.0,+1 Lap,,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,2022-10-30,bottas,Valtteri Bottas,Alfa Romeo,6,10,1.0,+1 Lap,,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,2022-10-30,gasly,Pierre Gasly,AlphaTauri,14,11,0.0,+1 Lap,,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,2022-10-30,albon,Alexander Albon,Williams,17,12,0.0,+1 Lap,,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,2022-10-30,zhou,Guanyu Zhou,Alfa Romeo,12,13,0.0,+1 Lap,,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,2022-10-30,vettel,Sebastian Vettel,Aston Martin,16,14,0.0,+1 Lap,,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,2022-10-30,stroll,Lance Stroll,Aston Martin,20,15,0.0,+1 Lap,,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,2022-10-30,mick_schumacher,Mick Schumacher,Haas F1 Team,15,16,0.0,+1 Lap,,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,2022-10-30,kevin_magnussen,Kevin Magnussen,Haas F1 Team,19,17,0.0,+1 Lap,,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,2022-10-30,latifi,Nicholas Latifi,Williams,18,18,0.0,+2 Laps,,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,2022-10-30,alonso,Fernando Alonso,Alpine F1 Team,9,19,0.0,Engine,,https://www.formuradar.com
+2022,20,Mexico City Grand Prix,2022-10-30,tsunoda,Yuki Tsunoda,AlphaTauri,13,20,0.0,Collision damage,,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,2022-11-13,russell,George Russell,Mercedes,1,1,26.0,Finished,5914044,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,2022-11-13,hamilton,Lewis Hamilton,Mercedes,2,2,18.0,Finished,5915573,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,2022-11-13,sainz,Carlos Sainz,Ferrari,7,3,15.0,Finished,5918095,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,2022-11-13,leclerc,Charles Leclerc,Ferrari,5,4,12.0,Finished,5922485,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,2022-11-13,alonso,Fernando Alonso,Alpine F1 Team,17,5,10.0,Finished,5923605,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,2022-11-13,max_verstappen,Max Verstappen,Red Bull,3,6,8.0,Finished,5924100,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,2022-11-13,perez,Sergio Pérez,Red Bull,4,7,6.0,Finished,5928124,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,2022-11-13,ocon,Esteban Ocon,Alpine F1 Team,16,8,4.0,Finished,5932734,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,2022-11-13,bottas,Valtteri Bottas,Alfa Romeo,14,9,2.0,Finished,5936596,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,2022-11-13,stroll,Lance Stroll,Aston Martin,15,10,1.0,Finished,5937596,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,2022-11-13,vettel,Sebastian Vettel,Aston Martin,9,11,0.0,Finished,5940227,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,2022-11-13,zhou,Guanyu Zhou,Alfa Romeo,13,12,0.0,Finished,5943369,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,2022-11-13,mick_schumacher,Mick Schumacher,Haas F1 Team,12,13,0.0,Finished,5943943,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,2022-11-13,gasly,Pierre Gasly,AlphaTauri,10,14,0.0,Finished,5945911,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,2022-11-13,albon,Alexander Albon,Williams,19,15,0.0,Finished,5950060,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,2022-11-13,latifi,Nicholas Latifi,Williams,18,16,0.0,Finished,5951082,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,2022-11-13,tsunoda,Yuki Tsunoda,AlphaTauri,0,17,0.0,+1 Lap,,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,2022-11-13,norris,Lando Norris,McLaren,6,18,0.0,Gearbox,,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,2022-11-13,kevin_magnussen,Kevin Magnussen,Haas F1 Team,8,19,0.0,Collision,,https://www.formuradar.com
+2022,21,São Paulo Grand Prix,2022-11-13,ricciardo,Daniel Ricciardo,McLaren,11,20,0.0,Collision,,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,2022-11-20,max_verstappen,Max Verstappen,Red Bull,1,1,25.0,Finished,5265914,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,2022-11-20,leclerc,Charles Leclerc,Ferrari,3,2,18.0,Finished,5274685,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,2022-11-20,perez,Sergio Pérez,Red Bull,2,3,15.0,Finished,5276007,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,2022-11-20,sainz,Carlos Sainz,Ferrari,4,4,12.0,Finished,5290806,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,2022-11-20,russell,George Russell,Mercedes,6,5,10.0,Finished,5301802,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,2022-11-20,norris,Lando Norris,McLaren,7,6,9.0,Finished,5322148,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,2022-11-20,ocon,Esteban Ocon,Alpine F1 Team,8,7,6.0,Finished,5323154,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,2022-11-20,stroll,Lance Stroll,Aston Martin,14,8,4.0,Finished,5342845,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,2022-11-20,ricciardo,Daniel Ricciardo,McLaren,13,9,2.0,Finished,5349182,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,2022-11-20,vettel,Sebastian Vettel,Aston Martin,9,10,1.0,Finished,5349812,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,2022-11-20,tsunoda,Yuki Tsunoda,AlphaTauri,11,11,0.0,Finished,5355285,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,2022-11-20,zhou,Guanyu Zhou,Alfa Romeo,15,12,0.0,+1 Lap,,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,2022-11-20,albon,Alexander Albon,Williams,19,13,0.0,+1 Lap,,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,2022-11-20,gasly,Pierre Gasly,AlphaTauri,17,14,0.0,+1 Lap,,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,2022-11-20,bottas,Valtteri Bottas,Alfa Romeo,18,15,0.0,+1 Lap,,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,2022-11-20,mick_schumacher,Mick Schumacher,Haas F1 Team,12,16,0.0,+1 Lap,,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,2022-11-20,kevin_magnussen,Kevin Magnussen,Haas F1 Team,16,17,0.0,+1 Lap,,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,2022-11-20,hamilton,Lewis Hamilton,Mercedes,5,18,0.0,Hydraulics,,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,2022-11-20,latifi,Nicholas Latifi,Williams,20,19,0.0,Collision damage,,https://www.formuradar.com
+2022,22,Abu Dhabi Grand Prix,2022-11-20,alonso,Fernando Alonso,Alpine F1 Team,10,20,0.0,Water leak,,https://www.formuradar.com

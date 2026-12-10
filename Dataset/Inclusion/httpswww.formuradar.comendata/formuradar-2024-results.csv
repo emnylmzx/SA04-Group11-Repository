@@ -1,0 +1,480 @@
+season,round,event,date,driver_id,driver,constructor,grid,position,points,status,time_ms,source
+2024,1,Bahrain Grand Prix,2024-03-02,max_verstappen,Max Verstappen,Red Bull,1,1,26.0,Finished,5504742,https://www.formuradar.com
+2024,1,Bahrain Grand Prix,2024-03-02,perez,Sergio Pérez,Red Bull,5,2,18.0,Finished,5527199,https://www.formuradar.com
+2024,1,Bahrain Grand Prix,2024-03-02,sainz,Carlos Sainz,Ferrari,4,3,15.0,Finished,5529852,https://www.formuradar.com
+2024,1,Bahrain Grand Prix,2024-03-02,leclerc,Charles Leclerc,Ferrari,2,4,12.0,Finished,5544411,https://www.formuradar.com
+2024,1,Bahrain Grand Prix,2024-03-02,russell,George Russell,Mercedes,3,5,10.0,Finished,5551530,https://www.formuradar.com
+2024,1,Bahrain Grand Prix,2024-03-02,norris,Lando Norris,McLaren,7,6,8.0,Finished,5553200,https://www.formuradar.com
+2024,1,Bahrain Grand Prix,2024-03-02,hamilton,Lewis Hamilton,Mercedes,9,7,6.0,Finished,5555066,https://www.formuradar.com
+2024,1,Bahrain Grand Prix,2024-03-02,piastri,Oscar Piastri,McLaren,8,8,4.0,Finished,5560824,https://www.formuradar.com
+2024,1,Bahrain Grand Prix,2024-03-02,alonso,Fernando Alonso,Aston Martin,6,9,2.0,Finished,5579629,https://www.formuradar.com
+2024,1,Bahrain Grand Prix,2024-03-02,stroll,Lance Stroll,Aston Martin,12,10,1.0,Finished,5597958,https://www.formuradar.com
+2024,1,Bahrain Grand Prix,2024-03-02,zhou,Guanyu Zhou,Sauber,17,11,0.0,Lapped,5511501,https://www.formuradar.com
+2024,1,Bahrain Grand Prix,2024-03-02,kevin_magnussen,Kevin Magnussen,Haas F1 Team,15,12,0.0,Lapped,5513058,https://www.formuradar.com
+2024,1,Bahrain Grand Prix,2024-03-02,ricciardo,Daniel Ricciardo,RB F1 Team,14,13,0.0,Lapped,5513700,https://www.formuradar.com
+2024,1,Bahrain Grand Prix,2024-03-02,tsunoda,Yuki Tsunoda,RB F1 Team,11,14,0.0,Lapped,5514224,https://www.formuradar.com
+2024,1,Bahrain Grand Prix,2024-03-02,albon,Alexander Albon,Williams,13,15,0.0,Lapped,5516628,https://www.formuradar.com
+2024,1,Bahrain Grand Prix,2024-03-02,hulkenberg,Nico Hülkenberg,Haas F1 Team,10,16,0.0,Lapped,5522374,https://www.formuradar.com
+2024,1,Bahrain Grand Prix,2024-03-02,ocon,Esteban Ocon,Alpine F1 Team,19,17,0.0,Lapped,5536192,https://www.formuradar.com
+2024,1,Bahrain Grand Prix,2024-03-02,gasly,Pierre Gasly,Alpine F1 Team,20,18,0.0,Lapped,5537159,https://www.formuradar.com
+2024,1,Bahrain Grand Prix,2024-03-02,bottas,Valtteri Bottas,Sauber,16,19,0.0,Lapped,5587972,https://www.formuradar.com
+2024,1,Bahrain Grand Prix,2024-03-02,sargeant,Logan Sargeant,Williams,18,20,0.0,Lapped,5525537,https://www.formuradar.com
+2024,2,Saudi Arabian Grand Prix,2024-03-09,max_verstappen,Max Verstappen,Red Bull,1,1,25.0,Finished,4843273,https://www.formuradar.com
+2024,2,Saudi Arabian Grand Prix,2024-03-09,perez,Sergio Pérez,Red Bull,3,2,18.0,Finished,4856916,https://www.formuradar.com
+2024,2,Saudi Arabian Grand Prix,2024-03-09,leclerc,Charles Leclerc,Ferrari,2,3,16.0,Finished,4861912,https://www.formuradar.com
+2024,2,Saudi Arabian Grand Prix,2024-03-09,piastri,Oscar Piastri,McLaren,5,4,12.0,Finished,4875280,https://www.formuradar.com
+2024,2,Saudi Arabian Grand Prix,2024-03-09,alonso,Fernando Alonso,Aston Martin,4,5,10.0,Finished,4879032,https://www.formuradar.com
+2024,2,Saudi Arabian Grand Prix,2024-03-09,russell,George Russell,Mercedes,7,6,8.0,Finished,4883209,https://www.formuradar.com
+2024,2,Saudi Arabian Grand Prix,2024-03-09,bearman,Oliver Bearman,Ferrari,11,7,6.0,Finished,4885952,https://www.formuradar.com
+2024,2,Saudi Arabian Grand Prix,2024-03-09,norris,Lando Norris,McLaren,6,8,4.0,Finished,4888981,https://www.formuradar.com
+2024,2,Saudi Arabian Grand Prix,2024-03-09,hamilton,Lewis Hamilton,Mercedes,8,9,2.0,Finished,4890664,https://www.formuradar.com
+2024,2,Saudi Arabian Grand Prix,2024-03-09,hulkenberg,Nico Hülkenberg,Haas F1 Team,15,10,1.0,Finished,4920269,https://www.formuradar.com
+2024,2,Saudi Arabian Grand Prix,2024-03-09,albon,Alexander Albon,Williams,12,11,0.0,Finished,4931627,https://www.formuradar.com
+2024,2,Saudi Arabian Grand Prix,2024-03-09,kevin_magnussen,Kevin Magnussen,Haas F1 Team,13,12,0.0,Finished,4949010,https://www.formuradar.com
+2024,2,Saudi Arabian Grand Prix,2024-03-09,ocon,Esteban Ocon,Alpine F1 Team,17,13,0.0,Lapped,4847274,https://www.formuradar.com
+2024,2,Saudi Arabian Grand Prix,2024-03-09,sargeant,Logan Sargeant,Williams,19,14,0.0,Lapped,4850058,https://www.formuradar.com
+2024,2,Saudi Arabian Grand Prix,2024-03-09,tsunoda,Yuki Tsunoda,RB F1 Team,9,15,0.0,Lapped,4853806,https://www.formuradar.com
+2024,2,Saudi Arabian Grand Prix,2024-03-09,ricciardo,Daniel Ricciardo,RB F1 Team,14,16,0.0,Lapped,4863988,https://www.formuradar.com
+2024,2,Saudi Arabian Grand Prix,2024-03-09,bottas,Valtteri Bottas,Sauber,16,17,0.0,Lapped,4866388,https://www.formuradar.com
+2024,2,Saudi Arabian Grand Prix,2024-03-09,zhou,Guanyu Zhou,Sauber,20,18,0.0,Lapped,4872826,https://www.formuradar.com
+2024,2,Saudi Arabian Grand Prix,2024-03-09,stroll,Lance Stroll,Aston Martin,10,19,0.0,Retired,,https://www.formuradar.com
+2024,2,Saudi Arabian Grand Prix,2024-03-09,gasly,Pierre Gasly,Alpine F1 Team,18,20,0.0,Retired,,https://www.formuradar.com
+2024,3,Australian Grand Prix,2024-03-24,sainz,Carlos Sainz,Ferrari,2,1,25.0,Finished,4826843,https://www.formuradar.com
+2024,3,Australian Grand Prix,2024-03-24,leclerc,Charles Leclerc,Ferrari,4,2,19.0,Finished,4829209,https://www.formuradar.com
+2024,3,Australian Grand Prix,2024-03-24,norris,Lando Norris,McLaren,3,3,15.0,Finished,4832747,https://www.formuradar.com
+2024,3,Australian Grand Prix,2024-03-24,piastri,Oscar Piastri,McLaren,5,4,12.0,Finished,4862613,https://www.formuradar.com
+2024,3,Australian Grand Prix,2024-03-24,perez,Sergio Pérez,Red Bull,6,5,10.0,Finished,4883152,https://www.formuradar.com
+2024,3,Australian Grand Prix,2024-03-24,stroll,Lance Stroll,Aston Martin,9,6,8.0,Finished,4920065,https://www.formuradar.com
+2024,3,Australian Grand Prix,2024-03-24,tsunoda,Yuki Tsunoda,RB F1 Team,8,7,6.0,Finished,4922444,https://www.formuradar.com
+2024,3,Australian Grand Prix,2024-03-24,alonso,Fernando Alonso,Aston Martin,10,8,4.0,Finished,4927835,https://www.formuradar.com
+2024,3,Australian Grand Prix,2024-03-24,hulkenberg,Nico Hülkenberg,Haas F1 Team,16,9,2.0,Finished,4931396,https://www.formuradar.com
+2024,3,Australian Grand Prix,2024-03-24,kevin_magnussen,Kevin Magnussen,Haas F1 Team,14,10,1.0,Lapped,4830924,https://www.formuradar.com
+2024,3,Australian Grand Prix,2024-03-24,albon,Alexander Albon,Williams,12,11,0.0,Lapped,4831852,https://www.formuradar.com
+2024,3,Australian Grand Prix,2024-03-24,ricciardo,Daniel Ricciardo,RB F1 Team,18,12,0.0,Lapped,4838351,https://www.formuradar.com
+2024,3,Australian Grand Prix,2024-03-24,gasly,Pierre Gasly,Alpine F1 Team,17,13,0.0,Lapped,4867796,https://www.formuradar.com
+2024,3,Australian Grand Prix,2024-03-24,bottas,Valtteri Bottas,Sauber,13,14,0.0,Lapped,4869169,https://www.formuradar.com
+2024,3,Australian Grand Prix,2024-03-24,zhou,Guanyu Zhou,Sauber,19,15,0.0,Lapped,4871136,https://www.formuradar.com
+2024,3,Australian Grand Prix,2024-03-24,ocon,Esteban Ocon,Alpine F1 Team,15,16,0.0,Lapped,4880822,https://www.formuradar.com
+2024,3,Australian Grand Prix,2024-03-24,russell,George Russell,Mercedes,7,17,0.0,Retired,4684734,https://www.formuradar.com
+2024,3,Australian Grand Prix,2024-03-24,hamilton,Lewis Hamilton,Mercedes,11,18,0.0,Retired,,https://www.formuradar.com
+2024,3,Australian Grand Prix,2024-03-24,max_verstappen,Max Verstappen,Red Bull,1,19,0.0,Retired,,https://www.formuradar.com
+2024,4,Japanese Grand Prix,2024-04-07,max_verstappen,Max Verstappen,Red Bull,1,1,26.0,Finished,6863566,https://www.formuradar.com
+2024,4,Japanese Grand Prix,2024-04-07,perez,Sergio Pérez,Red Bull,2,2,18.0,Finished,6876101,https://www.formuradar.com
+2024,4,Japanese Grand Prix,2024-04-07,sainz,Carlos Sainz,Ferrari,4,3,15.0,Finished,6884432,https://www.formuradar.com
+2024,4,Japanese Grand Prix,2024-04-07,leclerc,Charles Leclerc,Ferrari,8,4,12.0,Finished,6890088,https://www.formuradar.com
+2024,4,Japanese Grand Prix,2024-04-07,norris,Lando Norris,McLaren,3,5,10.0,Finished,6893266,https://www.formuradar.com
+2024,4,Japanese Grand Prix,2024-04-07,alonso,Fernando Alonso,Aston Martin,5,6,8.0,Finished,6907838,https://www.formuradar.com
+2024,4,Japanese Grand Prix,2024-04-07,russell,George Russell,Mercedes,9,7,6.0,Finished,6909517,https://www.formuradar.com
+2024,4,Japanese Grand Prix,2024-04-07,piastri,Oscar Piastri,McLaren,6,8,4.0,Finished,6911091,https://www.formuradar.com
+2024,4,Japanese Grand Prix,2024-04-07,hamilton,Lewis Hamilton,Mercedes,7,9,2.0,Finished,6912192,https://www.formuradar.com
+2024,4,Japanese Grand Prix,2024-04-07,tsunoda,Yuki Tsunoda,RB F1 Team,10,10,1.0,Lapped,6865168,https://www.formuradar.com
+2024,4,Japanese Grand Prix,2024-04-07,hulkenberg,Nico Hülkenberg,Haas F1 Team,12,11,0.0,Lapped,6870734,https://www.formuradar.com
+2024,4,Japanese Grand Prix,2024-04-07,stroll,Lance Stroll,Aston Martin,16,12,0.0,Lapped,6874799,https://www.formuradar.com
+2024,4,Japanese Grand Prix,2024-04-07,kevin_magnussen,Kevin Magnussen,Haas F1 Team,18,13,0.0,Lapped,6881485,https://www.formuradar.com
+2024,4,Japanese Grand Prix,2024-04-07,bottas,Valtteri Bottas,Sauber,13,14,0.0,Lapped,6882459,https://www.formuradar.com
+2024,4,Japanese Grand Prix,2024-04-07,ocon,Esteban Ocon,Alpine F1 Team,15,15,0.0,Lapped,6904718,https://www.formuradar.com
+2024,4,Japanese Grand Prix,2024-04-07,gasly,Pierre Gasly,Alpine F1 Team,17,16,0.0,Lapped,6918632,https://www.formuradar.com
+2024,4,Japanese Grand Prix,2024-04-07,sargeant,Logan Sargeant,Williams,19,17,0.0,Lapped,6936331,https://www.formuradar.com
+2024,4,Japanese Grand Prix,2024-04-07,zhou,Guanyu Zhou,Sauber,20,18,0.0,Retired,,https://www.formuradar.com
+2024,4,Japanese Grand Prix,2024-04-07,ricciardo,Daniel Ricciardo,RB F1 Team,11,19,0.0,Retired,,https://www.formuradar.com
+2024,4,Japanese Grand Prix,2024-04-07,albon,Alexander Albon,Williams,14,20,0.0,Retired,,https://www.formuradar.com
+2024,5,Chinese Grand Prix,2024-04-21,max_verstappen,Max Verstappen,Red Bull,1,1,25.0,Finished,6052554,https://www.formuradar.com
+2024,5,Chinese Grand Prix,2024-04-21,norris,Lando Norris,McLaren,4,2,18.0,Finished,6066327,https://www.formuradar.com
+2024,5,Chinese Grand Prix,2024-04-21,perez,Sergio Pérez,Red Bull,2,3,15.0,Finished,6071714,https://www.formuradar.com
+2024,5,Chinese Grand Prix,2024-04-21,leclerc,Charles Leclerc,Ferrari,6,4,12.0,Finished,6076177,https://www.formuradar.com
+2024,5,Chinese Grand Prix,2024-04-21,sainz,Carlos Sainz,Ferrari,7,5,10.0,Finished,6086537,https://www.formuradar.com
+2024,5,Chinese Grand Prix,2024-04-21,russell,George Russell,Mercedes,8,6,8.0,Finished,6091278,https://www.formuradar.com
+2024,5,Chinese Grand Prix,2024-04-21,alonso,Fernando Alonso,Aston Martin,3,7,7.0,Finished,6095968,https://www.formuradar.com
+2024,5,Chinese Grand Prix,2024-04-21,piastri,Oscar Piastri,McLaren,5,8,4.0,Finished,6108752,https://www.formuradar.com
+2024,5,Chinese Grand Prix,2024-04-21,hamilton,Lewis Hamilton,Mercedes,18,9,2.0,Finished,6110540,https://www.formuradar.com
+2024,5,Chinese Grand Prix,2024-04-21,hulkenberg,Nico Hülkenberg,Haas F1 Team,9,10,1.0,Finished,6113030,https://www.formuradar.com
+2024,5,Chinese Grand Prix,2024-04-21,ocon,Esteban Ocon,Alpine F1 Team,13,11,0.0,Finished,6115366,https://www.formuradar.com
+2024,5,Chinese Grand Prix,2024-04-21,albon,Alexander Albon,Williams,14,12,0.0,Finished,6118060,https://www.formuradar.com
+2024,5,Chinese Grand Prix,2024-04-21,gasly,Pierre Gasly,Alpine F1 Team,15,13,0.0,Finished,6121777,https://www.formuradar.com
+2024,5,Chinese Grand Prix,2024-04-21,zhou,Guanyu Zhou,Sauber,16,14,0.0,Finished,6124243,https://www.formuradar.com
+2024,5,Chinese Grand Prix,2024-04-21,stroll,Lance Stroll,Aston Martin,11,15,0.0,Finished,6135340,https://www.formuradar.com
+2024,5,Chinese Grand Prix,2024-04-21,kevin_magnussen,Kevin Magnussen,Haas F1 Team,17,16,0.0,Finished,6140087,https://www.formuradar.com
+2024,5,Chinese Grand Prix,2024-04-21,sargeant,Logan Sargeant,Williams,20,17,0.0,Finished,6147664,https://www.formuradar.com
+2024,5,Chinese Grand Prix,2024-04-21,ricciardo,Daniel Ricciardo,RB F1 Team,12,18,0.0,Retired,,https://www.formuradar.com
+2024,5,Chinese Grand Prix,2024-04-21,tsunoda,Yuki Tsunoda,RB F1 Team,19,19,0.0,Retired,,https://www.formuradar.com
+2024,5,Chinese Grand Prix,2024-04-21,bottas,Valtteri Bottas,Sauber,10,20,0.0,Retired,,https://www.formuradar.com
+2024,6,Miami Grand Prix,2024-05-05,norris,Lando Norris,McLaren,5,1,25.0,Finished,5449876,https://www.formuradar.com
+2024,6,Miami Grand Prix,2024-05-05,max_verstappen,Max Verstappen,Red Bull,1,2,18.0,Finished,5457488,https://www.formuradar.com
+2024,6,Miami Grand Prix,2024-05-05,leclerc,Charles Leclerc,Ferrari,2,3,15.0,Finished,5459796,https://www.formuradar.com
+2024,6,Miami Grand Prix,2024-05-05,perez,Sergio Pérez,Red Bull,4,4,12.0,Finished,5464526,https://www.formuradar.com
+2024,6,Miami Grand Prix,2024-05-05,sainz,Carlos Sainz,Ferrari,3,5,10.0,Finished,5466283,https://www.formuradar.com
+2024,6,Miami Grand Prix,2024-05-05,hamilton,Lewis Hamilton,Mercedes,8,6,8.0,Finished,5466461,https://www.formuradar.com
+2024,6,Miami Grand Prix,2024-05-05,tsunoda,Yuki Tsunoda,RB F1 Team,10,7,6.0,Finished,5476061,https://www.formuradar.com
+2024,6,Miami Grand Prix,2024-05-05,russell,George Russell,Mercedes,7,8,4.0,Finished,5484665,https://www.formuradar.com
+2024,6,Miami Grand Prix,2024-05-05,alonso,Fernando Alonso,Aston Martin,15,9,2.0,Finished,5486983,https://www.formuradar.com
+2024,6,Miami Grand Prix,2024-05-05,ocon,Esteban Ocon,Alpine F1 Team,13,10,1.0,Finished,5489622,https://www.formuradar.com
+2024,6,Miami Grand Prix,2024-05-05,hulkenberg,Nico Hülkenberg,Haas F1 Team,9,11,0.0,Finished,5490665,https://www.formuradar.com
+2024,6,Miami Grand Prix,2024-05-05,gasly,Pierre Gasly,Alpine F1 Team,12,12,0.0,Finished,5494834,https://www.formuradar.com
+2024,6,Miami Grand Prix,2024-05-05,piastri,Oscar Piastri,McLaren,6,13,0.0,Finished,5499632,https://www.formuradar.com
+2024,6,Miami Grand Prix,2024-05-05,zhou,Guanyu Zhou,Sauber,19,14,0.0,Finished,5499855,https://www.formuradar.com
+2024,6,Miami Grand Prix,2024-05-05,ricciardo,Daniel Ricciardo,RB F1 Team,20,15,0.0,Finished,5500832,https://www.formuradar.com
+2024,6,Miami Grand Prix,2024-05-05,bottas,Valtteri Bottas,Sauber,16,16,0.0,Finished,5502232,https://www.formuradar.com
+2024,6,Miami Grand Prix,2024-05-05,stroll,Lance Stroll,Aston Martin,11,17,0.0,Finished,5505049,https://www.formuradar.com
+2024,6,Miami Grand Prix,2024-05-05,albon,Alexander Albon,Williams,14,18,0.0,Finished,5525967,https://www.formuradar.com
+2024,6,Miami Grand Prix,2024-05-05,kevin_magnussen,Kevin Magnussen,Haas F1 Team,18,19,0.0,Finished,5534559,https://www.formuradar.com
+2024,6,Miami Grand Prix,2024-05-05,sargeant,Logan Sargeant,Williams,17,20,0.0,Retired,,https://www.formuradar.com
+2024,7,Emilia Romagna Grand Prix,2024-05-19,max_verstappen,Max Verstappen,Red Bull,1,1,25.0,Finished,5125252,https://www.formuradar.com
+2024,7,Emilia Romagna Grand Prix,2024-05-19,norris,Lando Norris,McLaren,2,2,18.0,Finished,5125977,https://www.formuradar.com
+2024,7,Emilia Romagna Grand Prix,2024-05-19,leclerc,Charles Leclerc,Ferrari,3,3,15.0,Finished,5133168,https://www.formuradar.com
+2024,7,Emilia Romagna Grand Prix,2024-05-19,piastri,Oscar Piastri,McLaren,5,4,12.0,Finished,5139384,https://www.formuradar.com
+2024,7,Emilia Romagna Grand Prix,2024-05-19,sainz,Carlos Sainz,Ferrari,4,5,10.0,Finished,5147577,https://www.formuradar.com
+2024,7,Emilia Romagna Grand Prix,2024-05-19,hamilton,Lewis Hamilton,Mercedes,8,6,8.0,Finished,5160356,https://www.formuradar.com
+2024,7,Emilia Romagna Grand Prix,2024-05-19,russell,George Russell,Mercedes,6,7,7.0,Finished,5172406,https://www.formuradar.com
+2024,7,Emilia Romagna Grand Prix,2024-05-19,perez,Sergio Pérez,Red Bull,11,8,4.0,Finished,5180028,https://www.formuradar.com
+2024,7,Emilia Romagna Grand Prix,2024-05-19,stroll,Lance Stroll,Aston Martin,13,9,2.0,Finished,5204808,https://www.formuradar.com
+2024,7,Emilia Romagna Grand Prix,2024-05-19,tsunoda,Yuki Tsunoda,RB F1 Team,7,10,1.0,Lapped,5143108,https://www.formuradar.com
+2024,7,Emilia Romagna Grand Prix,2024-05-19,hulkenberg,Nico Hülkenberg,Haas F1 Team,10,11,0.0,Lapped,5150529,https://www.formuradar.com
+2024,7,Emilia Romagna Grand Prix,2024-05-19,kevin_magnussen,Kevin Magnussen,Haas F1 Team,18,12,0.0,Lapped,5151686,https://www.formuradar.com
+2024,7,Emilia Romagna Grand Prix,2024-05-19,ricciardo,Daniel Ricciardo,RB F1 Team,9,13,0.0,Lapped,5152913,https://www.formuradar.com
+2024,7,Emilia Romagna Grand Prix,2024-05-19,ocon,Esteban Ocon,Alpine F1 Team,12,14,0.0,Lapped,5169159,https://www.formuradar.com
+2024,7,Emilia Romagna Grand Prix,2024-05-19,zhou,Guanyu Zhou,Sauber,17,15,0.0,Lapped,5170185,https://www.formuradar.com
+2024,7,Emilia Romagna Grand Prix,2024-05-19,gasly,Pierre Gasly,Alpine F1 Team,15,16,0.0,Lapped,5174967,https://www.formuradar.com
+2024,7,Emilia Romagna Grand Prix,2024-05-19,sargeant,Logan Sargeant,Williams,19,17,0.0,Lapped,5176303,https://www.formuradar.com
+2024,7,Emilia Romagna Grand Prix,2024-05-19,bottas,Valtteri Bottas,Sauber,16,18,0.0,Lapped,5181595,https://www.formuradar.com
+2024,7,Emilia Romagna Grand Prix,2024-05-19,alonso,Fernando Alonso,Aston Martin,20,19,0.0,Lapped,5200376,https://www.formuradar.com
+2024,7,Emilia Romagna Grand Prix,2024-05-19,albon,Alexander Albon,Williams,14,20,0.0,Retired,,https://www.formuradar.com
+2024,8,Monaco Grand Prix,2024-05-26,leclerc,Charles Leclerc,Ferrari,1,1,25.0,Finished,8595554,https://www.formuradar.com
+2024,8,Monaco Grand Prix,2024-05-26,piastri,Oscar Piastri,McLaren,2,2,18.0,Finished,8602706,https://www.formuradar.com
+2024,8,Monaco Grand Prix,2024-05-26,sainz,Carlos Sainz,Ferrari,3,3,15.0,Finished,8603139,https://www.formuradar.com
+2024,8,Monaco Grand Prix,2024-05-26,norris,Lando Norris,McLaren,4,4,12.0,Finished,8604204,https://www.formuradar.com
+2024,8,Monaco Grand Prix,2024-05-26,russell,George Russell,Mercedes,5,5,10.0,Finished,8608863,https://www.formuradar.com
+2024,8,Monaco Grand Prix,2024-05-26,max_verstappen,Max Verstappen,Red Bull,6,6,8.0,Finished,8609407,https://www.formuradar.com
+2024,8,Monaco Grand Prix,2024-05-26,hamilton,Lewis Hamilton,Mercedes,7,7,7.0,Finished,8610462,https://www.formuradar.com
+2024,8,Monaco Grand Prix,2024-05-26,tsunoda,Yuki Tsunoda,RB F1 Team,8,8,4.0,Lapped,8635041,https://www.formuradar.com
+2024,8,Monaco Grand Prix,2024-05-26,albon,Alexander Albon,Williams,9,9,2.0,Lapped,8649606,https://www.formuradar.com
+2024,8,Monaco Grand Prix,2024-05-26,gasly,Pierre Gasly,Alpine F1 Team,10,10,1.0,Lapped,8655795,https://www.formuradar.com
+2024,8,Monaco Grand Prix,2024-05-26,alonso,Fernando Alonso,Aston Martin,14,11,0.0,Lapped,8599408,https://www.formuradar.com
+2024,8,Monaco Grand Prix,2024-05-26,ricciardo,Daniel Ricciardo,RB F1 Team,12,12,0.0,Lapped,8599818,https://www.formuradar.com
+2024,8,Monaco Grand Prix,2024-05-26,bottas,Valtteri Bottas,Sauber,17,13,0.0,Lapped,8600042,https://www.formuradar.com
+2024,8,Monaco Grand Prix,2024-05-26,stroll,Lance Stroll,Aston Martin,13,14,0.0,Lapped,8601521,https://www.formuradar.com
+2024,8,Monaco Grand Prix,2024-05-26,sargeant,Logan Sargeant,Williams,15,15,0.0,Lapped,8604580,https://www.formuradar.com
+2024,8,Monaco Grand Prix,2024-05-26,zhou,Guanyu Zhou,Sauber,18,16,0.0,Lapped,8650814,https://www.formuradar.com
+2024,8,Monaco Grand Prix,2024-05-26,ocon,Esteban Ocon,Alpine F1 Team,11,17,0.0,Retired,,https://www.formuradar.com
+2024,8,Monaco Grand Prix,2024-05-26,perez,Sergio Pérez,Red Bull,16,18,0.0,Retired,,https://www.formuradar.com
+2024,8,Monaco Grand Prix,2024-05-26,hulkenberg,Nico Hülkenberg,Haas F1 Team,19,19,0.0,Retired,,https://www.formuradar.com
+2024,8,Monaco Grand Prix,2024-05-26,kevin_magnussen,Kevin Magnussen,Haas F1 Team,20,20,0.0,Retired,,https://www.formuradar.com
+2024,9,Canadian Grand Prix,2024-06-09,max_verstappen,Max Verstappen,Red Bull,2,1,25.0,Finished,6347927,https://www.formuradar.com
+2024,9,Canadian Grand Prix,2024-06-09,norris,Lando Norris,McLaren,3,2,18.0,Finished,6351806,https://www.formuradar.com
+2024,9,Canadian Grand Prix,2024-06-09,russell,George Russell,Mercedes,1,3,15.0,Finished,6352244,https://www.formuradar.com
+2024,9,Canadian Grand Prix,2024-06-09,hamilton,Lewis Hamilton,Mercedes,7,4,13.0,Finished,6352842,https://www.formuradar.com
+2024,9,Canadian Grand Prix,2024-06-09,piastri,Oscar Piastri,McLaren,4,5,10.0,Finished,6358126,https://www.formuradar.com
+2024,9,Canadian Grand Prix,2024-06-09,alonso,Fernando Alonso,Aston Martin,6,6,8.0,Finished,6365437,https://www.formuradar.com
+2024,9,Canadian Grand Prix,2024-06-09,stroll,Lance Stroll,Aston Martin,9,7,6.0,Finished,6371552,https://www.formuradar.com
+2024,9,Canadian Grand Prix,2024-06-09,ricciardo,Daniel Ricciardo,RB F1 Team,5,8,4.0,Finished,6376599,https://www.formuradar.com
+2024,9,Canadian Grand Prix,2024-06-09,gasly,Pierre Gasly,Alpine F1 Team,15,9,2.0,Finished,6377948,https://www.formuradar.com
+2024,9,Canadian Grand Prix,2024-06-09,ocon,Esteban Ocon,Alpine F1 Team,18,10,1.0,Finished,6378240,https://www.formuradar.com
+2024,9,Canadian Grand Prix,2024-06-09,hulkenberg,Nico Hülkenberg,Haas F1 Team,17,11,0.0,Finished,6378751,https://www.formuradar.com
+2024,9,Canadian Grand Prix,2024-06-09,kevin_magnussen,Kevin Magnussen,Haas F1 Team,14,12,0.0,Finished,6379180,https://www.formuradar.com
+2024,9,Canadian Grand Prix,2024-06-09,bottas,Valtteri Bottas,Sauber,19,13,0.0,Finished,6388414,https://www.formuradar.com
+2024,9,Canadian Grand Prix,2024-06-09,tsunoda,Yuki Tsunoda,RB F1 Team,8,14,0.0,Finished,6400621,https://www.formuradar.com
+2024,9,Canadian Grand Prix,2024-06-09,zhou,Guanyu Zhou,Sauber,20,15,0.0,Lapped,6401455,https://www.formuradar.com
+2024,9,Canadian Grand Prix,2024-06-09,sainz,Carlos Sainz,Ferrari,12,16,0.0,Retired,,https://www.formuradar.com
+2024,9,Canadian Grand Prix,2024-06-09,albon,Alexander Albon,Williams,10,17,0.0,Retired,,https://www.formuradar.com
+2024,9,Canadian Grand Prix,2024-06-09,perez,Sergio Pérez,Red Bull,16,18,0.0,Retired,,https://www.formuradar.com
+2024,9,Canadian Grand Prix,2024-06-09,leclerc,Charles Leclerc,Ferrari,11,19,0.0,Retired,,https://www.formuradar.com
+2024,9,Canadian Grand Prix,2024-06-09,sargeant,Logan Sargeant,Williams,13,20,0.0,Retired,,https://www.formuradar.com
+2024,10,Spanish Grand Prix,2024-06-23,max_verstappen,Max Verstappen,Red Bull,2,1,25.0,Finished,5300227,https://www.formuradar.com
+2024,10,Spanish Grand Prix,2024-06-23,norris,Lando Norris,McLaren,1,2,19.0,Finished,5302446,https://www.formuradar.com
+2024,10,Spanish Grand Prix,2024-06-23,hamilton,Lewis Hamilton,Mercedes,3,3,15.0,Finished,5318017,https://www.formuradar.com
+2024,10,Spanish Grand Prix,2024-06-23,russell,George Russell,Mercedes,4,4,12.0,Finished,5322547,https://www.formuradar.com
+2024,10,Spanish Grand Prix,2024-06-23,leclerc,Charles Leclerc,Ferrari,5,5,10.0,Finished,5322936,https://www.formuradar.com
+2024,10,Spanish Grand Prix,2024-06-23,sainz,Carlos Sainz,Ferrari,6,6,8.0,Finished,5331255,https://www.formuradar.com
+2024,10,Spanish Grand Prix,2024-06-23,piastri,Oscar Piastri,McLaren,9,7,6.0,Finished,5333987,https://www.formuradar.com
+2024,10,Spanish Grand Prix,2024-06-23,perez,Sergio Pérez,Red Bull,11,8,4.0,Finished,5359751,https://www.formuradar.com
+2024,10,Spanish Grand Prix,2024-06-23,gasly,Pierre Gasly,Alpine F1 Team,7,9,2.0,Finished,5362252,https://www.formuradar.com
+2024,10,Spanish Grand Prix,2024-06-23,ocon,Esteban Ocon,Alpine F1 Team,8,10,1.0,Finished,5372116,https://www.formuradar.com
+2024,10,Spanish Grand Prix,2024-06-23,hulkenberg,Nico Hülkenberg,Haas F1 Team,13,11,0.0,Finished,5379442,https://www.formuradar.com
+2024,10,Spanish Grand Prix,2024-06-23,alonso,Fernando Alonso,Aston Martin,10,12,0.0,Lapped,5309724,https://www.formuradar.com
+2024,10,Spanish Grand Prix,2024-06-23,zhou,Guanyu Zhou,Sauber,15,13,0.0,Lapped,5315703,https://www.formuradar.com
+2024,10,Spanish Grand Prix,2024-06-23,stroll,Lance Stroll,Aston Martin,14,14,0.0,Lapped,5325479,https://www.formuradar.com
+2024,10,Spanish Grand Prix,2024-06-23,ricciardo,Daniel Ricciardo,RB F1 Team,18,15,0.0,Lapped,5344277,https://www.formuradar.com
+2024,10,Spanish Grand Prix,2024-06-23,bottas,Valtteri Bottas,Sauber,12,16,0.0,Lapped,5353540,https://www.formuradar.com
+2024,10,Spanish Grand Prix,2024-06-23,kevin_magnussen,Kevin Magnussen,Haas F1 Team,16,17,0.0,Lapped,5355015,https://www.formuradar.com
+2024,10,Spanish Grand Prix,2024-06-23,albon,Alexander Albon,Williams,20,18,0.0,Lapped,5358376,https://www.formuradar.com
+2024,10,Spanish Grand Prix,2024-06-23,tsunoda,Yuki Tsunoda,RB F1 Team,17,19,0.0,Lapped,5369131,https://www.formuradar.com
+2024,10,Spanish Grand Prix,2024-06-23,sargeant,Logan Sargeant,Williams,19,20,0.0,Lapped,5305093,https://www.formuradar.com
+2024,11,Austrian Grand Prix,2024-06-30,russell,George Russell,Mercedes,3,1,25.0,Finished,5062798,https://www.formuradar.com
+2024,11,Austrian Grand Prix,2024-06-30,piastri,Oscar Piastri,McLaren,7,2,18.0,Finished,5064704,https://www.formuradar.com
+2024,11,Austrian Grand Prix,2024-06-30,sainz,Carlos Sainz,Ferrari,4,3,15.0,Finished,5067331,https://www.formuradar.com
+2024,11,Austrian Grand Prix,2024-06-30,hamilton,Lewis Hamilton,Mercedes,5,4,12.0,Finished,5085940,https://www.formuradar.com
+2024,11,Austrian Grand Prix,2024-06-30,max_verstappen,Max Verstappen,Red Bull,1,5,10.0,Finished,5100051,https://www.formuradar.com
+2024,11,Austrian Grand Prix,2024-06-30,hulkenberg,Nico Hülkenberg,Haas F1 Team,9,6,8.0,Finished,5116886,https://www.formuradar.com
+2024,11,Austrian Grand Prix,2024-06-30,perez,Sergio Pérez,Red Bull,8,7,6.0,Finished,5117470,https://www.formuradar.com
+2024,11,Austrian Grand Prix,2024-06-30,kevin_magnussen,Kevin Magnussen,Haas F1 Team,12,8,4.0,Finished,5123153,https://www.formuradar.com
+2024,11,Austrian Grand Prix,2024-06-30,ricciardo,Daniel Ricciardo,RB F1 Team,11,9,2.0,Finished,5123967,https://www.formuradar.com
+2024,11,Austrian Grand Prix,2024-06-30,gasly,Pierre Gasly,Alpine F1 Team,13,10,1.0,Finished,5124564,https://www.formuradar.com
+2024,11,Austrian Grand Prix,2024-06-30,leclerc,Charles Leclerc,Ferrari,6,11,0.0,Finished,5129854,https://www.formuradar.com
+2024,11,Austrian Grand Prix,2024-06-30,ocon,Esteban Ocon,Alpine F1 Team,10,12,0.0,Finished,5131123,https://www.formuradar.com
+2024,11,Austrian Grand Prix,2024-06-30,stroll,Lance Stroll,Aston Martin,17,13,0.0,Lapped,5073032,https://www.formuradar.com
+2024,11,Austrian Grand Prix,2024-06-30,tsunoda,Yuki Tsunoda,RB F1 Team,14,14,0.0,Lapped,5075943,https://www.formuradar.com
+2024,11,Austrian Grand Prix,2024-06-30,albon,Alexander Albon,Williams,16,15,0.0,Lapped,5078664,https://www.formuradar.com
+2024,11,Austrian Grand Prix,2024-06-30,bottas,Valtteri Bottas,Sauber,18,16,0.0,Lapped,5082173,https://www.formuradar.com
+2024,11,Austrian Grand Prix,2024-06-30,zhou,Guanyu Zhou,Sauber,20,17,0.0,Lapped,5107680,https://www.formuradar.com
+2024,11,Austrian Grand Prix,2024-06-30,alonso,Fernando Alonso,Aston Martin,15,18,0.0,Lapped,5110458,https://www.formuradar.com
+2024,11,Austrian Grand Prix,2024-06-30,sargeant,Logan Sargeant,Williams,19,19,0.0,Lapped,5069107,https://www.formuradar.com
+2024,11,Austrian Grand Prix,2024-06-30,norris,Lando Norris,McLaren,2,20,0.0,Lapped,4596054,https://www.formuradar.com
+2024,12,British Grand Prix,2024-07-07,hamilton,Lewis Hamilton,Mercedes,2,1,25.0,Finished,4947059,https://www.formuradar.com
+2024,12,British Grand Prix,2024-07-07,max_verstappen,Max Verstappen,Red Bull,4,2,18.0,Finished,4948524,https://www.formuradar.com
+2024,12,British Grand Prix,2024-07-07,norris,Lando Norris,McLaren,3,3,15.0,Finished,4954606,https://www.formuradar.com
+2024,12,British Grand Prix,2024-07-07,piastri,Oscar Piastri,McLaren,5,4,12.0,Finished,4959488,https://www.formuradar.com
+2024,12,British Grand Prix,2024-07-07,sainz,Carlos Sainz,Ferrari,7,5,11.0,Finished,4994377,https://www.formuradar.com
+2024,12,British Grand Prix,2024-07-07,hulkenberg,Nico Hülkenberg,Haas F1 Team,6,6,8.0,Finished,5002781,https://www.formuradar.com
+2024,12,British Grand Prix,2024-07-07,stroll,Lance Stroll,Aston Martin,8,7,6.0,Finished,5003628,https://www.formuradar.com
+2024,12,British Grand Prix,2024-07-07,alonso,Fernando Alonso,Aston Martin,10,8,4.0,Finished,5010636,https://www.formuradar.com
+2024,12,British Grand Prix,2024-07-07,albon,Alexander Albon,Williams,9,9,2.0,Finished,5015446,https://www.formuradar.com
+2024,12,British Grand Prix,2024-07-07,tsunoda,Yuki Tsunoda,RB F1 Team,13,10,1.0,Finished,5026362,https://www.formuradar.com
+2024,12,British Grand Prix,2024-07-07,sargeant,Logan Sargeant,Williams,12,11,0.0,Finished,5036019,https://www.formuradar.com
+2024,12,British Grand Prix,2024-07-07,kevin_magnussen,Kevin Magnussen,Haas F1 Team,17,12,0.0,Finished,5037212,https://www.formuradar.com
+2024,12,British Grand Prix,2024-07-07,ricciardo,Daniel Ricciardo,RB F1 Team,15,13,0.0,Lapped,4956996,https://www.formuradar.com
+2024,12,British Grand Prix,2024-07-07,leclerc,Charles Leclerc,Ferrari,11,14,0.0,Lapped,4987532,https://www.formuradar.com
+2024,12,British Grand Prix,2024-07-07,bottas,Valtteri Bottas,Sauber,16,15,0.0,Lapped,4988880,https://www.formuradar.com
+2024,12,British Grand Prix,2024-07-07,ocon,Esteban Ocon,Alpine F1 Team,18,16,0.0,Lapped,4957741,https://www.formuradar.com
+2024,12,British Grand Prix,2024-07-07,perez,Sergio Pérez,Red Bull,20,17,0.0,Lapped,4965064,https://www.formuradar.com
+2024,12,British Grand Prix,2024-07-07,zhou,Guanyu Zhou,Sauber,14,18,0.0,Lapped,5001535,https://www.formuradar.com
+2024,12,British Grand Prix,2024-07-07,russell,George Russell,Mercedes,1,19,0.0,Retired,,https://www.formuradar.com
+2024,12,British Grand Prix,2024-07-07,gasly,Pierre Gasly,Alpine F1 Team,19,20,0.0,Did not start,,https://www.formuradar.com
+2024,13,Hungarian Grand Prix,2024-07-21,piastri,Oscar Piastri,McLaren,2,1,25.0,Finished,5881989,https://www.formuradar.com
+2024,13,Hungarian Grand Prix,2024-07-21,norris,Lando Norris,McLaren,1,2,18.0,Finished,5884130,https://www.formuradar.com
+2024,13,Hungarian Grand Prix,2024-07-21,hamilton,Lewis Hamilton,Mercedes,5,3,15.0,Finished,5896869,https://www.formuradar.com
+2024,13,Hungarian Grand Prix,2024-07-21,leclerc,Charles Leclerc,Ferrari,6,4,12.0,Finished,5901675,https://www.formuradar.com
+2024,13,Hungarian Grand Prix,2024-07-21,max_verstappen,Max Verstappen,Red Bull,3,5,10.0,Finished,5903338,https://www.formuradar.com
+2024,13,Hungarian Grand Prix,2024-07-21,sainz,Carlos Sainz,Ferrari,4,6,8.0,Finished,5905062,https://www.formuradar.com
+2024,13,Hungarian Grand Prix,2024-07-21,perez,Sergio Pérez,Red Bull,16,7,6.0,Finished,5921781,https://www.formuradar.com
+2024,13,Hungarian Grand Prix,2024-07-21,russell,George Russell,Mercedes,17,8,5.0,Finished,5924357,https://www.formuradar.com
+2024,13,Hungarian Grand Prix,2024-07-21,tsunoda,Yuki Tsunoda,RB F1 Team,10,9,2.0,Finished,5959248,https://www.formuradar.com
+2024,13,Hungarian Grand Prix,2024-07-21,stroll,Lance Stroll,Aston Martin,8,10,1.0,Finished,5959965,https://www.formuradar.com
+2024,13,Hungarian Grand Prix,2024-07-21,alonso,Fernando Alonso,Aston Martin,7,11,0.0,Finished,5964449,https://www.formuradar.com
+2024,13,Hungarian Grand Prix,2024-07-21,ricciardo,Daniel Ricciardo,RB F1 Team,9,12,0.0,Lapped,5899913,https://www.formuradar.com
+2024,13,Hungarian Grand Prix,2024-07-21,hulkenberg,Nico Hülkenberg,Haas F1 Team,11,13,0.0,Lapped,5915173,https://www.formuradar.com
+2024,13,Hungarian Grand Prix,2024-07-21,albon,Alexander Albon,Williams,13,14,0.0,Lapped,5918758,https://www.formuradar.com
+2024,13,Hungarian Grand Prix,2024-07-21,kevin_magnussen,Kevin Magnussen,Haas F1 Team,15,15,0.0,Lapped,5927291,https://www.formuradar.com
+2024,13,Hungarian Grand Prix,2024-07-21,bottas,Valtteri Bottas,Sauber,12,16,0.0,Lapped,5927398,https://www.formuradar.com
+2024,13,Hungarian Grand Prix,2024-07-21,sargeant,Logan Sargeant,Williams,14,17,0.0,Lapped,5934580,https://www.formuradar.com
+2024,13,Hungarian Grand Prix,2024-07-21,ocon,Esteban Ocon,Alpine F1 Team,19,18,0.0,Lapped,5942918,https://www.formuradar.com
+2024,13,Hungarian Grand Prix,2024-07-21,zhou,Guanyu Zhou,Sauber,18,19,0.0,Lapped,5945587,https://www.formuradar.com
+2024,13,Hungarian Grand Prix,2024-07-21,gasly,Pierre Gasly,Alpine F1 Team,20,20,0.0,Retired,,https://www.formuradar.com
+2024,14,Belgian Grand Prix,2024-07-28,hamilton,Lewis Hamilton,Mercedes,3,1,25.0,Finished,4797566,https://www.formuradar.com
+2024,14,Belgian Grand Prix,2024-07-28,piastri,Oscar Piastri,McLaren,5,2,18.0,Finished,4798213,https://www.formuradar.com
+2024,14,Belgian Grand Prix,2024-07-28,leclerc,Charles Leclerc,Ferrari,1,3,15.0,Finished,4805589,https://www.formuradar.com
+2024,14,Belgian Grand Prix,2024-07-28,max_verstappen,Max Verstappen,Red Bull,11,4,12.0,Finished,4806266,https://www.formuradar.com
+2024,14,Belgian Grand Prix,2024-07-28,norris,Lando Norris,McLaren,4,5,10.0,Finished,4806890,https://www.formuradar.com
+2024,14,Belgian Grand Prix,2024-07-28,sainz,Carlos Sainz,Ferrari,7,6,8.0,Finished,4816835,https://www.formuradar.com
+2024,14,Belgian Grand Prix,2024-07-28,perez,Sergio Pérez,Red Bull,2,7,7.0,Finished,4840235,https://www.formuradar.com
+2024,14,Belgian Grand Prix,2024-07-28,alonso,Fernando Alonso,Aston Martin,8,8,4.0,Finished,4847003,https://www.formuradar.com
+2024,14,Belgian Grand Prix,2024-07-28,ocon,Esteban Ocon,Alpine F1 Team,9,9,2.0,Finished,4849592,https://www.formuradar.com
+2024,14,Belgian Grand Prix,2024-07-28,ricciardo,Daniel Ricciardo,RB F1 Team,13,10,1.0,Finished,4851966,https://www.formuradar.com
+2024,14,Belgian Grand Prix,2024-07-28,stroll,Lance Stroll,Aston Martin,15,11,0.0,Finished,4860051,https://www.formuradar.com
+2024,14,Belgian Grand Prix,2024-07-28,albon,Alexander Albon,Williams,10,12,0.0,Finished,4860691,https://www.formuradar.com
+2024,14,Belgian Grand Prix,2024-07-28,gasly,Pierre Gasly,Alpine F1 Team,12,13,0.0,Finished,4861405,https://www.formuradar.com
+2024,14,Belgian Grand Prix,2024-07-28,kevin_magnussen,Kevin Magnussen,Haas F1 Team,17,14,0.0,Finished,4863671,https://www.formuradar.com
+2024,14,Belgian Grand Prix,2024-07-28,bottas,Valtteri Bottas,Sauber,14,15,0.0,Finished,4867678,https://www.formuradar.com
+2024,14,Belgian Grand Prix,2024-07-28,tsunoda,Yuki Tsunoda,RB F1 Team,20,16,0.0,Finished,4873777,https://www.formuradar.com
+2024,14,Belgian Grand Prix,2024-07-28,sargeant,Logan Sargeant,Williams,18,17,0.0,Finished,4883097,https://www.formuradar.com
+2024,14,Belgian Grand Prix,2024-07-28,hulkenberg,Nico Hülkenberg,Haas F1 Team,16,18,0.0,Finished,4885873,https://www.formuradar.com
+2024,14,Belgian Grand Prix,2024-07-28,zhou,Guanyu Zhou,Sauber,19,19,0.0,Retired,,https://www.formuradar.com
+2024,14,Belgian Grand Prix,2024-07-28,russell,George Russell,Mercedes,6,20,0.0,Disqualified,4797040,https://www.formuradar.com
+2024,15,Dutch Grand Prix,2024-08-25,norris,Lando Norris,McLaren,1,1,26.0,Finished,5445519,https://www.formuradar.com
+2024,15,Dutch Grand Prix,2024-08-25,max_verstappen,Max Verstappen,Red Bull,2,2,18.0,Finished,5468415,https://www.formuradar.com
+2024,15,Dutch Grand Prix,2024-08-25,leclerc,Charles Leclerc,Ferrari,6,3,15.0,Finished,5470958,https://www.formuradar.com
+2024,15,Dutch Grand Prix,2024-08-25,piastri,Oscar Piastri,McLaren,3,4,12.0,Finished,5472856,https://www.formuradar.com
+2024,15,Dutch Grand Prix,2024-08-25,sainz,Carlos Sainz,Ferrari,10,5,10.0,Finished,5477656,https://www.formuradar.com
+2024,15,Dutch Grand Prix,2024-08-25,perez,Sergio Pérez,Red Bull,5,6,8.0,Finished,5485061,https://www.formuradar.com
+2024,15,Dutch Grand Prix,2024-08-25,russell,George Russell,Mercedes,4,7,6.0,Finished,5490136,https://www.formuradar.com
+2024,15,Dutch Grand Prix,2024-08-25,hamilton,Lewis Hamilton,Mercedes,14,8,4.0,Finished,5495118,https://www.formuradar.com
+2024,15,Dutch Grand Prix,2024-08-25,gasly,Pierre Gasly,Alpine F1 Team,9,9,2.0,Lapped,5454123,https://www.formuradar.com
+2024,15,Dutch Grand Prix,2024-08-25,alonso,Fernando Alonso,Aston Martin,7,10,1.0,Lapped,5459052,https://www.formuradar.com
+2024,15,Dutch Grand Prix,2024-08-25,hulkenberg,Nico Hülkenberg,Haas F1 Team,12,11,0.0,Lapped,5464733,https://www.formuradar.com
+2024,15,Dutch Grand Prix,2024-08-25,ricciardo,Daniel Ricciardo,RB F1 Team,13,12,0.0,Lapped,5466586,https://www.formuradar.com
+2024,15,Dutch Grand Prix,2024-08-25,stroll,Lance Stroll,Aston Martin,8,13,0.0,Lapped,5471231,https://www.formuradar.com
+2024,15,Dutch Grand Prix,2024-08-25,albon,Alexander Albon,Williams,19,14,0.0,Lapped,5486230,https://www.formuradar.com
+2024,15,Dutch Grand Prix,2024-08-25,ocon,Esteban Ocon,Alpine F1 Team,15,15,0.0,Lapped,5492397,https://www.formuradar.com
+2024,15,Dutch Grand Prix,2024-08-25,sargeant,Logan Sargeant,Williams,18,16,0.0,Lapped,5510058,https://www.formuradar.com
+2024,15,Dutch Grand Prix,2024-08-25,tsunoda,Yuki Tsunoda,RB F1 Team,11,17,0.0,Lapped,5510665,https://www.formuradar.com
+2024,15,Dutch Grand Prix,2024-08-25,kevin_magnussen,Kevin Magnussen,Haas F1 Team,20,18,0.0,Lapped,5511226,https://www.formuradar.com
+2024,15,Dutch Grand Prix,2024-08-25,bottas,Valtteri Bottas,Sauber,16,19,0.0,Lapped,5448767,https://www.formuradar.com
+2024,15,Dutch Grand Prix,2024-08-25,zhou,Guanyu Zhou,Sauber,17,20,0.0,Lapped,5481538,https://www.formuradar.com
+2024,16,Italian Grand Prix,2024-09-01,leclerc,Charles Leclerc,Ferrari,4,1,25.0,Finished,4480727,https://www.formuradar.com
+2024,16,Italian Grand Prix,2024-09-01,piastri,Oscar Piastri,McLaren,2,2,18.0,Finished,4483391,https://www.formuradar.com
+2024,16,Italian Grand Prix,2024-09-01,norris,Lando Norris,McLaren,1,3,16.0,Finished,4486880,https://www.formuradar.com
+2024,16,Italian Grand Prix,2024-09-01,sainz,Carlos Sainz,Ferrari,5,4,12.0,Finished,4496348,https://www.formuradar.com
+2024,16,Italian Grand Prix,2024-09-01,hamilton,Lewis Hamilton,Mercedes,6,5,10.0,Finished,4503547,https://www.formuradar.com
+2024,16,Italian Grand Prix,2024-09-01,max_verstappen,Max Verstappen,Red Bull,7,6,8.0,Finished,4518659,https://www.formuradar.com
+2024,16,Italian Grand Prix,2024-09-01,russell,George Russell,Mercedes,3,7,6.0,Finished,4520442,https://www.formuradar.com
+2024,16,Italian Grand Prix,2024-09-01,perez,Sergio Pérez,Red Bull,8,8,4.0,Finished,4534875,https://www.formuradar.com
+2024,16,Italian Grand Prix,2024-09-01,albon,Alexander Albon,Williams,9,9,2.0,Finished,4548183,https://www.formuradar.com
+2024,16,Italian Grand Prix,2024-09-01,kevin_magnussen,Kevin Magnussen,Haas F1 Team,13,10,1.0,Finished,4549029,https://www.formuradar.com
+2024,16,Italian Grand Prix,2024-09-01,alonso,Fernando Alonso,Aston Martin,11,11,0.0,Finished,4549222,https://www.formuradar.com
+2024,16,Italian Grand Prix,2024-09-01,colapinto,Franco Colapinto,Williams,18,12,0.0,Finished,4562035,https://www.formuradar.com
+2024,16,Italian Grand Prix,2024-09-01,ricciardo,Daniel Ricciardo,RB F1 Team,12,13,0.0,Finished,4574179,https://www.formuradar.com
+2024,16,Italian Grand Prix,2024-09-01,ocon,Esteban Ocon,Alpine F1 Team,15,14,0.0,Lapped,4493386,https://www.formuradar.com
+2024,16,Italian Grand Prix,2024-09-01,gasly,Pierre Gasly,Alpine F1 Team,14,15,0.0,Lapped,4499071,https://www.formuradar.com
+2024,16,Italian Grand Prix,2024-09-01,bottas,Valtteri Bottas,Sauber,19,16,0.0,Lapped,4507938,https://www.formuradar.com
+2024,16,Italian Grand Prix,2024-09-01,hulkenberg,Nico Hülkenberg,Haas F1 Team,10,17,0.0,Lapped,4511597,https://www.formuradar.com
+2024,16,Italian Grand Prix,2024-09-01,zhou,Guanyu Zhou,Sauber,20,18,0.0,Lapped,4520782,https://www.formuradar.com
+2024,16,Italian Grand Prix,2024-09-01,stroll,Lance Stroll,Aston Martin,17,19,0.0,Lapped,4524235,https://www.formuradar.com
+2024,16,Italian Grand Prix,2024-09-01,tsunoda,Yuki Tsunoda,RB F1 Team,16,20,0.0,Retired,,https://www.formuradar.com
+2024,17,Azerbaijan Grand Prix,2024-09-15,piastri,Oscar Piastri,McLaren,2,1,25.0,Finished,5578007,https://www.formuradar.com
+2024,17,Azerbaijan Grand Prix,2024-09-15,leclerc,Charles Leclerc,Ferrari,1,2,18.0,Finished,5588917,https://www.formuradar.com
+2024,17,Azerbaijan Grand Prix,2024-09-15,russell,George Russell,Mercedes,5,3,15.0,Finished,5609335,https://www.formuradar.com
+2024,17,Azerbaijan Grand Prix,2024-09-15,norris,Lando Norris,McLaren,15,4,13.0,Finished,5614150,https://www.formuradar.com
+2024,17,Azerbaijan Grand Prix,2024-09-15,max_verstappen,Max Verstappen,Red Bull,6,5,10.0,Finished,5655105,https://www.formuradar.com
+2024,17,Azerbaijan Grand Prix,2024-09-15,alonso,Fernando Alonso,Aston Martin,7,6,8.0,Finished,5663475,https://www.formuradar.com
+2024,17,Azerbaijan Grand Prix,2024-09-15,albon,Alexander Albon,Williams,9,7,6.0,Finished,5665403,https://www.formuradar.com
+2024,17,Azerbaijan Grand Prix,2024-09-15,colapinto,Franco Colapinto,Williams,8,8,4.0,Finished,5667548,https://www.formuradar.com
+2024,17,Azerbaijan Grand Prix,2024-09-15,hamilton,Lewis Hamilton,Mercedes,19,9,2.0,Finished,5670408,https://www.formuradar.com
+2024,17,Azerbaijan Grand Prix,2024-09-15,bearman,Oliver Bearman,Haas F1 Team,10,10,1.0,Finished,5671134,https://www.formuradar.com
+2024,17,Azerbaijan Grand Prix,2024-09-15,hulkenberg,Nico Hülkenberg,Haas F1 Team,12,11,0.0,Finished,5671472,https://www.formuradar.com
+2024,17,Azerbaijan Grand Prix,2024-09-15,gasly,Pierre Gasly,Alpine F1 Team,18,12,0.0,Finished,5695196,https://www.formuradar.com
+2024,17,Azerbaijan Grand Prix,2024-09-15,ricciardo,Daniel Ricciardo,RB F1 Team,14,13,0.0,Finished,5724914,https://www.formuradar.com
+2024,17,Azerbaijan Grand Prix,2024-09-15,zhou,Guanyu Zhou,Sauber,17,14,0.0,Finished,5726848,https://www.formuradar.com
+2024,17,Azerbaijan Grand Prix,2024-09-15,ocon,Esteban Ocon,Alpine F1 Team,20,15,0.0,Lapped,5599351,https://www.formuradar.com
+2024,17,Azerbaijan Grand Prix,2024-09-15,bottas,Valtteri Bottas,Sauber,16,16,0.0,Lapped,5603402,https://www.formuradar.com
+2024,17,Azerbaijan Grand Prix,2024-09-15,perez,Sergio Pérez,Red Bull,4,17,0.0,Retired,5321198,https://www.formuradar.com
+2024,17,Azerbaijan Grand Prix,2024-09-15,sainz,Carlos Sainz,Ferrari,3,18,0.0,Retired,5321768,https://www.formuradar.com
+2024,17,Azerbaijan Grand Prix,2024-09-15,stroll,Lance Stroll,Aston Martin,13,19,0.0,Retired,5001080,https://www.formuradar.com
+2024,17,Azerbaijan Grand Prix,2024-09-15,tsunoda,Yuki Tsunoda,RB F1 Team,11,20,0.0,Retired,,https://www.formuradar.com
+2024,18,Singapore Grand Prix,2024-09-22,norris,Lando Norris,McLaren,1,1,25.0,Finished,6052571,https://www.formuradar.com
+2024,18,Singapore Grand Prix,2024-09-22,max_verstappen,Max Verstappen,Red Bull,2,2,18.0,Finished,6073516,https://www.formuradar.com
+2024,18,Singapore Grand Prix,2024-09-22,piastri,Oscar Piastri,McLaren,5,3,15.0,Finished,6094394,https://www.formuradar.com
+2024,18,Singapore Grand Prix,2024-09-22,russell,George Russell,Mercedes,4,4,12.0,Finished,6113611,https://www.formuradar.com
+2024,18,Singapore Grand Prix,2024-09-22,leclerc,Charles Leclerc,Ferrari,9,5,10.0,Finished,6115001,https://www.formuradar.com
+2024,18,Singapore Grand Prix,2024-09-22,hamilton,Lewis Hamilton,Mercedes,3,6,8.0,Finished,6137819,https://www.formuradar.com
+2024,18,Singapore Grand Prix,2024-09-22,sainz,Carlos Sainz,Ferrari,10,7,6.0,Finished,6148610,https://www.formuradar.com
+2024,18,Singapore Grand Prix,2024-09-22,alonso,Fernando Alonso,Aston Martin,7,8,4.0,Lapped,6053444,https://www.formuradar.com
+2024,18,Singapore Grand Prix,2024-09-22,hulkenberg,Nico Hülkenberg,Haas F1 Team,6,9,2.0,Lapped,6055711,https://www.formuradar.com
+2024,18,Singapore Grand Prix,2024-09-22,perez,Sergio Pérez,Red Bull,13,10,1.0,Lapped,6057195,https://www.formuradar.com
+2024,18,Singapore Grand Prix,2024-09-22,colapinto,Franco Colapinto,Williams,12,11,0.0,Lapped,6058855,https://www.formuradar.com
+2024,18,Singapore Grand Prix,2024-09-22,tsunoda,Yuki Tsunoda,RB F1 Team,8,12,0.0,Lapped,6061363,https://www.formuradar.com
+2024,18,Singapore Grand Prix,2024-09-22,ocon,Esteban Ocon,Alpine F1 Team,15,13,0.0,Lapped,6096576,https://www.formuradar.com
+2024,18,Singapore Grand Prix,2024-09-22,stroll,Lance Stroll,Aston Martin,17,14,0.0,Lapped,6100142,https://www.formuradar.com
+2024,18,Singapore Grand Prix,2024-09-22,zhou,Guanyu Zhou,Sauber,20,15,0.0,Lapped,6109791,https://www.formuradar.com
+2024,18,Singapore Grand Prix,2024-09-22,bottas,Valtteri Bottas,Sauber,19,16,0.0,Lapped,6110400,https://www.formuradar.com
+2024,18,Singapore Grand Prix,2024-09-22,gasly,Pierre Gasly,Alpine F1 Team,18,17,0.0,Lapped,6111630,https://www.formuradar.com
+2024,18,Singapore Grand Prix,2024-09-22,ricciardo,Daniel Ricciardo,RB F1 Team,16,18,0.0,Lapped,6142367,https://www.formuradar.com
+2024,18,Singapore Grand Prix,2024-09-22,kevin_magnussen,Kevin Magnussen,Haas F1 Team,14,19,0.0,Retired,5811906,https://www.formuradar.com
+2024,18,Singapore Grand Prix,2024-09-22,albon,Alexander Albon,Williams,11,20,0.0,Retired,,https://www.formuradar.com
+2024,19,United States Grand Prix,2024-10-20,leclerc,Charles Leclerc,Ferrari,4,1,25.0,Finished,5709639,https://www.formuradar.com
+2024,19,United States Grand Prix,2024-10-20,sainz,Carlos Sainz,Ferrari,3,2,18.0,Finished,5718201,https://www.formuradar.com
+2024,19,United States Grand Prix,2024-10-20,max_verstappen,Max Verstappen,Red Bull,2,3,15.0,Finished,5729051,https://www.formuradar.com
+2024,19,United States Grand Prix,2024-10-20,norris,Lando Norris,McLaren,1,4,12.0,Finished,5729993,https://www.formuradar.com
+2024,19,United States Grand Prix,2024-10-20,piastri,Oscar Piastri,McLaren,5,5,10.0,Finished,5731560,https://www.formuradar.com
+2024,19,United States Grand Prix,2024-10-20,russell,George Russell,Mercedes,20,6,8.0,Finished,5765934,https://www.formuradar.com
+2024,19,United States Grand Prix,2024-10-20,perez,Sergio Pérez,Red Bull,9,7,6.0,Finished,5768711,https://www.formuradar.com
+2024,19,United States Grand Prix,2024-10-20,hulkenberg,Nico Hülkenberg,Haas F1 Team,11,8,4.0,Finished,5772596,https://www.formuradar.com
+2024,19,United States Grand Prix,2024-10-20,lawson,Liam Lawson,RB F1 Team,19,9,2.0,Finished,5780202,https://www.formuradar.com
+2024,19,United States Grand Prix,2024-10-20,colapinto,Franco Colapinto,Williams,15,10,1.0,Finished,5781618,https://www.formuradar.com
+2024,19,United States Grand Prix,2024-10-20,kevin_magnussen,Kevin Magnussen,Haas F1 Team,8,11,0.0,Finished,5789421,https://www.formuradar.com
+2024,19,United States Grand Prix,2024-10-20,gasly,Pierre Gasly,Alpine F1 Team,6,12,0.0,Finished,5800197,https://www.formuradar.com
+2024,19,United States Grand Prix,2024-10-20,alonso,Fernando Alonso,Aston Martin,7,13,0.0,Lapped,5711365,https://www.formuradar.com
+2024,19,United States Grand Prix,2024-10-20,tsunoda,Yuki Tsunoda,RB F1 Team,10,14,0.0,Lapped,5717851,https://www.formuradar.com
+2024,19,United States Grand Prix,2024-10-20,stroll,Lance Stroll,Aston Martin,13,15,0.0,Lapped,5726622,https://www.formuradar.com
+2024,19,United States Grand Prix,2024-10-20,albon,Alexander Albon,Williams,14,16,0.0,Lapped,5727731,https://www.formuradar.com
+2024,19,United States Grand Prix,2024-10-20,bottas,Valtteri Bottas,Sauber,16,17,0.0,Lapped,5743972,https://www.formuradar.com
+2024,19,United States Grand Prix,2024-10-20,ocon,Esteban Ocon,Alpine F1 Team,12,18,0.0,Lapped,5751751,https://www.formuradar.com
+2024,19,United States Grand Prix,2024-10-20,zhou,Guanyu Zhou,Sauber,18,19,0.0,Lapped,5758879,https://www.formuradar.com
+2024,19,United States Grand Prix,2024-10-20,hamilton,Lewis Hamilton,Mercedes,17,20,0.0,Retired,,https://www.formuradar.com
+2024,20,Mexico City Grand Prix,2024-10-27,sainz,Carlos Sainz,Ferrari,1,1,25.0,Finished,6055800,https://www.formuradar.com
+2024,20,Mexico City Grand Prix,2024-10-27,norris,Lando Norris,McLaren,3,2,18.0,Finished,6060505,https://www.formuradar.com
+2024,20,Mexico City Grand Prix,2024-10-27,leclerc,Charles Leclerc,Ferrari,4,3,16.0,Finished,6090187,https://www.formuradar.com
+2024,20,Mexico City Grand Prix,2024-10-27,hamilton,Lewis Hamilton,Mercedes,6,4,12.0,Finished,6100580,https://www.formuradar.com
+2024,20,Mexico City Grand Prix,2024-10-27,russell,George Russell,Mercedes,5,5,10.0,Finished,6104336,https://www.formuradar.com
+2024,20,Mexico City Grand Prix,2024-10-27,max_verstappen,Max Verstappen,Red Bull,2,6,8.0,Finished,6115358,https://www.formuradar.com
+2024,20,Mexico City Grand Prix,2024-10-27,kevin_magnussen,Kevin Magnussen,Haas F1 Team,7,7,6.0,Finished,6119442,https://www.formuradar.com
+2024,20,Mexico City Grand Prix,2024-10-27,piastri,Oscar Piastri,McLaren,17,8,4.0,Finished,6120728,https://www.formuradar.com
+2024,20,Mexico City Grand Prix,2024-10-27,hulkenberg,Nico Hülkenberg,Haas F1 Team,10,9,2.0,Lapped,6058520,https://www.formuradar.com
+2024,20,Mexico City Grand Prix,2024-10-27,gasly,Pierre Gasly,Alpine F1 Team,8,10,1.0,Lapped,6074387,https://www.formuradar.com
+2024,20,Mexico City Grand Prix,2024-10-27,stroll,Lance Stroll,Aston Martin,14,11,0.0,Lapped,6080872,https://www.formuradar.com
+2024,20,Mexico City Grand Prix,2024-10-27,colapinto,Franco Colapinto,Williams,16,12,0.0,Lapped,6093297,https://www.formuradar.com
+2024,20,Mexico City Grand Prix,2024-10-27,ocon,Esteban Ocon,Alpine F1 Team,0,13,0.0,Lapped,6095463,https://www.formuradar.com
+2024,20,Mexico City Grand Prix,2024-10-27,bottas,Valtteri Bottas,Sauber,15,14,0.0,Lapped,6098027,https://www.formuradar.com
+2024,20,Mexico City Grand Prix,2024-10-27,zhou,Guanyu Zhou,Sauber,19,15,0.0,Lapped,6117522,https://www.formuradar.com
+2024,20,Mexico City Grand Prix,2024-10-27,lawson,Liam Lawson,RB F1 Team,12,16,0.0,Lapped,6120266,https://www.formuradar.com
+2024,20,Mexico City Grand Prix,2024-10-27,perez,Sergio Pérez,Red Bull,18,17,0.0,Lapped,6129084,https://www.formuradar.com
+2024,20,Mexico City Grand Prix,2024-10-27,alonso,Fernando Alonso,Aston Martin,13,18,0.0,Retired,,https://www.formuradar.com
+2024,20,Mexico City Grand Prix,2024-10-27,albon,Alexander Albon,Williams,9,19,0.0,Retired,,https://www.formuradar.com
+2024,20,Mexico City Grand Prix,2024-10-27,tsunoda,Yuki Tsunoda,RB F1 Team,11,20,0.0,Retired,,https://www.formuradar.com
+2024,21,São Paulo Grand Prix,2024-11-03,max_verstappen,Max Verstappen,Red Bull,17,1,26.0,Finished,7614430,https://www.formuradar.com
+2024,21,São Paulo Grand Prix,2024-11-03,ocon,Esteban Ocon,Alpine F1 Team,4,2,18.0,Finished,7633907,https://www.formuradar.com
+2024,21,São Paulo Grand Prix,2024-11-03,gasly,Pierre Gasly,Alpine F1 Team,13,3,15.0,Finished,7636962,https://www.formuradar.com
+2024,21,São Paulo Grand Prix,2024-11-03,russell,George Russell,Mercedes,2,4,12.0,Finished,7637695,https://www.formuradar.com
+2024,21,São Paulo Grand Prix,2024-11-03,leclerc,Charles Leclerc,Ferrari,6,5,10.0,Finished,7644607,https://www.formuradar.com
+2024,21,São Paulo Grand Prix,2024-11-03,norris,Lando Norris,McLaren,1,6,8.0,Finished,7645802,https://www.formuradar.com
+2024,21,São Paulo Grand Prix,2024-11-03,tsunoda,Yuki Tsunoda,RB F1 Team,3,7,6.0,Finished,7656486,https://www.formuradar.com
+2024,21,São Paulo Grand Prix,2024-11-03,piastri,Oscar Piastri,McLaren,8,8,4.0,Finished,7659373,https://www.formuradar.com
+2024,21,São Paulo Grand Prix,2024-11-03,lawson,Liam Lawson,RB F1 Team,5,9,2.0,Finished,7664882,https://www.formuradar.com
+2024,21,São Paulo Grand Prix,2024-11-03,hamilton,Lewis Hamilton,Mercedes,14,10,1.0,Finished,7665183,https://www.formuradar.com
+2024,21,São Paulo Grand Prix,2024-11-03,perez,Sergio Pérez,Red Bull,12,11,0.0,Finished,7665961,https://www.formuradar.com
+2024,21,São Paulo Grand Prix,2024-11-03,bearman,Oliver Bearman,Haas F1 Team,15,12,0.0,Finished,7671515,https://www.formuradar.com
+2024,21,São Paulo Grand Prix,2024-11-03,bottas,Valtteri Bottas,Sauber,11,13,0.0,Finished,7678018,https://www.formuradar.com
+2024,21,São Paulo Grand Prix,2024-11-03,alonso,Fernando Alonso,Aston Martin,9,14,0.0,Finished,7692479,https://www.formuradar.com
+2024,21,São Paulo Grand Prix,2024-11-03,zhou,Guanyu Zhou,Sauber,19,15,0.0,Finished,7694079,https://www.formuradar.com
+2024,21,São Paulo Grand Prix,2024-11-03,sainz,Carlos Sainz,Ferrari,20,16,0.0,Retired,,https://www.formuradar.com
+2024,21,São Paulo Grand Prix,2024-11-03,colapinto,Franco Colapinto,Williams,16,17,0.0,Retired,,https://www.formuradar.com
+2024,21,São Paulo Grand Prix,2024-11-03,albon,Alexander Albon,Williams,7,18,0.0,Did not start,,https://www.formuradar.com
+2024,21,São Paulo Grand Prix,2024-11-03,stroll,Lance Stroll,Aston Martin,10,19,0.0,Did not start,,https://www.formuradar.com
+2024,21,São Paulo Grand Prix,2024-11-03,hulkenberg,Nico Hülkenberg,Haas F1 Team,18,20,0.0,Disqualified,,https://www.formuradar.com
+2024,22,Las Vegas Grand Prix,2024-11-23,russell,George Russell,Mercedes,1,1,25.0,Finished,4925969,https://www.formuradar.com
+2024,22,Las Vegas Grand Prix,2024-11-23,hamilton,Lewis Hamilton,Mercedes,10,2,18.0,Finished,4933282,https://www.formuradar.com
+2024,22,Las Vegas Grand Prix,2024-11-23,sainz,Carlos Sainz,Ferrari,2,3,15.0,Finished,4937875,https://www.formuradar.com
+2024,22,Las Vegas Grand Prix,2024-11-23,leclerc,Charles Leclerc,Ferrari,4,4,12.0,Finished,4940252,https://www.formuradar.com
+2024,22,Las Vegas Grand Prix,2024-11-23,max_verstappen,Max Verstappen,Red Bull,5,5,10.0,Finished,4942551,https://www.formuradar.com
+2024,22,Las Vegas Grand Prix,2024-11-23,norris,Lando Norris,McLaren,6,6,9.0,Finished,4969354,https://www.formuradar.com
+2024,22,Las Vegas Grand Prix,2024-11-23,piastri,Oscar Piastri,McLaren,8,7,6.0,Finished,4977334,https://www.formuradar.com
+2024,22,Las Vegas Grand Prix,2024-11-23,hulkenberg,Nico Hülkenberg,Haas F1 Team,9,8,4.0,Finished,4985777,https://www.formuradar.com
+2024,22,Las Vegas Grand Prix,2024-11-23,tsunoda,Yuki Tsunoda,RB F1 Team,7,9,2.0,Finished,4988777,https://www.formuradar.com
+2024,22,Las Vegas Grand Prix,2024-11-23,perez,Sergio Pérez,Red Bull,15,10,1.0,Finished,4989083,https://www.formuradar.com
+2024,22,Las Vegas Grand Prix,2024-11-23,alonso,Fernando Alonso,Aston Martin,16,11,0.0,Finished,4995164,https://www.formuradar.com
+2024,22,Las Vegas Grand Prix,2024-11-23,kevin_magnussen,Kevin Magnussen,Haas F1 Team,12,12,0.0,Finished,4995772,https://www.formuradar.com
+2024,22,Las Vegas Grand Prix,2024-11-23,zhou,Guanyu Zhou,Sauber,13,13,0.0,Finished,5000054,https://www.formuradar.com
+2024,22,Las Vegas Grand Prix,2024-11-23,colapinto,Franco Colapinto,Williams,20,14,0.0,Finished,5001141,https://www.formuradar.com
+2024,22,Las Vegas Grand Prix,2024-11-23,stroll,Lance Stroll,Aston Martin,18,15,0.0,Finished,5010071,https://www.formuradar.com
+2024,22,Las Vegas Grand Prix,2024-11-23,lawson,Liam Lawson,RB F1 Team,14,16,0.0,Finished,5016974,https://www.formuradar.com
+2024,22,Las Vegas Grand Prix,2024-11-23,ocon,Esteban Ocon,Alpine F1 Team,11,17,0.0,Lapped,4928029,https://www.formuradar.com
+2024,22,Las Vegas Grand Prix,2024-11-23,bottas,Valtteri Bottas,Sauber,19,18,0.0,Lapped,4937254,https://www.formuradar.com
+2024,22,Las Vegas Grand Prix,2024-11-23,albon,Alexander Albon,Williams,17,19,0.0,Retired,,https://www.formuradar.com
+2024,22,Las Vegas Grand Prix,2024-11-23,gasly,Pierre Gasly,Alpine F1 Team,3,20,0.0,Retired,,https://www.formuradar.com
+2024,23,Qatar Grand Prix,2024-12-01,max_verstappen,Max Verstappen,Red Bull,2,1,25.0,Finished,5465323,https://www.formuradar.com
+2024,23,Qatar Grand Prix,2024-12-01,leclerc,Charles Leclerc,Ferrari,5,2,18.0,Finished,5471354,https://www.formuradar.com
+2024,23,Qatar Grand Prix,2024-12-01,piastri,Oscar Piastri,McLaren,4,3,15.0,Finished,5472142,https://www.formuradar.com
+2024,23,Qatar Grand Prix,2024-12-01,russell,George Russell,Mercedes,1,4,12.0,Finished,5479427,https://www.formuradar.com
+2024,23,Qatar Grand Prix,2024-12-01,gasly,Pierre Gasly,Alpine F1 Team,11,5,10.0,Finished,5482105,https://www.formuradar.com
+2024,23,Qatar Grand Prix,2024-12-01,sainz,Carlos Sainz,Ferrari,7,6,8.0,Finished,5482799,https://www.formuradar.com
+2024,23,Qatar Grand Prix,2024-12-01,alonso,Fernando Alonso,Aston Martin,8,7,6.0,Finished,5485190,https://www.formuradar.com
+2024,23,Qatar Grand Prix,2024-12-01,zhou,Guanyu Zhou,Sauber,12,8,4.0,Finished,5490683,https://www.formuradar.com
+2024,23,Qatar Grand Prix,2024-12-01,kevin_magnussen,Kevin Magnussen,Haas F1 Team,10,9,2.0,Finished,5497500,https://www.formuradar.com
+2024,23,Qatar Grand Prix,2024-12-01,norris,Lando Norris,McLaren,3,10,2.0,Finished,5501085,https://www.formuradar.com
+2024,23,Qatar Grand Prix,2024-12-01,bottas,Valtteri Bottas,Sauber,13,11,0.0,Finished,5515566,https://www.formuradar.com
+2024,23,Qatar Grand Prix,2024-12-01,hamilton,Lewis Hamilton,Mercedes,6,12,0.0,Finished,5521445,https://www.formuradar.com
+2024,23,Qatar Grand Prix,2024-12-01,tsunoda,Yuki Tsunoda,RB F1 Team,14,13,0.0,Finished,5526423,https://www.formuradar.com
+2024,23,Qatar Grand Prix,2024-12-01,lawson,Liam Lawson,RB F1 Team,17,14,0.0,Finished,5527979,https://www.formuradar.com
+2024,23,Qatar Grand Prix,2024-12-01,albon,Alexander Albon,Williams,16,15,0.0,Lapped,5478292,https://www.formuradar.com
+2024,23,Qatar Grand Prix,2024-12-01,hulkenberg,Nico Hülkenberg,Haas F1 Team,18,16,0.0,Retired,,https://www.formuradar.com
+2024,23,Qatar Grand Prix,2024-12-01,perez,Sergio Pérez,Red Bull,9,17,0.0,Retired,,https://www.formuradar.com
+2024,23,Qatar Grand Prix,2024-12-01,stroll,Lance Stroll,Aston Martin,15,18,0.0,Retired,,https://www.formuradar.com
+2024,23,Qatar Grand Prix,2024-12-01,colapinto,Franco Colapinto,Williams,19,19,0.0,Retired,,https://www.formuradar.com
+2024,23,Qatar Grand Prix,2024-12-01,ocon,Esteban Ocon,Alpine F1 Team,20,20,0.0,Retired,,https://www.formuradar.com
+2024,24,Abu Dhabi Grand Prix,2024-12-08,norris,Lando Norris,McLaren,1,1,25.0,Finished,5193291,https://www.formuradar.com
+2024,24,Abu Dhabi Grand Prix,2024-12-08,sainz,Carlos Sainz,Ferrari,3,2,18.0,Finished,5199123,https://www.formuradar.com
+2024,24,Abu Dhabi Grand Prix,2024-12-08,leclerc,Charles Leclerc,Ferrari,19,3,15.0,Finished,5225219,https://www.formuradar.com
+2024,24,Abu Dhabi Grand Prix,2024-12-08,hamilton,Lewis Hamilton,Mercedes,16,4,12.0,Finished,5229774,https://www.formuradar.com
+2024,24,Abu Dhabi Grand Prix,2024-12-08,russell,George Russell,Mercedes,6,5,10.0,Finished,5230829,https://www.formuradar.com
+2024,24,Abu Dhabi Grand Prix,2024-12-08,max_verstappen,Max Verstappen,Red Bull,4,6,8.0,Finished,5243138,https://www.formuradar.com
+2024,24,Abu Dhabi Grand Prix,2024-12-08,gasly,Pierre Gasly,Alpine F1 Team,5,7,6.0,Finished,5265851,https://www.formuradar.com
+2024,24,Abu Dhabi Grand Prix,2024-12-08,hulkenberg,Nico Hülkenberg,Haas F1 Team,7,8,4.0,Finished,5268845,https://www.formuradar.com
+2024,24,Abu Dhabi Grand Prix,2024-12-08,alonso,Fernando Alonso,Aston Martin,8,9,2.0,Finished,5275664,https://www.formuradar.com
+2024,24,Abu Dhabi Grand Prix,2024-12-08,piastri,Oscar Piastri,McLaren,2,10,1.0,Finished,5277112,https://www.formuradar.com
+2024,24,Abu Dhabi Grand Prix,2024-12-08,albon,Alexander Albon,Williams,18,11,0.0,Lapped,5204542,https://www.formuradar.com
+2024,24,Abu Dhabi Grand Prix,2024-12-08,tsunoda,Yuki Tsunoda,RB F1 Team,11,12,0.0,Lapped,5208029,https://www.formuradar.com
+2024,24,Abu Dhabi Grand Prix,2024-12-08,zhou,Guanyu Zhou,Sauber,15,13,0.0,Lapped,5210595,https://www.formuradar.com
+2024,24,Abu Dhabi Grand Prix,2024-12-08,stroll,Lance Stroll,Aston Martin,13,14,0.0,Lapped,5211764,https://www.formuradar.com
+2024,24,Abu Dhabi Grand Prix,2024-12-08,doohan,Jack Doohan,Alpine F1 Team,17,15,0.0,Lapped,5219846,https://www.formuradar.com
+2024,24,Abu Dhabi Grand Prix,2024-12-08,kevin_magnussen,Kevin Magnussen,Haas F1 Team,14,16,0.0,Lapped,5270888,https://www.formuradar.com
+2024,24,Abu Dhabi Grand Prix,2024-12-08,lawson,Liam Lawson,RB F1 Team,12,17,0.0,Retired,5076949,https://www.formuradar.com
+2024,24,Abu Dhabi Grand Prix,2024-12-08,bottas,Valtteri Bottas,Sauber,9,18,0.0,Retired,,https://www.formuradar.com
+2024,24,Abu Dhabi Grand Prix,2024-12-08,colapinto,Franco Colapinto,Williams,20,19,0.0,Retired,,https://www.formuradar.com
+2024,24,Abu Dhabi Grand Prix,2024-12-08,perez,Sergio Pérez,Red Bull,10,20,0.0,Retired,,https://www.formuradar.com

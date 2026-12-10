@@ -1,0 +1,341 @@
+season,round,event,date,driver_id,driver,constructor,grid,position,points,status,time_ms,source
+2020,1,Austrian Grand Prix,2020-07-05,bottas,Valtteri Bottas,Mercedes,1,1,25.0,Finished,5455739,https://www.formuradar.com
+2020,1,Austrian Grand Prix,2020-07-05,leclerc,Charles Leclerc,Ferrari,7,2,18.0,Finished,5458439,https://www.formuradar.com
+2020,1,Austrian Grand Prix,2020-07-05,norris,Lando Norris,McLaren,3,3,16.0,Finished,5461230,https://www.formuradar.com
+2020,1,Austrian Grand Prix,2020-07-05,hamilton,Lewis Hamilton,Mercedes,5,4,12.0,Finished,5461428,https://www.formuradar.com
+2020,1,Austrian Grand Prix,2020-07-05,sainz,Carlos Sainz,McLaren,8,5,10.0,Finished,5464642,https://www.formuradar.com
+2020,1,Austrian Grand Prix,2020-07-05,perez,Sergio Pérez,Racing Point,6,6,8.0,Finished,5470831,https://www.formuradar.com
+2020,1,Austrian Grand Prix,2020-07-05,gasly,Pierre Gasly,AlphaTauri,12,7,6.0,Finished,5472421,https://www.formuradar.com
+2020,1,Austrian Grand Prix,2020-07-05,ocon,Esteban Ocon,Renault,14,8,4.0,Finished,5473195,https://www.formuradar.com
+2020,1,Austrian Grand Prix,2020-07-05,giovinazzi,Antonio Giovinazzi,Alfa Romeo,18,9,2.0,Finished,5476885,https://www.formuradar.com
+2020,1,Austrian Grand Prix,2020-07-05,vettel,Sebastian Vettel,Ferrari,11,10,1.0,Finished,5480284,https://www.formuradar.com
+2020,1,Austrian Grand Prix,2020-07-05,latifi,Nicholas Latifi,Williams,20,11,0.0,Finished,5487389,https://www.formuradar.com
+2020,1,Austrian Grand Prix,2020-07-05,kvyat,Daniil Kvyat,AlphaTauri,13,12,0.0,Suspension,,https://www.formuradar.com
+2020,1,Austrian Grand Prix,2020-07-05,albon,Alexander Albon,Red Bull,4,13,0.0,Electronics,,https://www.formuradar.com
+2020,1,Austrian Grand Prix,2020-07-05,raikkonen,Kimi Räikkönen,Alfa Romeo,19,14,0.0,Wheel,,https://www.formuradar.com
+2020,1,Austrian Grand Prix,2020-07-05,russell,George Russell,Williams,17,15,0.0,Fuel pressure,,https://www.formuradar.com
+2020,1,Austrian Grand Prix,2020-07-05,grosjean,Romain Grosjean,Haas F1 Team,15,16,0.0,Brakes,,https://www.formuradar.com
+2020,1,Austrian Grand Prix,2020-07-05,kevin_magnussen,Kevin Magnussen,Haas F1 Team,16,17,0.0,Brakes,,https://www.formuradar.com
+2020,1,Austrian Grand Prix,2020-07-05,stroll,Lance Stroll,Racing Point,9,18,0.0,Engine,,https://www.formuradar.com
+2020,1,Austrian Grand Prix,2020-07-05,ricciardo,Daniel Ricciardo,Renault,10,19,0.0,Overheating,,https://www.formuradar.com
+2020,1,Austrian Grand Prix,2020-07-05,max_verstappen,Max Verstappen,Red Bull,2,20,0.0,Electronics,,https://www.formuradar.com
+2020,2,Styrian Grand Prix,2020-07-12,hamilton,Lewis Hamilton,Mercedes,1,1,25.0,Finished,4970683,https://www.formuradar.com
+2020,2,Styrian Grand Prix,2020-07-12,bottas,Valtteri Bottas,Mercedes,4,2,18.0,Finished,4984402,https://www.formuradar.com
+2020,2,Styrian Grand Prix,2020-07-12,max_verstappen,Max Verstappen,Red Bull,2,3,15.0,Finished,5004381,https://www.formuradar.com
+2020,2,Styrian Grand Prix,2020-07-12,albon,Alexander Albon,Red Bull,6,4,12.0,Finished,5015083,https://www.formuradar.com
+2020,2,Styrian Grand Prix,2020-07-12,norris,Lando Norris,McLaren,9,5,10.0,Finished,5032153,https://www.formuradar.com
+2020,2,Styrian Grand Prix,2020-07-12,perez,Sergio Pérez,Racing Point,17,6,8.0,Finished,5033070,https://www.formuradar.com
+2020,2,Styrian Grand Prix,2020-07-12,stroll,Lance Stroll,Racing Point,12,7,6.0,Finished,5033136,https://www.formuradar.com
+2020,2,Styrian Grand Prix,2020-07-12,ricciardo,Daniel Ricciardo,Renault,8,8,4.0,Finished,5033274,https://www.formuradar.com
+2020,2,Styrian Grand Prix,2020-07-12,sainz,Carlos Sainz,McLaren,3,9,3.0,+1 Lap,,https://www.formuradar.com
+2020,2,Styrian Grand Prix,2020-07-12,kvyat,Daniil Kvyat,AlphaTauri,13,10,1.0,+1 Lap,,https://www.formuradar.com
+2020,2,Styrian Grand Prix,2020-07-12,raikkonen,Kimi Räikkönen,Alfa Romeo,16,11,0.0,+1 Lap,,https://www.formuradar.com
+2020,2,Styrian Grand Prix,2020-07-12,kevin_magnussen,Kevin Magnussen,Haas F1 Team,15,12,0.0,+1 Lap,,https://www.formuradar.com
+2020,2,Styrian Grand Prix,2020-07-12,grosjean,Romain Grosjean,Haas F1 Team,0,13,0.0,+1 Lap,,https://www.formuradar.com
+2020,2,Styrian Grand Prix,2020-07-12,giovinazzi,Antonio Giovinazzi,Alfa Romeo,19,14,0.0,+1 Lap,,https://www.formuradar.com
+2020,2,Styrian Grand Prix,2020-07-12,gasly,Pierre Gasly,AlphaTauri,7,15,0.0,+1 Lap,,https://www.formuradar.com
+2020,2,Styrian Grand Prix,2020-07-12,russell,George Russell,Williams,11,16,0.0,+2 Laps,,https://www.formuradar.com
+2020,2,Styrian Grand Prix,2020-07-12,latifi,Nicholas Latifi,Williams,18,17,0.0,+2 Laps,,https://www.formuradar.com
+2020,2,Styrian Grand Prix,2020-07-12,ocon,Esteban Ocon,Renault,5,18,0.0,Overheating,,https://www.formuradar.com
+2020,2,Styrian Grand Prix,2020-07-12,leclerc,Charles Leclerc,Ferrari,14,19,0.0,Collision damage,,https://www.formuradar.com
+2020,2,Styrian Grand Prix,2020-07-12,vettel,Sebastian Vettel,Ferrari,10,20,0.0,Collision damage,,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,2020-07-19,hamilton,Lewis Hamilton,Mercedes,1,1,26.0,Finished,5772473,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,2020-07-19,max_verstappen,Max Verstappen,Red Bull,7,2,18.0,Finished,5781175,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,2020-07-19,bottas,Valtteri Bottas,Mercedes,2,3,15.0,Finished,5781925,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,2020-07-19,stroll,Lance Stroll,Racing Point,3,4,12.0,Finished,5830052,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,2020-07-19,albon,Alexander Albon,Red Bull,13,5,10.0,Finished,5850789,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,2020-07-19,vettel,Sebastian Vettel,Ferrari,5,6,8.0,+1 Lap,,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,2020-07-19,perez,Sergio Pérez,Racing Point,4,7,6.0,+1 Lap,,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,2020-07-19,ricciardo,Daniel Ricciardo,Renault,11,8,4.0,+1 Lap,,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,2020-07-19,sainz,Carlos Sainz,McLaren,9,9,2.0,+1 Lap,,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,2020-07-19,kevin_magnussen,Kevin Magnussen,Haas F1 Team,0,10,1.0,+1 Lap,,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,2020-07-19,leclerc,Charles Leclerc,Ferrari,6,11,0.0,+1 Lap,,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,2020-07-19,kvyat,Daniil Kvyat,AlphaTauri,17,12,0.0,+1 Lap,,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,2020-07-19,norris,Lando Norris,McLaren,8,13,0.0,+1 Lap,,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,2020-07-19,ocon,Esteban Ocon,Renault,14,14,0.0,+1 Lap,,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,2020-07-19,raikkonen,Kimi Räikkönen,Alfa Romeo,20,15,0.0,+1 Lap,,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,2020-07-19,grosjean,Romain Grosjean,Haas F1 Team,0,16,0.0,+1 Lap,,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,2020-07-19,giovinazzi,Antonio Giovinazzi,Alfa Romeo,19,17,0.0,+1 Lap,,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,2020-07-19,russell,George Russell,Williams,12,18,0.0,+1 Lap,,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,2020-07-19,latifi,Nicholas Latifi,Williams,15,19,0.0,+5 Laps,,https://www.formuradar.com
+2020,3,Hungarian Grand Prix,2020-07-19,gasly,Pierre Gasly,AlphaTauri,10,20,0.0,Engine,,https://www.formuradar.com
+2020,4,British Grand Prix,2020-08-02,hamilton,Lewis Hamilton,Mercedes,1,1,25.0,Finished,5281283,https://www.formuradar.com
+2020,4,British Grand Prix,2020-08-02,max_verstappen,Max Verstappen,Red Bull,3,2,19.0,Finished,5287139,https://www.formuradar.com
+2020,4,British Grand Prix,2020-08-02,leclerc,Charles Leclerc,Ferrari,4,3,15.0,Finished,5299757,https://www.formuradar.com
+2020,4,British Grand Prix,2020-08-02,ricciardo,Daniel Ricciardo,Renault,8,4,12.0,Finished,5300933,https://www.formuradar.com
+2020,4,British Grand Prix,2020-08-02,norris,Lando Norris,McLaren,5,5,10.0,Finished,5303560,https://www.formuradar.com
+2020,4,British Grand Prix,2020-08-02,ocon,Esteban Ocon,Renault,9,6,8.0,Finished,5308220,https://www.formuradar.com
+2020,4,British Grand Prix,2020-08-02,gasly,Pierre Gasly,AlphaTauri,11,7,6.0,Finished,5312471,https://www.formuradar.com
+2020,4,British Grand Prix,2020-08-02,albon,Alexander Albon,Red Bull,12,8,4.0,Finished,5313953,https://www.formuradar.com
+2020,4,British Grand Prix,2020-08-02,stroll,Lance Stroll,Racing Point,6,9,2.0,Finished,5318594,https://www.formuradar.com
+2020,4,British Grand Prix,2020-08-02,vettel,Sebastian Vettel,Ferrari,10,10,1.0,Finished,5323140,https://www.formuradar.com
+2020,4,British Grand Prix,2020-08-02,bottas,Valtteri Bottas,Mercedes,2,11,0.0,Finished,5323450,https://www.formuradar.com
+2020,4,British Grand Prix,2020-08-02,russell,George Russell,Williams,20,12,0.0,Finished,5333287,https://www.formuradar.com
+2020,4,British Grand Prix,2020-08-02,sainz,Carlos Sainz,McLaren,7,13,0.0,Finished,5334653,https://www.formuradar.com
+2020,4,British Grand Prix,2020-08-02,giovinazzi,Antonio Giovinazzi,Alfa Romeo,15,14,0.0,Finished,5335488,https://www.formuradar.com
+2020,4,British Grand Prix,2020-08-02,latifi,Nicholas Latifi,Williams,18,15,0.0,Finished,5335832,https://www.formuradar.com
+2020,4,British Grand Prix,2020-08-02,grosjean,Romain Grosjean,Haas F1 Team,17,16,0.0,Finished,5336333,https://www.formuradar.com
+2020,4,British Grand Prix,2020-08-02,raikkonen,Kimi Räikkönen,Alfa Romeo,16,17,0.0,+1 Lap,,https://www.formuradar.com
+2020,4,British Grand Prix,2020-08-02,kvyat,Daniil Kvyat,AlphaTauri,19,18,0.0,Accident,,https://www.formuradar.com
+2020,4,British Grand Prix,2020-08-02,kevin_magnussen,Kevin Magnussen,Haas F1 Team,14,19,0.0,Collision,,https://www.formuradar.com
+2020,4,British Grand Prix,2020-08-02,hulkenberg,Nico Hülkenberg,Racing Point,13,20,0.0,Power Unit,,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,2020-08-09,max_verstappen,Max Verstappen,Red Bull,4,1,25.0,Finished,4781993,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,2020-08-09,hamilton,Lewis Hamilton,Mercedes,2,2,19.0,Finished,4793319,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,2020-08-09,bottas,Valtteri Bottas,Mercedes,1,3,15.0,Finished,4801224,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,2020-08-09,leclerc,Charles Leclerc,Ferrari,8,4,12.0,Finished,4811282,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,2020-08-09,albon,Alexander Albon,Red Bull,9,5,10.0,Finished,4821139,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,2020-08-09,stroll,Lance Stroll,Racing Point,6,6,8.0,Finished,4824531,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,2020-08-09,hulkenberg,Nico Hülkenberg,Racing Point,3,7,6.0,Finished,4837944,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,2020-08-09,ocon,Esteban Ocon,Renault,14,8,4.0,Finished,4846766,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,2020-08-09,norris,Lando Norris,McLaren,10,9,2.0,Finished,4847537,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,2020-08-09,kvyat,Daniil Kvyat,AlphaTauri,16,10,1.0,Finished,4851662,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,2020-08-09,gasly,Pierre Gasly,AlphaTauri,7,11,0.0,Finished,4852635,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,2020-08-09,vettel,Sebastian Vettel,Ferrari,11,12,0.0,Finished,4855363,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,2020-08-09,sainz,Carlos Sainz,McLaren,12,13,0.0,Finished,4856063,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,2020-08-09,ricciardo,Daniel Ricciardo,Renault,5,14,0.0,+1 Lap,,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,2020-08-09,raikkonen,Kimi Räikkönen,Alfa Romeo,20,15,0.0,+1 Lap,,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,2020-08-09,grosjean,Romain Grosjean,Haas F1 Team,13,16,0.0,+1 Lap,,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,2020-08-09,giovinazzi,Antonio Giovinazzi,Alfa Romeo,19,17,0.0,+1 Lap,,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,2020-08-09,russell,George Russell,Williams,15,18,0.0,+1 Lap,,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,2020-08-09,latifi,Nicholas Latifi,Williams,18,19,0.0,+1 Lap,,https://www.formuradar.com
+2020,5,70th Anniversary Grand Prix,2020-08-09,kevin_magnussen,Kevin Magnussen,Haas F1 Team,17,20,0.0,Retired,,https://www.formuradar.com
+2020,6,Spanish Grand Prix,2020-08-16,hamilton,Lewis Hamilton,Mercedes,1,1,25.0,Finished,5505279,https://www.formuradar.com
+2020,6,Spanish Grand Prix,2020-08-16,max_verstappen,Max Verstappen,Red Bull,3,2,18.0,Finished,5529456,https://www.formuradar.com
+2020,6,Spanish Grand Prix,2020-08-16,bottas,Valtteri Bottas,Mercedes,2,3,16.0,Finished,5550031,https://www.formuradar.com
+2020,6,Spanish Grand Prix,2020-08-16,stroll,Lance Stroll,Racing Point,5,4,12.0,+1 Lap,,https://www.formuradar.com
+2020,6,Spanish Grand Prix,2020-08-16,perez,Sergio Pérez,Racing Point,4,5,10.0,+1 Lap,,https://www.formuradar.com
+2020,6,Spanish Grand Prix,2020-08-16,sainz,Carlos Sainz,McLaren,7,6,8.0,+1 Lap,,https://www.formuradar.com
+2020,6,Spanish Grand Prix,2020-08-16,vettel,Sebastian Vettel,Ferrari,11,7,6.0,+1 Lap,,https://www.formuradar.com
+2020,6,Spanish Grand Prix,2020-08-16,albon,Alexander Albon,Red Bull,6,8,4.0,+1 Lap,,https://www.formuradar.com
+2020,6,Spanish Grand Prix,2020-08-16,gasly,Pierre Gasly,AlphaTauri,10,9,2.0,+1 Lap,,https://www.formuradar.com
+2020,6,Spanish Grand Prix,2020-08-16,norris,Lando Norris,McLaren,8,10,1.0,+1 Lap,,https://www.formuradar.com
+2020,6,Spanish Grand Prix,2020-08-16,ricciardo,Daniel Ricciardo,Renault,13,11,0.0,+1 Lap,,https://www.formuradar.com
+2020,6,Spanish Grand Prix,2020-08-16,kvyat,Daniil Kvyat,AlphaTauri,12,12,0.0,+1 Lap,,https://www.formuradar.com
+2020,6,Spanish Grand Prix,2020-08-16,ocon,Esteban Ocon,Renault,15,13,0.0,+1 Lap,,https://www.formuradar.com
+2020,6,Spanish Grand Prix,2020-08-16,raikkonen,Kimi Räikkönen,Alfa Romeo,14,14,0.0,+1 Lap,,https://www.formuradar.com
+2020,6,Spanish Grand Prix,2020-08-16,kevin_magnussen,Kevin Magnussen,Haas F1 Team,16,15,0.0,+1 Lap,,https://www.formuradar.com
+2020,6,Spanish Grand Prix,2020-08-16,giovinazzi,Antonio Giovinazzi,Alfa Romeo,20,16,0.0,+1 Lap,,https://www.formuradar.com
+2020,6,Spanish Grand Prix,2020-08-16,russell,George Russell,Williams,18,17,0.0,+1 Lap,,https://www.formuradar.com
+2020,6,Spanish Grand Prix,2020-08-16,latifi,Nicholas Latifi,Williams,19,18,0.0,+2 Laps,,https://www.formuradar.com
+2020,6,Spanish Grand Prix,2020-08-16,grosjean,Romain Grosjean,Haas F1 Team,17,19,0.0,+2 Laps,,https://www.formuradar.com
+2020,6,Spanish Grand Prix,2020-08-16,leclerc,Charles Leclerc,Ferrari,9,20,0.0,Electronics,,https://www.formuradar.com
+2020,7,Belgian Grand Prix,2020-08-30,hamilton,Lewis Hamilton,Mercedes,1,1,25.0,Finished,5048761,https://www.formuradar.com
+2020,7,Belgian Grand Prix,2020-08-30,bottas,Valtteri Bottas,Mercedes,2,2,18.0,Finished,5057209,https://www.formuradar.com
+2020,7,Belgian Grand Prix,2020-08-30,max_verstappen,Max Verstappen,Red Bull,3,3,15.0,Finished,5064216,https://www.formuradar.com
+2020,7,Belgian Grand Prix,2020-08-30,ricciardo,Daniel Ricciardo,Renault,4,4,13.0,Finished,5067638,https://www.formuradar.com
+2020,7,Belgian Grand Prix,2020-08-30,ocon,Esteban Ocon,Renault,6,5,10.0,Finished,5089411,https://www.formuradar.com
+2020,7,Belgian Grand Prix,2020-08-30,albon,Alexander Albon,Red Bull,5,6,8.0,Finished,5091473,https://www.formuradar.com
+2020,7,Belgian Grand Prix,2020-08-30,norris,Lando Norris,McLaren,10,7,6.0,Finished,5092535,https://www.formuradar.com
+2020,7,Belgian Grand Prix,2020-08-30,gasly,Pierre Gasly,AlphaTauri,12,8,4.0,Finished,5096132,https://www.formuradar.com
+2020,7,Belgian Grand Prix,2020-08-30,stroll,Lance Stroll,Racing Point,9,9,2.0,Finished,5101364,https://www.formuradar.com
+2020,7,Belgian Grand Prix,2020-08-30,perez,Sergio Pérez,Racing Point,8,10,1.0,Finished,5101940,https://www.formuradar.com
+2020,7,Belgian Grand Prix,2020-08-30,kvyat,Daniil Kvyat,AlphaTauri,11,11,0.0,Finished,5118961,https://www.formuradar.com
+2020,7,Belgian Grand Prix,2020-08-30,raikkonen,Kimi Räikkönen,Alfa Romeo,16,12,0.0,Finished,5120265,https://www.formuradar.com
+2020,7,Belgian Grand Prix,2020-08-30,vettel,Sebastian Vettel,Ferrari,14,13,0.0,Finished,5121655,https://www.formuradar.com
+2020,7,Belgian Grand Prix,2020-08-30,leclerc,Charles Leclerc,Ferrari,13,14,0.0,Finished,5123681,https://www.formuradar.com
+2020,7,Belgian Grand Prix,2020-08-30,grosjean,Romain Grosjean,Haas F1 Team,17,15,0.0,Finished,5125554,https://www.formuradar.com
+2020,7,Belgian Grand Prix,2020-08-30,latifi,Nicholas Latifi,Williams,19,16,0.0,Finished,5126556,https://www.formuradar.com
+2020,7,Belgian Grand Prix,2020-08-30,kevin_magnussen,Kevin Magnussen,Haas F1 Team,20,17,0.0,Finished,5134301,https://www.formuradar.com
+2020,7,Belgian Grand Prix,2020-08-30,giovinazzi,Antonio Giovinazzi,Alfa Romeo,18,18,0.0,Accident,,https://www.formuradar.com
+2020,7,Belgian Grand Prix,2020-08-30,russell,George Russell,Williams,15,19,0.0,Debris,,https://www.formuradar.com
+2020,7,Belgian Grand Prix,2020-08-30,sainz,Carlos Sainz,McLaren,7,20,0.0,Exhaust,,https://www.formuradar.com
+2020,8,Italian Grand Prix,2020-09-06,gasly,Pierre Gasly,AlphaTauri,10,1,25.0,Finished,6426056,https://www.formuradar.com
+2020,8,Italian Grand Prix,2020-09-06,sainz,Carlos Sainz,McLaren,3,2,18.0,Finished,6426471,https://www.formuradar.com
+2020,8,Italian Grand Prix,2020-09-06,stroll,Lance Stroll,Racing Point,8,3,15.0,Finished,6429414,https://www.formuradar.com
+2020,8,Italian Grand Prix,2020-09-06,norris,Lando Norris,McLaren,6,4,12.0,Finished,6432056,https://www.formuradar.com
+2020,8,Italian Grand Prix,2020-09-06,bottas,Valtteri Bottas,Mercedes,2,5,10.0,Finished,6433164,https://www.formuradar.com
+2020,8,Italian Grand Prix,2020-09-06,ricciardo,Daniel Ricciardo,Renault,7,6,8.0,Finished,6434447,https://www.formuradar.com
+2020,8,Italian Grand Prix,2020-09-06,hamilton,Lewis Hamilton,Mercedes,1,7,7.0,Finished,6443301,https://www.formuradar.com
+2020,8,Italian Grand Prix,2020-09-06,ocon,Esteban Ocon,Renault,12,8,4.0,Finished,6444747,https://www.formuradar.com
+2020,8,Italian Grand Prix,2020-09-06,kvyat,Daniil Kvyat,AlphaTauri,11,9,2.0,Finished,6448264,https://www.formuradar.com
+2020,8,Italian Grand Prix,2020-09-06,perez,Sergio Pérez,Racing Point,4,10,1.0,Finished,6449280,https://www.formuradar.com
+2020,8,Italian Grand Prix,2020-09-06,latifi,Nicholas Latifi,Williams,20,11,0.0,Finished,6458932,https://www.formuradar.com
+2020,8,Italian Grand Prix,2020-09-06,grosjean,Romain Grosjean,Haas F1 Team,16,12,0.0,Finished,6461220,https://www.formuradar.com
+2020,8,Italian Grand Prix,2020-09-06,raikkonen,Kimi Räikkönen,Alfa Romeo,14,13,0.0,Finished,6462368,https://www.formuradar.com
+2020,8,Italian Grand Prix,2020-09-06,russell,George Russell,Williams,19,14,0.0,Finished,6462649,https://www.formuradar.com
+2020,8,Italian Grand Prix,2020-09-06,albon,Alexander Albon,Red Bull,9,15,0.0,Finished,6463589,https://www.formuradar.com
+2020,8,Italian Grand Prix,2020-09-06,giovinazzi,Antonio Giovinazzi,Alfa Romeo,18,16,0.0,Finished,6481255,https://www.formuradar.com
+2020,8,Italian Grand Prix,2020-09-06,max_verstappen,Max Verstappen,Red Bull,5,17,0.0,Power Unit,,https://www.formuradar.com
+2020,8,Italian Grand Prix,2020-09-06,leclerc,Charles Leclerc,Ferrari,13,18,0.0,Accident,,https://www.formuradar.com
+2020,8,Italian Grand Prix,2020-09-06,kevin_magnussen,Kevin Magnussen,Haas F1 Team,15,19,0.0,Power Unit,,https://www.formuradar.com
+2020,8,Italian Grand Prix,2020-09-06,vettel,Sebastian Vettel,Ferrari,17,20,0.0,Brakes,,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,2020-09-13,hamilton,Lewis Hamilton,Mercedes,1,1,26.0,Finished,8375059,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,2020-09-13,bottas,Valtteri Bottas,Mercedes,2,2,18.0,Finished,8379940,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,2020-09-13,albon,Alexander Albon,Red Bull,4,3,15.0,Finished,8383124,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,2020-09-13,ricciardo,Daniel Ricciardo,Renault,8,4,12.0,Finished,8385477,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,2020-09-13,perez,Sergio Pérez,Racing Point,7,5,10.0,Finished,8390710,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,2020-09-13,norris,Lando Norris,McLaren,11,6,8.0,Finished,8393943,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,2020-09-13,kvyat,Daniil Kvyat,AlphaTauri,12,7,6.0,Finished,8396816,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,2020-09-13,leclerc,Charles Leclerc,Ferrari,5,8,4.0,Finished,8403405,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,2020-09-13,raikkonen,Kimi Räikkönen,Alfa Romeo,13,9,2.0,Finished,8404830,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,2020-09-13,vettel,Sebastian Vettel,Ferrari,14,10,1.0,Finished,8405043,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,2020-09-13,russell,George Russell,Williams,18,11,0.0,Finished,8407464,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,2020-09-13,grosjean,Romain Grosjean,Haas F1 Team,15,12,0.0,Finished,8417096,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,2020-09-13,stroll,Lance Stroll,Racing Point,6,13,0.0,Puncture,,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,2020-09-13,ocon,Esteban Ocon,Renault,10,14,0.0,Brakes,,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,2020-09-13,latifi,Nicholas Latifi,Williams,19,15,0.0,Collision,,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,2020-09-13,kevin_magnussen,Kevin Magnussen,Haas F1 Team,20,16,0.0,Collision,,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,2020-09-13,giovinazzi,Antonio Giovinazzi,Alfa Romeo,17,17,0.0,Collision,,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,2020-09-13,sainz,Carlos Sainz,McLaren,9,18,0.0,Collision,,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,2020-09-13,max_verstappen,Max Verstappen,Red Bull,3,19,0.0,Collision,,https://www.formuradar.com
+2020,9,Tuscan Grand Prix,2020-09-13,gasly,Pierre Gasly,AlphaTauri,16,20,0.0,Collision,,https://www.formuradar.com
+2020,10,Russian Grand Prix,2020-09-27,bottas,Valtteri Bottas,Mercedes,3,1,26.0,Finished,5640364,https://www.formuradar.com
+2020,10,Russian Grand Prix,2020-09-27,max_verstappen,Max Verstappen,Red Bull,2,2,18.0,Finished,5648093,https://www.formuradar.com
+2020,10,Russian Grand Prix,2020-09-27,hamilton,Lewis Hamilton,Mercedes,1,3,15.0,Finished,5663093,https://www.formuradar.com
+2020,10,Russian Grand Prix,2020-09-27,perez,Sergio Pérez,Racing Point,4,4,12.0,Finished,5670922,https://www.formuradar.com
+2020,10,Russian Grand Prix,2020-09-27,ricciardo,Daniel Ricciardo,Renault,5,5,10.0,Finished,5692429,https://www.formuradar.com
+2020,10,Russian Grand Prix,2020-09-27,leclerc,Charles Leclerc,Ferrari,10,6,8.0,Finished,5702550,https://www.formuradar.com
+2020,10,Russian Grand Prix,2020-09-27,ocon,Esteban Ocon,Renault,7,7,6.0,Finished,5708370,https://www.formuradar.com
+2020,10,Russian Grand Prix,2020-09-27,kvyat,Daniil Kvyat,AlphaTauri,11,8,4.0,Finished,5709104,https://www.formuradar.com
+2020,10,Russian Grand Prix,2020-09-27,gasly,Pierre Gasly,AlphaTauri,9,9,2.0,Finished,5730130,https://www.formuradar.com
+2020,10,Russian Grand Prix,2020-09-27,albon,Alexander Albon,Red Bull,15,10,1.0,Finished,5738224,https://www.formuradar.com
+2020,10,Russian Grand Prix,2020-09-27,giovinazzi,Antonio Giovinazzi,Alfa Romeo,17,11,0.0,+1 Lap,,https://www.formuradar.com
+2020,10,Russian Grand Prix,2020-09-27,kevin_magnussen,Kevin Magnussen,Haas F1 Team,18,12,0.0,+1 Lap,,https://www.formuradar.com
+2020,10,Russian Grand Prix,2020-09-27,vettel,Sebastian Vettel,Ferrari,14,13,0.0,+1 Lap,,https://www.formuradar.com
+2020,10,Russian Grand Prix,2020-09-27,raikkonen,Kimi Räikkönen,Alfa Romeo,19,14,0.0,+1 Lap,,https://www.formuradar.com
+2020,10,Russian Grand Prix,2020-09-27,norris,Lando Norris,McLaren,8,15,0.0,+1 Lap,,https://www.formuradar.com
+2020,10,Russian Grand Prix,2020-09-27,latifi,Nicholas Latifi,Williams,20,16,0.0,+1 Lap,,https://www.formuradar.com
+2020,10,Russian Grand Prix,2020-09-27,grosjean,Romain Grosjean,Haas F1 Team,16,17,0.0,+1 Lap,,https://www.formuradar.com
+2020,10,Russian Grand Prix,2020-09-27,russell,George Russell,Williams,13,18,0.0,+1 Lap,,https://www.formuradar.com
+2020,10,Russian Grand Prix,2020-09-27,sainz,Carlos Sainz,McLaren,6,19,0.0,Accident,,https://www.formuradar.com
+2020,10,Russian Grand Prix,2020-09-27,stroll,Lance Stroll,Racing Point,12,20,0.0,Collision,,https://www.formuradar.com
+2020,11,Eifel Grand Prix,2020-10-11,hamilton,Lewis Hamilton,Mercedes,2,1,25.0,Finished,5749641,https://www.formuradar.com
+2020,11,Eifel Grand Prix,2020-10-11,max_verstappen,Max Verstappen,Red Bull,3,2,19.0,Finished,5754111,https://www.formuradar.com
+2020,11,Eifel Grand Prix,2020-10-11,ricciardo,Daniel Ricciardo,Renault,6,3,15.0,Finished,5764254,https://www.formuradar.com
+2020,11,Eifel Grand Prix,2020-10-11,perez,Sergio Pérez,Racing Point,9,4,12.0,Finished,5765711,https://www.formuradar.com
+2020,11,Eifel Grand Prix,2020-10-11,sainz,Carlos Sainz,McLaren,10,5,10.0,Finished,5771546,https://www.formuradar.com
+2020,11,Eifel Grand Prix,2020-10-11,gasly,Pierre Gasly,AlphaTauri,12,6,8.0,Finished,5772407,https://www.formuradar.com
+2020,11,Eifel Grand Prix,2020-10-11,leclerc,Charles Leclerc,Ferrari,4,7,6.0,Finished,5780455,https://www.formuradar.com
+2020,11,Eifel Grand Prix,2020-10-11,hulkenberg,Nico Hülkenberg,Racing Point,20,8,4.0,Finished,5782237,https://www.formuradar.com
+2020,11,Eifel Grand Prix,2020-10-11,grosjean,Romain Grosjean,Haas F1 Team,16,9,2.0,Finished,5788722,https://www.formuradar.com
+2020,11,Eifel Grand Prix,2020-10-11,giovinazzi,Antonio Giovinazzi,Alfa Romeo,14,10,1.0,Finished,5789676,https://www.formuradar.com
+2020,11,Eifel Grand Prix,2020-10-11,vettel,Sebastian Vettel,Ferrari,11,11,0.0,Finished,5790451,https://www.formuradar.com
+2020,11,Eifel Grand Prix,2020-10-11,raikkonen,Kimi Räikkönen,Alfa Romeo,19,12,0.0,Finished,5791117,https://www.formuradar.com
+2020,11,Eifel Grand Prix,2020-10-11,kevin_magnussen,Kevin Magnussen,Haas F1 Team,15,13,0.0,Finished,5799226,https://www.formuradar.com
+2020,11,Eifel Grand Prix,2020-10-11,latifi,Nicholas Latifi,Williams,18,14,0.0,Finished,5804090,https://www.formuradar.com
+2020,11,Eifel Grand Prix,2020-10-11,kvyat,Daniil Kvyat,AlphaTauri,13,15,0.0,Finished,5805229,https://www.formuradar.com
+2020,11,Eifel Grand Prix,2020-10-11,norris,Lando Norris,McLaren,8,16,0.0,Power Unit,,https://www.formuradar.com
+2020,11,Eifel Grand Prix,2020-10-11,albon,Alexander Albon,Red Bull,5,17,0.0,Radiator,,https://www.formuradar.com
+2020,11,Eifel Grand Prix,2020-10-11,ocon,Esteban Ocon,Renault,7,18,0.0,Gearbox,,https://www.formuradar.com
+2020,11,Eifel Grand Prix,2020-10-11,bottas,Valtteri Bottas,Mercedes,1,19,0.0,Power Unit,,https://www.formuradar.com
+2020,11,Eifel Grand Prix,2020-10-11,russell,George Russell,Williams,17,20,0.0,Collision,,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,2020-10-25,hamilton,Lewis Hamilton,Mercedes,1,1,26.0,Finished,5396828,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,2020-10-25,bottas,Valtteri Bottas,Mercedes,2,2,18.0,Finished,5422420,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,2020-10-25,max_verstappen,Max Verstappen,Red Bull,3,3,15.0,Finished,5431336,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,2020-10-25,leclerc,Charles Leclerc,Ferrari,4,4,12.0,Finished,5462140,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,2020-10-25,gasly,Pierre Gasly,AlphaTauri,9,5,10.0,+1 Lap,,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,2020-10-25,sainz,Carlos Sainz,McLaren,7,6,8.0,+1 Lap,,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,2020-10-25,perez,Sergio Pérez,Racing Point,5,7,6.0,+1 Lap,,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,2020-10-25,ocon,Esteban Ocon,Renault,11,8,4.0,+1 Lap,,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,2020-10-25,ricciardo,Daniel Ricciardo,Renault,10,9,2.0,+1 Lap,,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,2020-10-25,vettel,Sebastian Vettel,Ferrari,15,10,1.0,+1 Lap,,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,2020-10-25,raikkonen,Kimi Räikkönen,Alfa Romeo,16,11,0.0,+1 Lap,,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,2020-10-25,albon,Alexander Albon,Red Bull,6,12,0.0,+1 Lap,,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,2020-10-25,norris,Lando Norris,McLaren,8,13,0.0,+1 Lap,,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,2020-10-25,russell,George Russell,Williams,14,14,0.0,+1 Lap,,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,2020-10-25,giovinazzi,Antonio Giovinazzi,Alfa Romeo,17,15,0.0,+1 Lap,,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,2020-10-25,kevin_magnussen,Kevin Magnussen,Haas F1 Team,19,16,0.0,+1 Lap,,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,2020-10-25,grosjean,Romain Grosjean,Haas F1 Team,18,17,0.0,+1 Lap,,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,2020-10-25,latifi,Nicholas Latifi,Williams,20,18,0.0,+2 Laps,,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,2020-10-25,kvyat,Daniil Kvyat,AlphaTauri,13,19,0.0,+2 Laps,,https://www.formuradar.com
+2020,12,Portuguese Grand Prix,2020-10-25,stroll,Lance Stroll,Racing Point,12,20,0.0,Collision damage,,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,2020-11-01,hamilton,Lewis Hamilton,Mercedes,2,1,26.0,Finished,5312430,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,2020-11-01,bottas,Valtteri Bottas,Mercedes,1,2,18.0,Finished,5318213,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,2020-11-01,ricciardo,Daniel Ricciardo,Renault,5,3,15.0,Finished,5326750,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,2020-11-01,kvyat,Daniil Kvyat,AlphaTauri,8,4,12.0,Finished,5327571,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,2020-11-01,leclerc,Charles Leclerc,Ferrari,7,5,10.0,Finished,5331541,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,2020-11-01,perez,Sergio Pérez,Racing Point,11,6,8.0,Finished,5332082,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,2020-11-01,sainz,Carlos Sainz,McLaren,10,7,6.0,Finished,5332660,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,2020-11-01,norris,Lando Norris,McLaren,9,8,4.0,Finished,5333561,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,2020-11-01,raikkonen,Kimi Räikkönen,Alfa Romeo,18,9,2.0,Finished,5334654,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,2020-11-01,giovinazzi,Antonio Giovinazzi,Alfa Romeo,20,10,1.0,Finished,5338828,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,2020-11-01,latifi,Nicholas Latifi,Williams,19,11,0.0,Finished,5339565,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,2020-11-01,vettel,Sebastian Vettel,Ferrari,14,12,0.0,Finished,5340883,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,2020-11-01,stroll,Lance Stroll,Racing Point,15,13,0.0,Finished,5341593,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,2020-11-01,grosjean,Romain Grosjean,Haas F1 Team,16,14,0.0,Finished,5345365,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,2020-11-01,albon,Alexander Albon,Red Bull,6,15,0.0,Finished,5369714,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,2020-11-01,russell,George Russell,Williams,13,16,0.0,Accident,,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,2020-11-01,max_verstappen,Max Verstappen,Red Bull,3,17,0.0,Puncture,,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,2020-11-01,kevin_magnussen,Kevin Magnussen,Haas F1 Team,17,18,0.0,Illness,,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,2020-11-01,ocon,Esteban Ocon,Renault,12,19,0.0,Gearbox,,https://www.formuradar.com
+2020,13,Emilia Romagna Grand Prix,2020-11-01,gasly,Pierre Gasly,AlphaTauri,4,20,0.0,Water pressure,,https://www.formuradar.com
+2020,14,Turkish Grand Prix,2020-11-15,hamilton,Lewis Hamilton,Mercedes,6,1,25.0,Finished,6139313,https://www.formuradar.com
+2020,14,Turkish Grand Prix,2020-11-15,perez,Sergio Pérez,Racing Point,3,2,18.0,Finished,6170946,https://www.formuradar.com
+2020,14,Turkish Grand Prix,2020-11-15,vettel,Sebastian Vettel,Ferrari,11,3,15.0,Finished,6171273,https://www.formuradar.com
+2020,14,Turkish Grand Prix,2020-11-15,leclerc,Charles Leclerc,Ferrari,12,4,12.0,Finished,6173171,https://www.formuradar.com
+2020,14,Turkish Grand Prix,2020-11-15,sainz,Carlos Sainz,McLaren,15,5,10.0,Finished,6173676,https://www.formuradar.com
+2020,14,Turkish Grand Prix,2020-11-15,max_verstappen,Max Verstappen,Red Bull,2,6,8.0,Finished,6184186,https://www.formuradar.com
+2020,14,Turkish Grand Prix,2020-11-15,albon,Alexander Albon,Red Bull,4,7,6.0,Finished,6185797,https://www.formuradar.com
+2020,14,Turkish Grand Prix,2020-11-15,norris,Lando Norris,McLaren,14,8,5.0,Finished,6200572,https://www.formuradar.com
+2020,14,Turkish Grand Prix,2020-11-15,stroll,Lance Stroll,Racing Point,1,9,2.0,Finished,6211666,https://www.formuradar.com
+2020,14,Turkish Grand Prix,2020-11-15,ricciardo,Daniel Ricciardo,Renault,5,10,1.0,Finished,6234773,https://www.formuradar.com
+2020,14,Turkish Grand Prix,2020-11-15,ocon,Esteban Ocon,Renault,7,11,0.0,+1 Lap,,https://www.formuradar.com
+2020,14,Turkish Grand Prix,2020-11-15,kvyat,Daniil Kvyat,AlphaTauri,16,12,0.0,+1 Lap,,https://www.formuradar.com
+2020,14,Turkish Grand Prix,2020-11-15,gasly,Pierre Gasly,AlphaTauri,19,13,0.0,+1 Lap,,https://www.formuradar.com
+2020,14,Turkish Grand Prix,2020-11-15,bottas,Valtteri Bottas,Mercedes,9,14,0.0,+1 Lap,,https://www.formuradar.com
+2020,14,Turkish Grand Prix,2020-11-15,raikkonen,Kimi Räikkönen,Alfa Romeo,8,15,0.0,+1 Lap,,https://www.formuradar.com
+2020,14,Turkish Grand Prix,2020-11-15,russell,George Russell,Williams,0,16,0.0,+1 Lap,,https://www.formuradar.com
+2020,14,Turkish Grand Prix,2020-11-15,kevin_magnussen,Kevin Magnussen,Haas F1 Team,13,17,0.0,Withdrew,,https://www.formuradar.com
+2020,14,Turkish Grand Prix,2020-11-15,grosjean,Romain Grosjean,Haas F1 Team,17,18,0.0,Collision damage,,https://www.formuradar.com
+2020,14,Turkish Grand Prix,2020-11-15,latifi,Nicholas Latifi,Williams,0,19,0.0,Collision damage,,https://www.formuradar.com
+2020,14,Turkish Grand Prix,2020-11-15,giovinazzi,Antonio Giovinazzi,Alfa Romeo,10,20,0.0,Gearbox,,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,2020-11-29,hamilton,Lewis Hamilton,Mercedes,1,1,25.0,Finished,10787515,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,2020-11-29,max_verstappen,Max Verstappen,Red Bull,3,2,19.0,Finished,10788769,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,2020-11-29,albon,Alexander Albon,Red Bull,4,3,15.0,Finished,10795520,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,2020-11-29,norris,Lando Norris,McLaren,9,4,12.0,Finished,10798852,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,2020-11-29,sainz,Carlos Sainz,McLaren,15,5,10.0,Finished,10799302,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,2020-11-29,gasly,Pierre Gasly,AlphaTauri,8,6,8.0,Finished,10799457,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,2020-11-29,ricciardo,Daniel Ricciardo,Renault,6,7,6.0,Finished,10806883,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,2020-11-29,bottas,Valtteri Bottas,Mercedes,2,8,4.0,Finished,10807195,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,2020-11-29,ocon,Esteban Ocon,Renault,7,9,2.0,Finished,10810318,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,2020-11-29,leclerc,Charles Leclerc,Ferrari,12,10,1.0,+1 Lap,,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,2020-11-29,kvyat,Daniil Kvyat,AlphaTauri,10,11,0.0,+1 Lap,,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,2020-11-29,russell,George Russell,Williams,14,12,0.0,+1 Lap,,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,2020-11-29,vettel,Sebastian Vettel,Ferrari,11,13,0.0,+1 Lap,,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,2020-11-29,latifi,Nicholas Latifi,Williams,20,14,0.0,+1 Lap,,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,2020-11-29,raikkonen,Kimi Räikkönen,Alfa Romeo,17,15,0.0,+1 Lap,,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,2020-11-29,giovinazzi,Antonio Giovinazzi,Alfa Romeo,16,16,0.0,+1 Lap,,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,2020-11-29,kevin_magnussen,Kevin Magnussen,Haas F1 Team,18,17,0.0,+1 Lap,,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,2020-11-29,perez,Sergio Pérez,Racing Point,5,18,0.0,Engine,,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,2020-11-29,stroll,Lance Stroll,Racing Point,13,19,0.0,Collision,,https://www.formuradar.com
+2020,15,Bahrain Grand Prix,2020-11-29,grosjean,Romain Grosjean,Haas F1 Team,19,20,0.0,Collision,,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,2020-12-06,perez,Sergio Pérez,Racing Point,5,1,25.0,Finished,5475114,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,2020-12-06,ocon,Esteban Ocon,Renault,11,2,18.0,Finished,5485632,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,2020-12-06,stroll,Lance Stroll,Racing Point,10,3,15.0,Finished,5486983,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,2020-12-06,sainz,Carlos Sainz,McLaren,8,4,12.0,Finished,5487694,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,2020-12-06,ricciardo,Daniel Ricciardo,Renault,7,5,10.0,Finished,5488444,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,2020-12-06,albon,Alexander Albon,Red Bull,12,6,8.0,Finished,5488956,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,2020-12-06,kvyat,Daniil Kvyat,AlphaTauri,6,7,6.0,Finished,5489648,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,2020-12-06,bottas,Valtteri Bottas,Mercedes,1,8,4.0,Finished,5490503,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,2020-12-06,russell,George Russell,Mercedes,2,9,3.0,Finished,5493670,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,2020-12-06,norris,Lando Norris,McLaren,19,10,1.0,Finished,5494655,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,2020-12-06,gasly,Pierre Gasly,AlphaTauri,9,11,0.0,Finished,5495641,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,2020-12-06,vettel,Sebastian Vettel,Ferrari,13,12,0.0,Finished,5497725,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,2020-12-06,giovinazzi,Antonio Giovinazzi,Alfa Romeo,14,13,0.0,Finished,5499225,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,2020-12-06,raikkonen,Kimi Räikkönen,Alfa Romeo,18,14,0.0,Finished,5501267,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,2020-12-06,kevin_magnussen,Kevin Magnussen,Haas F1 Team,15,15,0.0,Finished,5507484,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,2020-12-06,aitken,Jack Aitken,Williams,17,16,0.0,Finished,5508788,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,2020-12-06,pietro_fittipaldi,Pietro Fittipaldi,Haas F1 Team,20,17,0.0,Finished,5511972,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,2020-12-06,latifi,Nicholas Latifi,Williams,16,18,0.0,Engine,,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,2020-12-06,max_verstappen,Max Verstappen,Red Bull,3,19,0.0,Accident,,https://www.formuradar.com
+2020,16,Sakhir Grand Prix,2020-12-06,leclerc,Charles Leclerc,Ferrari,4,20,0.0,Collision,,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,2020-12-13,max_verstappen,Max Verstappen,Red Bull,1,1,25.0,Finished,5788645,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,2020-12-13,bottas,Valtteri Bottas,Mercedes,2,2,18.0,Finished,5804621,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,2020-12-13,hamilton,Lewis Hamilton,Mercedes,3,3,15.0,Finished,5807060,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,2020-12-13,albon,Alexander Albon,Red Bull,5,4,12.0,Finished,5808632,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,2020-12-13,norris,Lando Norris,McLaren,4,5,10.0,Finished,5849374,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,2020-12-13,sainz,Carlos Sainz,McLaren,6,6,8.0,Finished,5854307,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,2020-12-13,ricciardo,Daniel Ricciardo,Renault,11,7,7.0,Finished,5862393,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,2020-12-13,gasly,Pierre Gasly,AlphaTauri,9,8,4.0,Finished,5878363,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,2020-12-13,ocon,Esteban Ocon,Renault,10,9,2.0,Finished,5799996,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,2020-12-13,stroll,Lance Stroll,Racing Point,8,10,1.0,Finished,5790314,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,2020-12-13,kvyat,Daniil Kvyat,AlphaTauri,7,11,0.0,+1 Lap,,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,2020-12-13,raikkonen,Kimi Räikkönen,Alfa Romeo,15,12,0.0,+1 Lap,,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,2020-12-13,leclerc,Charles Leclerc,Ferrari,12,13,0.0,+1 Lap,,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,2020-12-13,vettel,Sebastian Vettel,Ferrari,13,14,0.0,+1 Lap,,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,2020-12-13,russell,George Russell,Williams,16,15,0.0,+1 Lap,,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,2020-12-13,giovinazzi,Antonio Giovinazzi,Alfa Romeo,14,16,0.0,+1 Lap,,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,2020-12-13,latifi,Nicholas Latifi,Williams,18,17,0.0,+1 Lap,,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,2020-12-13,kevin_magnussen,Kevin Magnussen,Haas F1 Team,20,18,0.0,+1 Lap,,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,2020-12-13,pietro_fittipaldi,Pietro Fittipaldi,Haas F1 Team,17,19,0.0,+2 Laps,,https://www.formuradar.com
+2020,17,Abu Dhabi Grand Prix,2020-12-13,perez,Sergio Pérez,Racing Point,19,20,0.0,Transmission,,https://www.formuradar.com

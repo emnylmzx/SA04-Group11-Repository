@@ -1,0 +1,3 @@
+from Data_Processing import Data_Cleaning_Provided
+
+Data_Cleaning_Provided()

@@ -90,16 +90,18 @@ def Data_Cleaning_Provided():
         elif file.stem=='status':
             shutil.move(file,"Dataset/Exclusion")
 
-
-
-
-
-
-
-
-
-
-
+def RandomForestRegressor_Data_Preparation():
+ data_file = 'DataForRandomForest.csv'
+ df_1=pd.read_csv('Dataset/Processed/constructor_results(cleaned).csv')
+ df_2=pd.read_csv('Dataset/Provided/constructor_standings.csv')
+ df_3=pd.read_csv('Dataset/Processed/pit_stops(cleaned).csv')
+ selection_1=df_1.copy()
+ selection_2= df_2[['raceId','constructorId','position']]
+ selection_3= df_3.copy()
+ combination=pd.merge(selection_1,selection_2, on=['constructorId','raceId'],how='inner')
+ combination=pd.merge(combination,selection_3, on=['constructorId','raceId'],how='inner')
+ data_path=Path("Dataset/Processed") / data_file
+ combination.to_csv(data_path, index=False)
 
 
 
